@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-11-23",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -2412,7 +2412,35 @@
       "linkText": "Open Bracket Forge",
       "releaseOrder": 58,
       "audience": "students"
+    },
+    {
+      "id": "logic-sweep",
+      "title": "Logic Sweep",
+      "category": "strategy",
+      "categoryLabel": "Strategy & Logic · Minesweeper-Style Deduction",
+      "type": "game",
+      "description": "Reveal safe tiles using number clues, flag hidden mines, and practice deduction and risk assessment. Choose four board sizes or make your own; explore four cheerful worlds and get optional reasoning hints from the Deduction Coach.",
+      "skills": [
+        "Logical deduction",
+        "Pattern recognition",
+        "Risk assessment",
+        "Problem solving"
+      ],
+      "gradeLabel": "Grades 5–12 · Logic & reasoning",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Solo · Classic or Explorer · Offline-capable",
+      "icon": "puzzle",
+      "featured": true,
+      "status": "available",
+      "url": "https://jkramer-cloud.github.io/logic-sweep/",
+      "linkText": "Play Logic Sweep",
+      "releaseOrder": 59,
+      "audience": "students"
     }
   ],
-  "version": "31.67"
+  "version": "31.68"
 }

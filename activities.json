@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-24",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -2440,7 +2440,35 @@
       "linkText": "Play Logic Sweep",
       "releaseOrder": 59,
       "audience": "students"
+    },
+    {
+      "id": "beadworks",
+      "title": "BeadWorks: Digital Abacus",
+      "category": "math",
+      "categoryLabel": "Math · Number Sense & Place Value",
+      "type": "tool",
+      "description": "Explore four abacus styles with colorful animated beads, customizable learning aids, and interactive math challenges. Practice counting, place value, addition, and subtraction.",
+      "skills": [
+        "Place value",
+        "Number sense",
+        "Arithmetic",
+        "Mental math"
+      ],
+      "gradeLabel": "Grades 1–8 · Adjustable",
+      "gradeGroups": [
+        "1-2",
+        "3-5",
+        "6-8"
+      ],
+      "mode": "Solo · Free play & practice · Offline-capable",
+      "icon": "addsub",
+      "featured": true,
+      "status": "available",
+      "url": "https://jkramer-cloud.github.io/beadworks/",
+      "linkText": "Open BeadWorks",
+      "releaseOrder": 60,
+      "audience": "students"
     }
   ],
-  "version": "31.68"
+  "version": "31.69"
 }

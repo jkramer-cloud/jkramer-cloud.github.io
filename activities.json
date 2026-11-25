@@ -2468,7 +2468,36 @@
       "linkText": "Open BeadWorks",
       "releaseOrder": 60,
       "audience": "students"
+    },
+    {
+      "id": "summit-quest",
+      "title": "Summit Quest: The Endless Ascent",
+      "category": "general",
+      "categoryLabel": "Learning Adventure · Math, ELA & Geography",
+      "type": "game",
+      "description": "Climb six worlds, leap across crumbling ledges, master boost pads and momentum portals, and earn energy by answering math, ELA, geography, science and technology questions. Unlock treasure, characters and achievements.",
+      "skills": [
+        "Math",
+        "ELA",
+        "U.S. geography",
+        "Science",
+        "Digital literacy",
+        "Problem solving"
+      ],
+      "gradeLabel": "Grades 5–8 · Adjustable",
+      "gradeGroups": [
+        "3-5",
+        "6-8"
+      ],
+      "mode": "Solo · Endless platformer · Offline-capable",
+      "icon": "puzzle",
+      "featured": true,
+      "status": "available",
+      "url": "https://jkramer-cloud.github.io/summit-quest/",
+      "linkText": "Play Summit Quest",
+      "releaseOrder": 61,
+      "audience": "students"
     }
   ],
-  "version": "31.69"
+  "version": "31.70"
 }

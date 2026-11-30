@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-11-28",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -2497,7 +2497,35 @@
       "linkText": "Play Summit Quest",
       "releaseOrder": 61,
       "audience": "students"
+    },
+    {
+      "id": "peg-quest",
+      "title": "Peg Quest",
+      "category": "strategy",
+      "categoryLabel": "Strategy & Logic · Peg Solitaire",
+      "type": "game",
+      "description": "Jump animated marbles across six peg solitaire boards. Choose three difficulty levels and six visual themes, solve verified puzzles, and use optional hints or undo to develop your strategy. Try to finish with just one marble remaining.",
+      "skills": [
+        "Logical reasoning",
+        "Spatial reasoning",
+        "Strategic planning",
+        "Problem solving"
+      ],
+      "gradeLabel": "Grades 3–12 · Logic & strategy",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Solo · Six boards · Offline-capable",
+      "icon": "puzzle",
+      "featured": true,
+      "status": "available",
+      "url": "https://jkramer-cloud.github.io/peg-quest/",
+      "linkText": "Play Peg Quest",
+      "releaseOrder": 62,
+      "audience": "students"
     }
   ],
-  "version": "31.70"
+  "version": "31.71"
 }

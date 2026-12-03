@@ -6,11 +6,15 @@
 
 | Current release | Listed as available | In development | Total catalog entries |
 | --- | ---: | ---: | ---: |
-| v31.71 — November 28, 2026 | 52 | 45 | 97 |
+| v31.72 — December 2, 2026 | 53 | 45 | 98 |
 
-The available catalog contains 33 games, 14 tools, and 5 simulations. Availability reflects the catalog's published status; individual apps may be in beta, and school network access may vary.
+The available catalog contains 33 games, 15 tools, and 5 simulations. Availability reflects the catalog's published status; individual apps may be in beta, and school network access may vary.
 
 ## What's new
+
+### v31.72 — Classroom Architect
+
+[Classroom Architect](https://jkramer-cloud.github.io/classroom-architect/) is a staff-designated classroom planning tool with manual and automatic furniture layouts, connected rooms, computer stations, shared rosters, seating rules, attendance, PE formations, and printable charts. Its workspace is browser-local; backups are recommended, and district data-handling requirements should be confirmed before entering student records. The app includes a Back to PlayForge link.
 
 ### v31.71 — Peg Quest
 
@@ -32,7 +36,7 @@ Most activities are designed for elementary or middle school learners, with some
 
 ## Available activity directory
 
-The following 52 entries are listed as available in the v31.71 catalog. Categories follow the current catalog; some activities span several subjects. **Staff resources** are identified separately where the catalog explicitly marks them.
+The following 53 entries are listed as available in the v31.72 catalog. Categories follow the current catalog; some activities span several subjects. **Staff resources** are identified separately where the catalog explicitly marks them.
 
 ### Mathematics & number sense
 
@@ -111,6 +115,7 @@ The following 52 entries are listed as available in the v31.71 catalog. Categori
 - [Color Clash Academy](https://jkramer-cloud.github.io/color-clash-academy/)
 - [TechGuide: Student Technology Help Desk](https://jkramer-cloud.github.io/techguide/)
 - [Bracket Forge](https://jkramer-cloud.github.io/bracket-forge/)
+- [Classroom Architect](https://jkramer-cloud.github.io/classroom-architect/) — staff resource
 - [Summit Quest: The Endless Ascent](https://jkramer-cloud.github.io/summit-quest/)
 
 ## Classroom use

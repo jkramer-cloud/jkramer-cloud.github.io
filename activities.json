@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-02",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -2525,7 +2525,36 @@
       "linkText": "Play Peg Quest",
       "releaseOrder": 62,
       "audience": "students"
+    },
+    {
+      "id": "classroom-architect",
+      "title": "Classroom Architect",
+      "category": "general",
+      "categoryLabel": "Classroom Tools · Room Design & Seating",
+      "type": "tool",
+      "description": "Design classrooms, computer labs, connected rooms and PE spaces with customizable furniture and editable automatic layouts. Manage shared class rosters, seating rules, attendance, groups and printable charts. Teacher resource; data is stored locally in the browser.",
+      "skills": [
+        "Classroom design",
+        "Seating management",
+        "Space planning",
+        "Classroom organization"
+      ],
+      "gradeLabel": "All grades · Staff resource",
+      "gradeGroups": [
+        "1-2",
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Teacher tool · Local saves & backups",
+      "icon": "planner",
+      "featured": false,
+      "status": "available",
+      "url": "https://jkramer-cloud.github.io/classroom-architect/",
+      "linkText": "Open Classroom Architect",
+      "releaseOrder": 63,
+      "audience": "staff"
     }
   ],
-  "version": "31.71"
+  "version": "31.72"
 }

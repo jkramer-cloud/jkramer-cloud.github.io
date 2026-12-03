@@ -3368,7 +3368,59 @@
         "planner"
       ],
       "artwork": "assets/card-art/classroom-architect.webp?v=31.72"
+    },
+    {
+      "id": "solitaire-legends",
+      "title": "Solitaire Legends",
+      "category": "strategy",
+      "categoryLabel": "Strategy & Logic · Classic Card Games",
+      "type": "game",
+      "description": "Play seven classic solitaire games: Klondike, Spider, FreeCell, Pyramid, TriPeaks, Golf and Yukon. Explore 17 card collections, 19 playing tables, daily challenges, 51 verified puzzles, personal records and optional large-print Comfort Mode.",
+      "skills": [
+        "Strategic planning",
+        "Pattern recognition",
+        "Sequencing",
+        "Problem solving"
+      ],
+      "gradeLabel": "Grades 3–12 & adults · Adjustable display",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Solo · Seven games · Offline-capable · Local saves",
+      "icon": "puzzle",
+      "featured": true,
+      "status": "available",
+      "url": "https://jkramer-cloud.github.io/solitaire-legends/",
+      "linkText": "Play Solitaire Legends",
+      "releaseOrder": 64,
+      "audience": "students",
+      "collections": [
+        "boards",
+        "puzzles"
+      ],
+      "keywords": [
+        "solitaire",
+        "card",
+        "cards",
+        "klondike",
+        "spider",
+        "freecell",
+        "pyramid",
+        "tripeaks",
+        "golf",
+        "yukon",
+        "patience",
+        "logic"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/solitaire-legends.webp"
     }
   ],
-  "version": "32.1"
+  "version": "32.2"
 }

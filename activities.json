@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -26,7 +26,17 @@
       "featured": true,
       "status": "available",
       "type": "game",
-      "releaseOrder": 1
+      "releaseOrder": 1,
+      "collections": [
+        "reading",
+        "investigations"
+      ],
+      "discovery": {
+        "sessionMinutes": 30,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/mystery-detectives.webp"
     },
     {
       "id": "addition-subtraction-battleship",
@@ -51,7 +61,23 @@
       "featured": false,
       "status": "available",
       "type": "game",
-      "releaseOrder": 2
+      "releaseOrder": 2,
+      "collections": [
+        "arithmetic",
+        "boards"
+      ],
+      "keywords": [
+        "adding",
+        "subtracting",
+        "arithmetic",
+        "facts"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/addition-subtraction-battleship.webp"
     },
     {
       "id": "multiplication-battleship",
@@ -76,7 +102,23 @@
       "featured": false,
       "status": "available",
       "type": "game",
-      "releaseOrder": 3
+      "releaseOrder": 3,
+      "collections": [
+        "arithmetic",
+        "boards"
+      ],
+      "keywords": [
+        "times",
+        "tables",
+        "multiplication",
+        "facts"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/multiplication-battleship.webp"
     },
     {
       "id": "periodic-table-battleship",
@@ -103,7 +145,17 @@
       "url": "https://jkramer-cloud.github.io/periodic-table-battleship/",
       "linkText": "Play chemistry battleship",
       "featured": true,
-      "releaseOrder": 4
+      "releaseOrder": 4,
+      "collections": [
+        "physical-science",
+        "boards"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/periodic-table-battleship.webp"
     },
     {
       "id": "learning-highway",
@@ -130,7 +182,19 @@
       "url": "https://jkramer-cloud.github.io/learning-highway/",
       "linkText": "Start racing",
       "featured": true,
-      "releaseOrder": 5
+      "releaseOrder": 5,
+      "collections": [
+        "arithmetic",
+        "adventure",
+        "racing",
+        "math-adventures"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/learning-highway.webp"
     },
     {
       "id": "mathjong-tile-quest",
@@ -157,7 +221,17 @@
       "featured": true,
       "status": "available",
       "type": "game",
-      "releaseOrder": 6
+      "releaseOrder": 6,
+      "collections": [
+        "arithmetic",
+        "puzzles"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/mathjong-tile-quest.webp"
     },
     {
       "id": "mathdrop-four",
@@ -185,7 +259,18 @@
       "featured": true,
       "url": "https://jkramer-cloud.github.io/mathdrop-four/",
       "linkText": "Play MathDrop Four",
-      "releaseOrder": 13
+      "releaseOrder": 13,
+      "collections": [
+        "arithmetic",
+        "boards",
+        "puzzles"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/mathdrop-four.webp"
     },
     {
       "id": "math-maze-adventures",
@@ -214,7 +299,19 @@
       "icon": "maze",
       "featured": true,
       "status": "available",
-      "releaseOrder": 16
+      "releaseOrder": 16,
+      "collections": [
+        "arithmetic",
+        "adventure",
+        "puzzles",
+        "math-adventures"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/math-maze-adventures.webp"
     },
     {
       "id": "naches-knowledge-showdown",
@@ -243,7 +340,16 @@
       "featured": true,
       "status": "available",
       "type": "game",
-      "releaseOrder": 14
+      "releaseOrder": 14,
+      "collections": [
+        "quiz"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/naches-knowledge-showdown.webp"
     },
     {
       "id": "valley-geography-quest",
@@ -271,7 +377,16 @@
       "featured": true,
       "status": "available",
       "type": "game",
-      "releaseOrder": 30
+      "releaseOrder": 30,
+      "collections": [
+        "geography"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/valley-geography-quest.webp"
     },
     {
       "id": "ascendant-reader",
@@ -297,7 +412,23 @@
       "featured": false,
       "status": "available",
       "type": "tool",
-      "releaseOrder": 7
+      "releaseOrder": 7,
+      "collections": [
+        "reading",
+        "student-tools"
+      ],
+      "keywords": [
+        "reading",
+        "text",
+        "accessibility",
+        "study"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/ascendant-reader.webp"
     },
     {
       "id": "keyquest-typing",
@@ -322,7 +453,23 @@
       "featured": true,
       "status": "available",
       "type": "tool",
-      "releaseOrder": 8
+      "releaseOrder": 8,
+      "collections": [
+        "computer",
+        "typing",
+        "student-tools"
+      ],
+      "keywords": [
+        "keyboard",
+        "typing",
+        "keyboarding"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/keyquest-typing.webp"
     },
     {
       "id": "grizzly-rapids",
@@ -349,7 +496,22 @@
       "featured": true,
       "status": "available",
       "type": "game",
-      "releaseOrder": 9
+      "releaseOrder": 9,
+      "collections": [
+        "computer",
+        "typing"
+      ],
+      "keywords": [
+        "typing",
+        "keyboarding",
+        "rafting"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/grizzly-rapids.webp"
     },
     {
       "id": "space-type-defender",
@@ -376,7 +538,23 @@
       "featured": true,
       "status": "available",
       "type": "game",
-      "releaseOrder": 10
+      "releaseOrder": 10,
+      "collections": [
+        "computer",
+        "typing"
+      ],
+      "keywords": [
+        "typing",
+        "keyboarding",
+        "space",
+        "arcade"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/space-type-defender.webp"
     },
     {
       "id": "valley-star-scout",
@@ -405,7 +583,16 @@
       "url": "https://jkramer-cloud.github.io/valley-star-scout/",
       "linkText": "Explore the night sky",
       "releaseOrder": 39,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "space"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/valley-star-scout.webp"
     },
     {
       "id": "science-investigation-lab",
@@ -433,7 +620,17 @@
       "featured": true,
       "url": "https://jkramer-cloud.github.io/science-investigation-lab/",
       "linkText": "Enter the science lab",
-      "releaseOrder": 11
+      "releaseOrder": 11,
+      "collections": [
+        "physical-science",
+        "investigations"
+      ],
+      "discovery": {
+        "sessionMinutes": 30,
+        "repeatVisits": false,
+        "playStyle": "collaborative"
+      },
+      "artwork": "assets/card-art/science-investigation-lab.webp"
     },
     {
       "id": "csi-naches",
@@ -461,7 +658,17 @@
       "featured": true,
       "url": "https://jkramer-cloud.github.io/csi-naches/",
       "linkText": "Open CSI: Naches",
-      "releaseOrder": 12
+      "releaseOrder": 12,
+      "collections": [
+        "physical-science",
+        "investigations"
+      ],
+      "discovery": {
+        "sessionMinutes": 30,
+        "repeatVisits": false,
+        "playStyle": "collaborative"
+      },
+      "artwork": "assets/card-art/csi-naches.webp"
     },
     {
       "id": "ecosystem-explorer",
@@ -482,7 +689,10 @@
       ],
       "mode": "Concept · Not yet playable",
       "icon": "ecosystem",
-      "status": "planned"
+      "status": "planned",
+      "collections": [
+        "life-science"
+      ]
     },
     {
       "id": "photoshop-skills-studio",
@@ -502,7 +712,10 @@
       ],
       "mode": "In development",
       "icon": "photoshop",
-      "status": "planned"
+      "status": "planned",
+      "collections": [
+        "creative"
+      ]
     },
     {
       "id": "illustrator-design-lab",
@@ -523,7 +736,10 @@
       ],
       "mode": "In development",
       "icon": "illustrator",
-      "status": "planned"
+      "status": "planned",
+      "collections": [
+        "creative"
+      ]
     },
     {
       "id": "nachesopoly",
@@ -549,7 +765,18 @@
       "featured": true,
       "url": "https://jkramer-cloud.github.io/nachesopoly/",
       "linkText": "Play Nachesopoly",
-      "releaseOrder": 17
+      "releaseOrder": 17,
+      "collections": [
+        "geography",
+        "economics",
+        "boards"
+      ],
+      "discovery": {
+        "sessionMinutes": 30,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/nachesopoly.webp"
     },
     {
       "id": "spelling-sprint",
@@ -571,7 +798,10 @@
       "mode": "Solo · Arcade challenge",
       "icon": "spelling",
       "status": "planned",
-      "featured": false
+      "featured": false,
+      "collections": [
+        "grammar"
+      ]
     },
     {
       "id": "science-circuit-raceway",
@@ -594,7 +824,10 @@
       "mode": "Solo · Science racer",
       "icon": "circuit",
       "status": "planned",
-      "featured": false
+      "featured": false,
+      "collections": [
+        "physical-science"
+      ]
     },
     {
       "id": "fitness-quest",
@@ -617,7 +850,10 @@
       "mode": "Solo or class · Teacher guided",
       "icon": "fitness",
       "status": "planned",
-      "featured": false
+      "featured": false,
+      "collections": [
+        "fitness"
+      ]
     },
     {
       "id": "strength-lab",
@@ -639,7 +875,10 @@
       "mode": "Training tool · Coach supervised",
       "icon": "strength",
       "status": "planned",
-      "featured": false
+      "featured": false,
+      "collections": [
+        "fitness"
+      ]
     },
     {
       "id": "playbook-tactics",
@@ -666,7 +905,16 @@
       "url": "https://jkramer-cloud.github.io/playbook-tactics/",
       "linkText": "Open basketball playbook",
       "releaseOrder": 19,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "fitness"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": false,
+        "playStyle": "collaborative"
+      },
+      "artwork": "assets/card-art/playbook-tactics.webp"
     },
     {
       "id": "yakima-weather-watch",
@@ -689,7 +937,10 @@
       "mode": "Solo · Forecast investigation",
       "icon": "weather",
       "status": "planned",
-      "featured": false
+      "featured": false,
+      "collections": [
+        "space"
+      ]
     },
     {
       "id": "bridge-builder-challenge",
@@ -716,7 +967,17 @@
       "url": "https://jkramer-cloud.github.io/bridge-builder-challenge/",
       "linkText": "Build a bridge",
       "releaseOrder": 18,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "geometry",
+        "physical-science"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/bridge-builder-challenge.webp"
     },
     {
       "id": "budget-bites",
@@ -743,7 +1004,23 @@
       "url": "https://jkramer-cloud.github.io/budget-bites/",
       "linkText": "Play Budget Bites",
       "releaseOrder": 28,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "economics",
+        "practical"
+      ],
+      "keywords": [
+        "food",
+        "cooking",
+        "budget",
+        "money"
+      ],
+      "discovery": {
+        "sessionMinutes": 30,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/budget-bites.webp"
     },
     {
       "id": "budget-builder-market",
@@ -765,7 +1042,10 @@
       "mode": "Solo · Decision game",
       "icon": "budget",
       "status": "planned",
-      "featured": false
+      "featured": false,
+      "collections": [
+        "economics"
+      ]
     },
     {
       "id": "world-atlas-expedition",
@@ -790,7 +1070,10 @@
       "icon": "globe",
       "featured": false,
       "status": "planned",
-      "type": "game"
+      "type": "game",
+      "collections": [
+        "geography"
+      ]
     },
     {
       "id": "team-scorekeeper",
@@ -816,7 +1099,11 @@
       "type": "tool",
       "releaseOrder": 20,
       "audience": "staff",
-      "featured": false
+      "featured": false,
+      "collections": [
+        "educator-tools"
+      ],
+      "artwork": "assets/card-art/team-scorekeeper.webp"
     },
     {
       "id": "valley-life-journey",
@@ -843,7 +1130,18 @@
       "url": "https://jkramer-cloud.github.io/valley-life-journey/",
       "linkText": "Play Valley Life Journey",
       "releaseOrder": 22,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "economics",
+        "adventure",
+        "practical"
+      ],
+      "discovery": {
+        "sessionMinutes": 30,
+        "repeatVisits": true,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/valley-life-journey.webp"
     },
     {
       "id": "immortal-snail-chess-3d",
@@ -870,7 +1168,21 @@
       "url": "https://jkramer-cloud.github.io/immortal-snail-chess-3d/",
       "linkText": "Enter Chess Academy",
       "releaseOrder": 23,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "boards"
+      ],
+      "keywords": [
+        "chess",
+        "board",
+        "strategy"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/immortal-snail-chess-3d.webp"
     },
     {
       "id": "ela-writing-workshop",
@@ -896,7 +1208,19 @@
       "status": "available",
       "featured": true,
       "releaseOrder": 24,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "grammar",
+        "reading",
+        "creative",
+        "student-tools"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/ela-writing-workshop.webp"
     },
     {
       "id": "crossy-words",
@@ -924,7 +1248,17 @@
       "url": "https://jkramer-cloud.github.io/crossy-words/",
       "linkText": "Play Crossy Words",
       "releaseOrder": 25,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "grammar",
+        "puzzles"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/crossy-words.webp"
     },
     {
       "id": "stackline-dimensional-tic-tac-toe",
@@ -953,7 +1287,16 @@
       "url": "https://jkramer-cloud.github.io/stackline-dimensional-tic-tac-toe/",
       "linkText": "Play Stackline",
       "releaseOrder": 26,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "boards"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/stackline-dimensional-tic-tac-toe.webp"
     },
     {
       "id": "math-rush-endless-run",
@@ -980,7 +1323,17 @@
       "url": "https://jkramer-cloud.github.io/math-rush-endless-run/",
       "linkText": "Play Math Rush",
       "releaseOrder": 29,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "arithmetic",
+        "math-adventures"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/math-rush-endless-run.webp"
     },
     {
       "id": "valley-word-quest",
@@ -1007,7 +1360,18 @@
       "url": "https://jkramer-cloud.github.io/valley-word-quest/",
       "linkText": "Play today’s word puzzle",
       "releaseOrder": 30,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "grammar",
+        "reading",
+        "puzzles"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/valley-word-quest.webp"
     },
     {
       "id": "worksheet-forge",
@@ -1033,7 +1397,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "classroom-bingo-builder",
@@ -1059,7 +1426,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "exit-ticket-express",
@@ -1084,7 +1454,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "task-card-scoot",
@@ -1110,7 +1483,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "word-puzzle-maker",
@@ -1136,7 +1512,11 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "grammar",
+        "educator-tools"
+      ]
     },
     {
       "id": "flashcard-match-studio",
@@ -1162,7 +1542,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "classroom-randomizer",
@@ -1188,7 +1571,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "rubric-reflection-studio",
@@ -1213,7 +1599,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "escape-room-builder",
@@ -1238,7 +1627,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "four-corners-debate",
@@ -1263,7 +1655,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "paper",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "logic-grid-lab",
@@ -1288,7 +1683,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "paper",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "puzzles"
+      ]
     },
     {
       "id": "roll-and-write-arcade",
@@ -1313,7 +1711,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "paper",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "boards"
+      ]
     },
     {
       "id": "tangram-table",
@@ -1338,7 +1739,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "paper",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "geometry"
+      ]
     },
     {
       "id": "timeline-shuffle",
@@ -1363,7 +1767,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "practice",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "history"
+      ]
     },
     {
       "id": "fraction-tiles-lab",
@@ -1388,7 +1795,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "practice",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "fractions"
+      ]
     },
     {
       "id": "graph-detective",
@@ -1413,7 +1823,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "practice",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "geometry"
+      ]
     },
     {
       "id": "coordinate-pixel-art",
@@ -1438,7 +1851,18 @@
       "featured": true,
       "url": "https://jkramer-cloud.github.io/coordinate-pixel-quest/",
       "linkText": "Explore Pixel Valley",
-      "releaseOrder": 41
+      "releaseOrder": 41,
+      "collections": [
+        "geometry",
+        "creative",
+        "puzzles"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/coordinate-pixel-art.webp"
     },
     {
       "id": "science-cer-notebook",
@@ -1463,7 +1887,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "practice",
-      "roadmapFresh": 1
+      "roadmapFresh": 1,
+      "collections": [
+        "investigations"
+      ]
     },
     {
       "id": "checkers-academy",
@@ -1490,7 +1917,16 @@
       "featured": true,
       "url": "https://jkramer-cloud.github.io/checkers-academy/",
       "linkText": "Play deluxe checkers",
-      "releaseOrder": 40
+      "releaseOrder": 40,
+      "collections": [
+        "boards"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/checkers-academy.webp"
     },
     {
       "id": "playbook-tactics-multisport",
@@ -1515,7 +1951,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "sports",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "fitness"
+      ]
     },
     {
       "id": "team-scorekeeper-multisport",
@@ -1540,7 +1979,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "sports",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "educator-tools"
+      ]
     },
     {
       "id": "rhythm-rally",
@@ -1566,7 +2008,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "note-quest-music-reading",
@@ -1591,7 +2036,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "virtual-instrument-studio",
@@ -1617,7 +2065,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "beat-lab-composer",
@@ -1642,7 +2093,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "ear-training-arcade",
@@ -1667,7 +2121,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "music-bingo-builder",
@@ -1693,7 +2150,11 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio",
+        "educator-tools"
+      ]
     },
     {
       "id": "band-practice-companion",
@@ -1718,7 +2179,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "instrument-family-explorer",
@@ -1744,7 +2208,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "conductors-challenge",
@@ -1769,7 +2236,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "sheet-music-studio",
@@ -1794,7 +2264,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "melody-memory-match",
@@ -1819,7 +2292,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "music-studio"
+      ]
     },
     {
       "id": "music-history-remix",
@@ -1844,7 +2320,11 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "music",
-      "roadmapFresh": 2
+      "roadmapFresh": 2,
+      "collections": [
+        "history",
+        "music-studio"
+      ]
     },
     {
       "id": "probability-carnival",
@@ -1894,7 +2374,11 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "practice",
-      "roadmapFresh": 3
+      "roadmapFresh": 3,
+      "collections": [
+        "life-science",
+        "physical-science"
+      ]
     },
     {
       "id": "cyber-safety-quest",
@@ -1918,7 +2402,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "practice",
-      "roadmapFresh": 3
+      "roadmapFresh": 3,
+      "collections": [
+        "computer"
+      ]
     },
     {
       "id": "storyboard-cinema-studio",
@@ -1943,7 +2430,10 @@
       "status": "planned",
       "featured": false,
       "roadmapGroup": "teacher",
-      "roadmapFresh": 3
+      "roadmapFresh": 3,
+      "collections": [
+        "creative"
+      ]
     },
     {
       "id": "cipher-quest-codebreakers",
@@ -1969,7 +2459,16 @@
       "featured": true,
       "url": "https://jkramer-cloud.github.io/cipher-quest-codebreakers/",
       "linkText": "Begin codebreaking",
-      "releaseOrder": 42
+      "releaseOrder": 42,
+      "collections": [
+        "puzzles"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/cipher-quest-codebreakers.webp"
     },
     {
       "id": "marble-summit",
@@ -1996,7 +2495,16 @@
       "status": "available",
       "url": "https://jkramer-cloud.github.io/marble-summit/",
       "linkText": "Race marbles",
-      "releaseOrder": 43
+      "releaseOrder": 43,
+      "collections": [
+        "boards"
+      ],
+      "discovery": {
+        "sessionMinutes": 30,
+        "repeatVisits": false,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/marble-summit.webp"
     },
     {
       "id": "line-multiplication-lab",
@@ -2021,7 +2529,24 @@
       "status": "available",
       "url": "https://jkramer-cloud.github.io/line-multiplication-lab/",
       "linkText": "Open multiplication lab",
-      "releaseOrder": 44
+      "releaseOrder": 44,
+      "collections": [
+        "arithmetic",
+        "student-tools"
+      ],
+      "keywords": [
+        "times",
+        "tables",
+        "multiplication",
+        "visual",
+        "math"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/line-multiplication-lab.webp"
     },
     {
       "id": "grammar-kingdom-sentence-siege",
@@ -2049,7 +2574,17 @@
       "url": "https://jkramer-cloud.github.io/grammar-kingdom-sentence-siege/",
       "linkText": "Defend the kingdom",
       "releaseOrder": 45,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "grammar",
+        "adventure"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/grammar-kingdom-sentence-siege.webp"
     },
     {
       "id": "pizza-dough-lab",
@@ -2077,7 +2612,24 @@
       "url": "https://jkramer-cloud.github.io/pizza-dough-lab/",
       "linkText": "Open Pizza Lab",
       "releaseOrder": 46,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "practical",
+        "fractions"
+      ],
+      "keywords": [
+        "cooking",
+        "pizza",
+        "baking",
+        "fractions",
+        "measurement"
+      ],
+      "discovery": {
+        "sessionMinutes": 30,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/pizza-dough-lab.webp"
     },
     {
       "id": "classtempo",
@@ -2106,7 +2658,18 @@
       "url": "https://jkramer-cloud.github.io/classtempo/",
       "linkText": "Open ClassTempo",
       "releaseOrder": 47,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "educator-tools"
+      ],
+      "keywords": [
+        "timer",
+        "countdown",
+        "stopwatch",
+        "classroom",
+        "clock"
+      ],
+      "artwork": "assets/card-art/classtempo.webp"
     },
     {
       "id": "class-compass",
@@ -2134,7 +2697,23 @@
       "url": "https://jkramer-cloud.github.io/class-compass/",
       "linkText": "Open Class Compass",
       "releaseOrder": 48,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "student-tools"
+      ],
+      "keywords": [
+        "homework",
+        "assignments",
+        "calendar",
+        "planner",
+        "checklist"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/class-compass.webp"
     },
     {
       "id": "mathbound-siege-of-the-realms",
@@ -2161,7 +2740,18 @@
       "url": "https://jkramer-cloud.github.io/mathbound-siege-of-the-realms/",
       "linkText": "Defend the realms",
       "releaseOrder": 49,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "arithmetic",
+        "adventure",
+        "math-adventures"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/mathbound-siege-of-the-realms.webp?v=31.57"
     },
     {
       "id": "color-clash-academy",
@@ -2188,7 +2778,26 @@
       "url": "https://jkramer-cloud.github.io/color-clash-academy/",
       "linkText": "Play Color Clash",
       "releaseOrder": 50,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "computer",
+        "creative"
+      ],
+      "keywords": [
+        "art",
+        "graphic",
+        "design",
+        "color",
+        "theory",
+        "creative",
+        "studio"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/color-clash-academy.webp?v=31.59"
     },
     {
       "id": "motion-quest",
@@ -2216,7 +2825,23 @@
       "url": "https://jkramer-cloud.github.io/motion-quest/",
       "linkText": "Start Motion Quest",
       "releaseOrder": 51,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "fitness"
+      ],
+      "keywords": [
+        "exercise",
+        "workout",
+        "fitness",
+        "physical",
+        "education"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/motion-quest.webp?v=31.60"
     },
     {
       "id": "fieldcraft",
@@ -2244,7 +2869,24 @@
       "url": "https://jkramer-cloud.github.io/fieldcraft/",
       "linkText": "Explore Fieldcraft",
       "releaseOrder": 52,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "practical"
+      ],
+      "keywords": [
+        "survival",
+        "wilderness",
+        "scouting",
+        "outdoor",
+        "morse",
+        "code"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/fieldcraft.webp?v=31.61"
     },
     {
       "id": "throttle-quest",
@@ -2271,7 +2913,32 @@
       "url": "https://jkramer-cloud.github.io/throttle-quest/",
       "linkText": "Start Throttle Quest",
       "releaseOrder": 53,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "arithmetic",
+        "physical-science",
+        "adventure",
+        "racing",
+        "math-adventures"
+      ],
+      "keywords": [
+        "motorcycle",
+        "dirt",
+        "bike",
+        "atv",
+        "hill",
+        "climb",
+        "racing",
+        "traction",
+        "tires",
+        "physics"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/throttle-quest.webp?v=31.62"
     },
     {
       "id": "sudoku-quest",
@@ -2299,7 +2966,16 @@
       "url": "https://jkramer-cloud.github.io/sudoku-quest/",
       "linkText": "Solve today’s Sudoku",
       "releaseOrder": 54,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "puzzles"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/sudoku-quest.webp?v=31.63"
     },
     {
       "id": "emergency-ready",
@@ -2327,7 +3003,11 @@
       "url": "https://jkramer-cloud.github.io/first-aid.html",
       "linkText": "First aid resources & review",
       "releaseOrder": 55,
-      "audience": "staff"
+      "audience": "staff",
+      "collections": [
+        "educator-tools"
+      ],
+      "artwork": "assets/card-art/emergency-ready.webp?v=31.64"
     },
     {
       "id": "techguide",
@@ -2355,7 +3035,25 @@
       "url": "https://jkramer-cloud.github.io/techguide/",
       "linkText": "Open TechGuide",
       "releaseOrder": 56,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "computer",
+        "practical",
+        "student-tools"
+      ],
+      "keywords": [
+        "computer",
+        "help",
+        "troubleshooting",
+        "chromebook",
+        "technology"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/techguide.webp?v=31.65"
     },
     {
       "id": "market-masters",
@@ -2383,7 +3081,25 @@
       "url": "https://jkramer-cloud.github.io/market-masters/",
       "linkText": "Enter Market Masters",
       "releaseOrder": 57,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "economics",
+        "practical"
+      ],
+      "keywords": [
+        "money",
+        "stock",
+        "market",
+        "economics",
+        "financial",
+        "literacy"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/market-masters.webp?v=31.66"
     },
     {
       "id": "bracket-forge",
@@ -2411,7 +3127,18 @@
       "url": "https://jkramer-cloud.github.io/bracket-forge/",
       "linkText": "Open Bracket Forge",
       "releaseOrder": 58,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "educator-tools"
+      ],
+      "keywords": [
+        "tournament",
+        "esports",
+        "brackets",
+        "teams",
+        "scores"
+      ],
+      "artwork": "assets/card-art/bracket-forge.webp?v=31.67"
     },
     {
       "id": "logic-sweep",
@@ -2439,7 +3166,21 @@
       "url": "https://jkramer-cloud.github.io/logic-sweep/",
       "linkText": "Play Logic Sweep",
       "releaseOrder": 59,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "puzzles"
+      ],
+      "keywords": [
+        "minesweeper",
+        "logic",
+        "puzzle"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/logic-sweep.webp?v=31.68"
     },
     {
       "id": "beadworks",
@@ -2467,7 +3208,25 @@
       "url": "https://jkramer-cloud.github.io/beadworks/",
       "linkText": "Open BeadWorks",
       "releaseOrder": 60,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "arithmetic",
+        "student-tools"
+      ],
+      "keywords": [
+        "abacus",
+        "counting",
+        "place",
+        "value",
+        "addition",
+        "subtraction"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/beadworks.webp?v=31.69"
     },
     {
       "id": "summit-quest",
@@ -2496,7 +3255,28 @@
       "url": "https://jkramer-cloud.github.io/summit-quest/",
       "linkText": "Play Summit Quest",
       "releaseOrder": 61,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "arithmetic",
+        "geography",
+        "adventure",
+        "platformers",
+        "math-adventures"
+      ],
+      "keywords": [
+        "jump",
+        "platformer",
+        "climbing",
+        "adventure",
+        "math",
+        "grammar"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/summit-quest.webp?v=31.70"
     },
     {
       "id": "peg-quest",
@@ -2524,7 +3304,24 @@
       "url": "https://jkramer-cloud.github.io/peg-quest/",
       "linkText": "Play Peg Quest",
       "releaseOrder": 62,
-      "audience": "students"
+      "audience": "students",
+      "collections": [
+        "boards",
+        "puzzles"
+      ],
+      "keywords": [
+        "peg",
+        "solitaire",
+        "marble",
+        "jump",
+        "puzzle"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/peg-quest.webp?v=31.71"
     },
     {
       "id": "classroom-architect",
@@ -2553,8 +3350,25 @@
       "url": "https://jkramer-cloud.github.io/classroom-architect/",
       "linkText": "Open Classroom Architect",
       "releaseOrder": 63,
-      "audience": "staff"
+      "audience": "staff",
+      "collections": [
+        "educator-tools"
+      ],
+      "keywords": [
+        "seating",
+        "chart",
+        "floor",
+        "plan",
+        "classroom",
+        "layout",
+        "desks",
+        "gym",
+        "attendance",
+        "teacher",
+        "planner"
+      ],
+      "artwork": "assets/card-art/classroom-architect.webp?v=31.72"
     }
   ],
-  "version": "31.72"
+  "version": "32.0"
 }

@@ -6,9 +6,22 @@
 
 | Current release | Listed as available | In development | Total catalog entries |
 | --- | ---: | ---: | ---: |
-| v31.72 — December 2, 2026 | 53 | 45 | 98 |
+| v32.0 — December 3, 2026 | 53 | 45 | 98 |
 
 The available catalog contains 33 games, 15 tools, and 5 simulations. Availability reflects the catalog's published status; individual apps may be in beta, and school network access may vary.
+
+## What's new in v32.0
+
+PlayForge 32.0 reorganizes the educational arcade into nine illustrated departments. All 98 catalog records (53 available, 45 planned), the 53 existing activity posters, and the original scenery and Living World files are retained.
+
+- Nine independently generated 4:3 department cards and nine matching independent 3:1 panoramic banners, optimized as WebP files.
+- Expandable department menu, compact homepage gateways, horizontal activity shelves, topic shortcuts and Arcade, Catalog, Compact and Classic browsing views.
+- Global search with keyword aliases, limited typo suggestions, keyboard selection and empty-result recovery.
+- Browser-local recent launches, favorites, related suggestions, estimated session lengths, shared-device/collaborative play collections, Surprise Me and configurable teacher picks. Estimates are not completion guarantees; teacher picks are local to the browser.
+- Browsing context and scroll restoration via `https://jkramer-cloud.github.io/?return=1` for apps using the return link; older standalone apps are not modified by this update.
+- Optional catalog `artwork` paths, an embedded offline fallback, reduced redundant rendering and hidden-tab decorative canvas suspension.
+
+The Teacher Resource Center is organizational, not an authenticated staff-only area. This release package is ready for manual upload; deployment has not been performed. See the verification and practical testing notes below.
 
 ## What's new
 
@@ -159,7 +172,9 @@ jkramer-cloud.github.io/
 ├── activities.json            # Primary activity catalog
 ├── README.md                  # Project documentation
 └── assets/
-    └── card-art/              # Illustrated activity posters
+    ├── card-art/              # Illustrated activity posters
+    ├── department-art/        # Nine department gateways
+    └── department-banners/    # Nine panoramic department headers
 ```
 
 This is a simplified layout, not an exhaustive file tree. Retain all other existing site files, scenery assets, and resources when applying updates.
@@ -178,7 +193,7 @@ The hub is a static website served by GitHub Pages. It does not require a server
 1. Publish and test the standalone activity at its intended URL.
 2. Add a unique entry to `activities.json` with its title, description, subject, skills, grade suggestions, activity type, status, and link. Follow the existing catalog schema and release ordering.
 3. Synchronize the embedded fallback catalog in `index.html` so a catalog-loading failure cannot remove the activity from the hub.
-4. Add its optimized WebP poster under `assets/card-art/` and register the poster in the illustrated card mapping in `index.html`.
+4. Add its optimized WebP poster under `assets/card-art/` and specify its relative path in the catalog `artwork` field, e.g. `assets/card-art/my-game.webp`. Existing hard-coded mappings remain as a compatibility fallback. Specify appropriate `collections`, `keywords`, `gradeGroups`, `releaseOrder`, and optional `discovery` metadata (`sessionMinutes`, `repeatVisits`, `playStyle`) using the existing entries as examples. Synchronize the embedded fallback after editing.
 5. Update the release metadata, verify that existing activities and site features remain intact, and test the published page.
 
 Use `status: planned` for unreleased concepts; switch to `available` only once the activity is ready for launch. Avoid replacing the catalog with a partial list, deleting other activities, or overwriting the site's existing scenery and settings code.
@@ -194,3 +209,9 @@ PlayForge is intended for modern desktop browsers and school Chromebooks. Indivi
 PlayForge is an independently maintained educational project. References to Naches, the valley, and classroom use describe its inspiration and educational context, not official school district ownership or endorsement. No new open-source license is granted by this README; refer to any applicable license in each repository. Third-party assets and services remain subject to their respective terms.
 
 The project evolves as activities are developed, tested, and refined. The authoritative listing of available and planned activities is [`activities.json`](activities.json).
+
+## Release verification and practical checks
+
+The final package is based on RC4. Controlled headless Chromium tests passed for all nine gateways and panoramic headers, all 53 original activity posters, search and spelling suggestions, filters, keyboard navigation, Home, Classic, mobile layout, favorites, scene settings, external catalog merge and offline fallback, and horizontal and vertical return-location restoration. Enhanced Living World loaded from routed assets and switched back to Original. Winter, snow, winter celebrations and motion-off controls passed in controlled fixtures. No page errors or missing assets were observed in the completed checks.
+
+Normal browser-origin navigation was blocked in the development environment, so tests used a storage shim and routed local assets. Actual Chromebook performance, native storage, live weather, external activity launches, Ultra Living World and the full special-date calendar still require practical verification. Hidden-tab animation suspension was implemented but not independently profiled. Final packaging checks verify catalog equality, JavaScript syntax, image decoding, and byte-level preservation against the supplied v31.72 archive. The package is not a claim of live deployment or full accessibility certification.

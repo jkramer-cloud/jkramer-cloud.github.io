@@ -6,9 +6,13 @@
 
 | Current release | Listed as available | In development | Total catalog entries |
 | --- | ---: | ---: | ---: |
-| v32.0 — December 3, 2026 | 53 | 45 | 98 |
+| v32.1 — December 3, 2026 | 53 | 45 | 98 |
 
 The available catalog contains 33 games, 15 tools, and 5 simulations. Availability reflects the catalog's published status; individual apps may be in beta, and school network access may vary.
+
+## What's new in v32.1
+
+A compact mountain-adventure wordmark featuring the orange-jacketed hiker and three dogs replaces the previous anvil logo. New favicon and touch icon use a simplified mountain motif with orange, blue and pink accents. The site uses its existing living valley for the compact welcome strip. Search now precedes the compact discovery shortcuts; the full department links and all four browse styles are available in Departments and View menus. Weather, clock, scene customization, tech support, first aid resources and project links remain accessible. The primary Surprise me button opens the existing filter-aware activity preview. The catalog is unchanged apart from its release metadata; existing storage keys, departments, artwork, scene and Living World files are preserved.
 
 ## What's new in v32.0
 

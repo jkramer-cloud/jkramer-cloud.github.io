@@ -880,7 +880,7 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom,0px));}
 #pf32-dept-panel[hidden]{display:none!important}#pf32-dept-panel{margin:16px 0 20px;min-width:0;color:#eef7ff} .pf32-crumbs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px;font-size:.8rem;color:#e6f2fb}.pf32-crumbs .pf32-navbutton{padding:5px 9px;font-size:.76rem}.pf32-crumbs strong{padding:5px 9px;background:#14283be8;border-radius:6px}.pf32-dept-hero{position:relative;overflow:hidden;border:1px solid #ffffff39;background:linear-gradient(110deg,var(--pf-dept-a),var(--pf-dept-b));border-radius:18px;min-height:180px;padding:24px;display:flex;align-items:center;box-shadow:0 8px 24px #0003}.pf32-dept-copy{max-width:76%;z-index:1}.pf32-dept-label{font-size:.69rem;letter-spacing:.15em;font-weight:850;color:var(--pf-dept-accent)}.pf32-dept-copy h2{font-size:clamp(1.65rem,4vw,2.65rem);line-height:1.05;margin:8px 0 10px;color:#fff;letter-spacing:-.035em}.pf32-dept-copy p{font-size:.92rem;line-height:1.55;margin:0 0 12px;color:#f0f5fb;max-width:650px}.pf32-dept-stats,.pf32-dept-actions{display:flex;gap:8px;flex-wrap:wrap}.pf32-dept-stats span{font-size:.75rem;font-weight:750;padding:5px 9px;border:1px solid #ffffff47;border-radius:6px;background:#101c2d40}.pf32-dept-actions{margin-top:14px}.pf32-dept-primary{background:var(--pf-dept-accent);color:#172535;border-color:transparent}.pf32-dept-primary:hover{background:#fff;color:#172535}.pf32-dept-motif{position:absolute;right:3%;top:50%;transform:translateY(-50%) rotate(-9deg);display:grid;place-items:center;border:2px solid #ffffff37;border-radius:32px;width:clamp(100px,19vw,212px);height:clamp(100px,19vw,212px);font-size:clamp(4rem,11vw,9rem);font-weight:800;color:var(--pf-dept-accent);opacity:.48;background:repeating-linear-gradient(45deg,#ffffff0a 0 2px,transparent 2px 14px);pointer-events:none}.pf32-dept-note{padding:10px 13px;background:#142b40ee;border:1px solid #ffd68160;border-radius:8px;font-size:.8rem;line-height:1.5;color:#f8e3b1;margin:10px 0}.pf32-topic-heading{margin:16px 0 8px;padding:10px 12px;background:#142b40ee;border-radius:10px}.pf32-topic-heading h3{margin:0;font-size:1.15rem}.pf32-topic-heading p{margin:4px 0 0;color:#b8cddd;font-size:.82rem}.pf32-topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:9px}.pf32-topic{position:relative;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;text-align:left;min-height:105px;padding:12px 28px 12px 12px;border-radius:11px;border:1px solid #95b7cb60;border-top:3px solid var(--pf-dept-accent);background:#142d43f5;color:#fff;font-family:inherit}.pf32-topic:hover,.pf32-topic:focus-visible{border-color:var(--pf-dept-accent);background:#29465c}.pf32-topic strong{font-size:.9rem;line-height:1.25}.pf32-topic span:not(.pf32-topic-arrow){font-size:.76rem;color:#c6d8e7;margin:5px 0 9px;line-height:1.3}.pf32-topic small{margin-top:auto;font-size:.7rem;color:var(--pf-dept-accent);font-weight:800}.pf32-topic-arrow{position:absolute;right:10px;top:10px;color:var(--pf-dept-accent)}.pf32-quick{overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px}.pf32-quick .pf32-navbutton{flex-shrink:0}@media(max-width:700px){.pf32-dept-hero{padding:17px;min-height:175px}.pf32-dept-copy{max-width:100%}.pf32-dept-motif{opacity:.12}.pf32-dept-label{font-size:.6rem}.pf32-dept-copy p{font-size:.82rem}.pf32-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.pf32-topic{padding:9px 22px 9px 9px;min-height:112px}.pf32-topic strong{font-size:.82rem}.pf32-topic span:not(.pf32-topic-arrow){font-size:.7rem}}
 
 </style>
-<script src="./living-world/secret-door.js"></script>
+<script src="./living-world/secret-door.js?v=wildlife1"></script>
 <style id="pf32-style">
 /* v32 development preview. Scoped discovery styles; original valley styles untouched. */
 .pf32-hub{background:linear-gradient(115deg,rgba(13,33,53,.97),rgba(22,51,70,.95));border:1px solid #52778b77;border-radius:20px;padding:18px 20px;margin:16px 0 12px;box-shadow:0 12px 28px #0003;color:#f4f8ff}
@@ -951,6 +951,17 @@ body[data-pfview=classic] #pf32-sticky-nav{display:none} @media(min-width:850px)
 <link rel="stylesheet" href="assets/blades-v2/startup.css?v=5">
 <script src="assets/blades-v2/startup.js?v=5"></script>
 <script src="assets/blades-v2/blades.js?v=5"></script>
+<style id="pf-wildlife-style">
+/* v32.3 wildlife: wildlife stays behind all interactive controls. Mobile gets a tiny scenic window. */
+.pf-wildlife-window{display:none;pointer-events:none;overflow:hidden;position:relative;isolation:isolate;min-width:0;border-radius:9px;border:1px solid #b4d7e450;background:var(--sky-bottom)}
+.pf-wildlife-window svg{display:block;width:100%;height:100%;pointer-events:none}
+.pf-wildlife-window .valley-svg>*:not(.wildlife-layer),.pf-wildlife-window .valley-svg>*:not(.wildlife-layer) *{animation:none!important;transition:none!important}
+body[data-time="night"] .pf-wildlife-window svg{filter:brightness(.53) saturate(.82)}
+body.pfb2[data-pf-wildlife-placed="yes"] .valley-backdrop .wildlife{filter:brightness(1.2) drop-shadow(0 0 1.5px #eef0d6bb);}
+body.pfb2[data-pf-wildlife-window="on"] .valley-backdrop .wildlife{display:none!important}
+@media(max-width:850px){body.pfb2[data-pf-wildlife-window="on"] .pf-wildlife-window{display:block;grid-column:1/-1;grid-row:3;height:62px}body.pfb2[data-pf-wildlife-window="on"] .pfb2-panel{grid-row:4}}
+@media(prefers-reduced-motion:reduce){.wildlife{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body data-card-view="compact" data-rail-view="new" data-season="harvest" data-sky="partly" data-wildlife="none" data-holiday="none" data-time="day" data-intensity="normal">
 <div class="valley-backdrop" aria-hidden="true"><svg class="valley-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
@@ -1033,7 +1044,7 @@ body[data-pfview=classic] #pf32-sticky-nav{display:none} @media(min-width:850px)
           <select id="valley-intensity" aria-label="Animation intensity"><option value="subtle">Subtle</option><option value="normal">Normal</option><option value="lively">Lively</option></select>
         </label>
         <label>Wildlife visitor
-          <select id="valley-wildlife" aria-label="Wildlife visitor"><option value="auto">Occasional visitor</option><option value="none">None</option><option value="squirrel">Squirrel</option><option value="deer">Deer</option><option value="elk">Elk</option><option value="coyote">Coyote</option><option value="rabbit">Rabbit</option><option value="fox">Fox</option><option value="owl">Owl</option><option value="raccoon">Raccoon</option><option value="bear">Bear</option></select>
+          <select id="valley-wildlife" aria-label="Wildlife visitor"><option value="auto">Recurring visitors (automatic)</option><option value="none">None</option><option value="squirrel">Squirrel</option><option value="deer">Deer</option><option value="elk">Elk</option><option value="coyote">Coyote</option><option value="rabbit">Rabbit</option><option value="fox">Fox</option><option value="owl">Owl</option><option value="raccoon">Raccoon</option><option value="bear">Bear</option></select>
         </label>
         <label>Special-day decoration
           <select id="valley-holiday" aria-label="Special-day decoration"><option value="auto">Automatic · calendar</option><option value="none">None</option><option value="newyear">New Year</option><option value="stpat">St. Patrick’s Day</option><option value="pokemon">Pokémon Day · Feb 27</option><option value="mario">MAR10 Day · Mar 10</option><option value="starwars">Star Wars Day · May 4</option><option value="pacman">PAC-MAN Birthday · May 22</option><option value="tetris">World Tetris Day · June 6</option><option value="sonic">Sonic Birthday · June 23</option><option value="spring">Spring Celebration</option><option value="memorial">Memorial Day</option><option value="flagday">Flag Day · June 14</option><option value="juneteenth">Juneteenth</option><option value="valentine">Valentine's Day</option><option value="earth">Earth Day</option><option value="veterans">Remembrance</option><option value="independence">Independence Day</option><option value="school">Back to School</option><option value="halloween">Halloween</option><option value="thanksgiving">Thanksgiving</option><option value="winter">Winter celebrations</option></select>
@@ -2844,18 +2855,127 @@ body[data-pfview=classic] #pf32-sticky-nav{display:none} @media(min-width:850px)
   }
   function stableHash(str){let h=2166136261;for(let i=0;i<str.length;i++){h=Math.imul(h^str.charCodeAt(i),16777619)}return h>>>0}
   function autoSky(season,seed){const groups={winter:['sunny','partly','cloudy','snow','snow','cloudy'],thaw:['sunny','partly','cloudy','rain','rain','cloudy'],blossom:['sunny','partly','partly','cloudy','rain'],green:['sunny','sunny','partly','partly','cloudy','rain'],harvest:['sunny','sunny','partly','partly','cloudy'],earlyfall:['sunny','partly','partly','cloudy','rain'],latefall:['partly','cloudy','cloudy','rain','sunny']};let a=groups[season];return a[seed%a.length]}
-  function autoWildlife(seed){const n=seed%100;
-    // One date-stable animal on ~44% of days. All encounters are decorative, not live sightings.
-    if(n<15)return 'squirrel';
-    if(n<20)return 'deer';
-    if(n<22)return 'elk';
-    if(n===22)return 'coyote';
-    if(n<33)return 'rabbit';
-    if(n<37)return 'fox';
-    if(n<40)return 'owl';
-    if(n<43)return 'raccoon';
-    if(n===43)return 'bear';
-    return 'none';
+  // v32.3 wildlife: deterministic recurring wildlife, plus one first-open encounter per Naches day.
+  // No accounts, network requests, or timer-driven layout changes while hidden.
+  const wildlifeNames=['squirrel','rabbit','deer','fox','elk','coyote','owl','raccoon','bear'];
+  const wildlifeVisitKey='playforge-wildlife-first-visit-v1';
+  const wildlifeDayKey=now=>`${now.getFullYear()}-${now.getMonth()+1}-${now.getDate()}`;
+  let wildlifeVisit=null;
+  try{wildlifeVisit=JSON.parse(localStorage.getItem(wildlifeVisitKey)||'null')}catch{}
+  function wildlifeHash(value){let h=stableHash(value);h=Math.imul(h^(h>>>16),0x7feb352d);h=Math.imul(h^(h>>>15),0x846ca68b);return (h^(h>>>16))>>>0;}
+  function wildlifePick(seed,season,phase){
+    // Weights are illustrative game-design choices, not wildlife population estimates.
+    const weights={squirrel:32,rabbit:30,deer:15,fox:9,elk:4,coyote:3,owl:3,raccoon:3,bear:1};
+    if(phase==='night'){Object.assign(weights,{squirrel:2,rabbit:12,deer:13,fox:19,elk:5,coyote:12,owl:19,raccoon:18,bear:.5});}
+    else if(phase==='dawn'||phase==='dusk'){Object.assign(weights,{squirrel:15,rabbit:23,deer:23,fox:14,elk:7,coyote:7,owl:5,raccoon:5,bear:1});}
+    if(season==='winter'){weights.bear*=.08;weights.raccoon*=.45;weights.elk*=1.4;weights.deer*=1.2;}
+    if(season==='thaw')weights.bear*=.4;
+    const total=wildlifeNames.reduce((sum,n)=>sum+weights[n],0);
+    let point=(seed>>>0)/4294967296*total;
+    for(const n of wildlifeNames){point-=weights[n];if(point<0)return n;}
+    return wildlifeNames[0];
+  }
+  function wildlifeWindow(now){
+    const minute=now.getHours()*60+now.getMinutes()+now.getSeconds()/60;
+    const slot=Math.floor(minute/30),key=wildlifeDayKey(now)+':'+slot;
+    const start=wildlifeHash('wildlife-start:'+key)%8;
+    const duration=8+wildlifeHash('wildlife-duration:'+key)%5;
+    return {key,active:minute-slot*30>=start&&minute-slot*30<start+duration};
+  }
+  function wildlifePhase(now){
+    if(valleyPrefs.time!=='auto')return valleyPrefs.time;
+    const solar=document.body.dataset.solar;
+    if(solar==='dawn'||solar==='dusk')return solar;
+    return localDaylight()?'day':'night';
+  }
+  function scheduledWildlife(now,season,instant=Date.now(),phase=wildlifePhase(now)){
+    const key=wildlifeDayKey(now);
+    if(!wildlifeVisit||wildlifeVisit.day!==key||!Number.isFinite(wildlifeVisit.start)||wildlifeVisit.start>instant){
+      wildlifeVisit={day:key,start:instant,animal:wildlifePick(wildlifeHash('wildlife-welcome:'+key),season,phase)};
+      try{localStorage.setItem(wildlifeVisitKey,JSON.stringify(wildlifeVisit))}catch{}
+    }
+    // First-open encounter persists across reloads but cannot be restarted by them.
+    if(instant-wildlifeVisit.start<4*60000&&wildlifeNames.includes(wildlifeVisit.animal))return wildlifeVisit.animal;
+    const w=wildlifeWindow(now);
+    return w.active?wildlifePick(wildlifeHash('wildlife-animal:'+w.key),season,phase):'none';
+  }
+  const wildlifeOriginal=new WeakMap();
+  let wildlifeLayoutTimer=0,wildlifeMobile=null,wildlifeObserver=null;
+  function wildlifeRestore(group){const orig=wildlifeOriginal.get(group);if(orig!==undefined)group.setAttribute('transform',orig);}
+  function wildlifeMove(group,svg,x,y,height){
+    if(!wildlifeOriginal.has(group))wildlifeOriginal.set(group,group.getAttribute('transform')||'');
+    const matrix=svg.getScreenCTM();if(!matrix)return;
+    const b=group.getBBox();if(!b.height||!b.width)return;
+    const p=new DOMPoint(x,y).matrixTransform(matrix.inverse());
+    const screenScale=Math.hypot(matrix.a,matrix.b);if(!screenScale)return;
+    const scale=height/(b.height*screenScale);
+    group.setAttribute('transform',`translate(${p.x.toFixed(2)} ${p.y.toFixed(2)}) scale(${scale.toFixed(4)}) translate(${(-b.x-b.width/2).toFixed(2)} ${(-b.y-b.height).toFixed(2)})`);
+  }
+  function wildlifeMobileWindow(shell){
+    if(wildlifeMobile)return wildlifeMobile;
+    const source=document.querySelector('.valley-backdrop > .valley-svg');if(!source)return null;
+    const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    svg.setAttribute('viewBox','0 550 1440 310');svg.setAttribute('preserveAspectRatio','xMidYMid slice');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.classList.add('valley-svg');
+    // Only terrain/trees and the original animal group: no extra astronomy, weather or holiday layers.
+    for(const node of source.children){if(node.classList.contains('wildlife-layer')){svg.append(node.cloneNode(true));break;}if(!node.classList.contains('cloudscape'))svg.append(node.cloneNode(true));}
+    const ids=new Map([...svg.querySelectorAll('[id]')].map(n=>[n.id,'pf-wild-window-'+n.id]));
+    for(const n of svg.querySelectorAll('*')){if(n.id)n.id=ids.get(n.id);for(const a of [...n.attributes]){let v=a.value.replace(/url\(#([^)]*)\)/g,(m,id)=>ids.has(id)?`url(#${ids.get(id)})`:m);if(a.localName==='href'&&v[0]==='#'&&ids.has(v.slice(1)))v='#'+ids.get(v.slice(1));if(v!==a.value)n.setAttribute(a.name,v);}}
+    const strip=document.createElement('div');strip.className='pf-wildlife-window';strip.setAttribute('aria-hidden','true');strip.append(svg);shell.append(strip);wildlifeMobile=strip;return strip;
+  }
+  function positionWildlife(){
+    if(document.hidden)return;
+    const body=document.body,animal=body.dataset.wildlife,shell=document.getElementById('pfb2-shell');
+    const special=['mars','cyber','mystic','clockwork','solaria','lost','sakura','corsair'].includes(body.dataset.pfLwWorld)||body.dataset.pfLwCave==='full';
+    const mobile=matchMedia('(max-width:850px)').matches,blades=body.classList.contains('pfb2')&&shell;
+    const enhanced=!!body.dataset.pfLw;
+    // The mobile scenic window is for the original illustrated world only. Enhanced worlds keep their own art.
+    const showWindow=!!(blades&&mobile&&!enhanced&&!special);
+    if(showWindow)wildlifeMobileWindow(shell);
+    body.dataset.pfWildlifeWindow=showWindow?'on':'off';
+    const groups=[...document.querySelectorAll('.valley-backdrop .wildlife-layer > .wildlife')];
+    if(wildlifeMobile)groups.push(...wildlifeMobile.querySelectorAll('.wildlife-layer > .wildlife'));
+    for(const g of groups)if(!g.classList.contains('animal-'+animal)||!blades||special||(mobile&&!wildlifeMobile?.contains(g)))wildlifeRestore(g);
+    if(!blades||special||!wildlifeNames.includes(animal)){delete body.dataset.pfWildlifePlaced;return;}
+    const heightMap={squirrel:49,rabbit:57,deer:83,fox:54,elk:90,coyote:59,owl:52,raccoon:53,bear:72};
+    const active=shell.querySelector('.pfb2-slot.active');
+    if(!active)return;
+    if(showWindow&&wildlifeMobile){
+      const rect=wildlifeMobile.getBoundingClientRect(),g=wildlifeMobile.querySelector('.animal-'+animal);
+      if(g&&rect.width>0){wildlifeMove(g,g.ownerSVGElement,rect.left+rect.width*.65,rect.bottom-(animal==='owl'?21:7),Math.min(animal==='owl'?32:42,heightMap[animal]));}
+      delete body.dataset.pfWildlifePlaced;return;
+    }
+    if(mobile){delete body.dataset.pfWildlifePlaced;return;}
+    const ar=active.getBoundingClientRect(),sr=shell.getBoundingClientRect();
+    const left=Math.max(0,ar.left-Math.max(0,sr.left)),right=Math.max(0,Math.min(innerWidth,sr.right)-ar.right);
+    const region=left>right?[Math.max(0,sr.left),ar.left]:[ar.right,Math.min(innerWidth,sr.right)];
+    const width=region[1]-region[0];if(width<80||sr.bottom<200||sr.top>innerHeight){delete body.dataset.pfWildlifePlaced;return;}
+    const fraction=.38+(wildlifeHash('wildlife-position:'+animal)%25)/100;
+    const x=region[0]+width*fraction;
+    const y=Math.min(sr.bottom-13,innerHeight-23,Math.max(sr.top+210,innerHeight*.88))-(animal==='owl'?45:0);
+    const h=Math.min(heightMap[animal],Math.max(37,(innerHeight-sr.top)*.15),width*.45);
+    // In enhanced core scenes the engine uses the same original artwork for the foreground visitor.
+    body.dataset.pfWildlifePlaced='yes';
+    for(const g of groups){if(!g.classList.contains('animal-'+animal)||wildlifeMobile?.contains(g))continue;const svg=g.ownerSVGElement;if(svg.getBoundingClientRect().width>0)wildlifeMove(g,svg,x,y,h);}
+  }
+  function queueWildlifeLayout(){clearTimeout(wildlifeLayoutTimer);if(!document.hidden)wildlifeLayoutTimer=setTimeout(positionWildlife,100);}
+  function refreshWildlife(now=nachesNow(),season=valleyPrefs.season==='auto'?autoSeason(now):valleyPrefs.season){
+    if(document.hidden)return;
+    const requested=valleyPrefs.wildlife;
+    document.body.dataset.pfWildlifePreference=requested;
+    const animal=requested==='auto'?scheduledWildlife(now,season):wildlifeNames.includes(requested)?requested:'none';
+    if(document.body.dataset.wildlife!==animal)document.body.dataset.wildlife=animal;
+    queueWildlifeLayout();
+  }
+  function startWildlifeLayout(){
+    const shell=document.getElementById('pfb2-shell');
+    if(shell){wildlifeObserver=new MutationObserver(queueWildlifeLayout);wildlifeObserver.observe(shell,{subtree:true,attributes:true,attributeFilter:['aria-pressed']});shell.addEventListener('transitionend',e=>{if(e.target.classList.contains('pfb2-slot'))queueWildlifeLayout()});}
+    window.addEventListener('resize',queueWildlifeLayout,{passive:true});
+    window.addEventListener('scroll',queueWildlifeLayout,{passive:true});
+    document.addEventListener('pf-lw-mode',queueWildlifeLayout);
+    new MutationObserver(queueWildlifeLayout).observe(document.body,{attributes:true,attributeFilter:['data-pf-lw','data-pf-lw-world','data-pf-lw-cave']});
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshWildlife()});
+    setInterval(()=>{if(!document.hidden)refreshWildlife()},15000);
+    queueWildlifeLayout();
   }
   function weatherClass(code,clouds){
     // WMO definitions: code 96/99 explicitly indicate thunderstorms with hail.
@@ -3093,7 +3213,6 @@ body[data-pfview=classic] #pf32-sticky-nav{display:none} @media(min-width:850px)
     const key=`${now.getFullYear()}-${now.getMonth()+1}-${now.getDate()}`;
     const seed=stableHash(key);
     const sky=valleyPrefs.sky==='auto'?(liveWeather?weatherClass(liveWeather.current.weather_code,liveWeather.current.cloud_cover):autoSky(season,seed)):valleyPrefs.sky;
-    const wildlife=valleyPrefs.wildlife==='auto'?autoWildlife(stableHash('animal'+key)):valleyPrefs.wildlife;
     const [dateHoliday,dateHolidayText]=valleyHoliday(now);
     const holiday=valleyPrefs.holiday==='auto'?dateHoliday:valleyPrefs.holiday;
     const names={none:'',newyear:'New Year · fireworks',pokemon:'Pokémon Day · creature parade',mario:'MAR10 Day · portal adventure',starwars:'Star Wars Day · galactic scene',pacman:'PAC-MAN Birthday · retro arcade',tetris:'World Tetris Day · block stacking',sonic:'Sonic Birthday · speed and rings',stpat:'St. Patrick’s Day · rainbow and pot of gold',spring:'Spring · blossom celebration',memorial:'Memorial Day · remembrance',flagday:'Flag Day · waving flags',juneteenth:'Juneteenth · freedom and history',valentine:'Valentine’s Day · hearts in the orchard',earth:'Earth Day · celebrate nature',veterans:'Remembrance · gratitude',independence:'Independence Day · valley celebration',school:'Back to school',halloween:'Halloween · orchard lanterns',thanksgiving:'Thanksgiving · harvest season',winter:'Winter celebrations · orchard lights'};
@@ -3104,11 +3223,11 @@ body[data-pfview=classic] #pf32-sticky-nav{display:none} @media(min-width:850px)
     document.body.dataset.time=night?'night':'day';
     document.body.dataset.frost=(valleyPrefs.sky==='frost'||(valleyPrefs.sky==='auto'&&Number.isFinite(liveWeather?.current?.temperature_2m)&&liveWeather.current.temperature_2m<=32))?'yes':'no';
     document.body.dataset.wind=valleyPrefs.sky==='wind'||(valleyPrefs.sky==='auto'&&Number.isFinite(liveWeather?.current?.wind_speed_10m)&&liveWeather.current.wind_speed_10m>=22)?'strong':'normal';
-    document.body.dataset.wildlife=wildlife;
     document.body.dataset.holiday=holiday;
     document.body.dataset.intensity=valleyPrefs.intensity;
     document.body.dataset.motion=valleyPrefs.motion?'on':'off';
     updateSolarScene();
+    refreshWildlife(now,season);
     const m=now.getMonth()+1,d=now.getDate();
     // Date-based background events are only automatic while both the season and
     // special-day scene are on Automatic. Otherwise a manually chosen scene
@@ -3218,6 +3337,7 @@ body[data-pfview=classic] #pf32-sticky-nav{display:none} @media(min-width:850px)
   });
   byId('weather-refresh').addEventListener('click',()=>{byId('weather-refresh').disabled=true;byId('weather-refresh').textContent='Refreshing…';fetchWeather(true);fetchOfficialAlerts(true)});
   updateValley();
+  startWildlifeLayout();
   if(locationMode==='device')useDeviceLocation();
   else{fetchWeather();fetchOfficialAlerts();}
   // Refresh celestial placement every minute; Earth rotation moves the Moon

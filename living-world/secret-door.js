@@ -36,7 +36,7 @@
     currentMode = mode;
     if (mode === 'original') { clearVisual(); return; }
     try {
-      loader ||= import(new URL('world-engine.js',base).href).catch(e=>{loader=null;throw e});
+      loader ||= import(new URL('world-engine.js?v=wildlife1',base).href).catch(e=>{loader=null;throw e});
       const engine = await loader;
       if (id !== revision || currentMode !== mode) return;
       if (engine.prepare) await engine.prepare();

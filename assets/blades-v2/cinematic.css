@@ -46,3 +46,20 @@ body.pfb2-no-motion #pf32-shelves .pf32-tile{transition:none!important;transform
 body.pfb2 .pfb2-tab:focus-visible{outline:3px solid #fff;outline-offset:-5px;z-index:4}
 body.pfb2-no-motion .pfb2-slot:hover,body.pfb2-no-motion .pfb2-slot:not(.active):hover{filter:none}
 @media(prefers-reduced-motion:reduce){body.pfb2 .pfb2-slot:hover,body.pfb2 .pfb2-slot:not(.active):hover{filter:none}}
+
+/* v32.3 glass polish: reveal the live valley, not a second static header photo.
+   Alpha belongs to paint layers only; icons, text and focus rings stay opaque. */
+body.pfb2 .top{min-height:96px;border-radius:0 0 19px 19px;background:none;box-shadow:none}
+body.pfb2 .top::before{inset:0 0 -1px;border-radius:inherit;background:linear-gradient(180deg,#102a4260,#0a1a324d);mask-image:none;filter:none;box-shadow:inset 0 -1px #d9edff42;}
+body.pfb2[data-time="night"] .top::before,body.pfb2[data-solar="dawn"] .top::before,body.pfb2[data-solar="dusk"] .top::before,body.pfb2[data-pf-lw="enhanced"] .top::before,body.pfb2[data-pf-lw="ultra"] .top::before{background:linear-gradient(180deg,#102a4260,#0a1a324d);filter:none}
+body.pfb2 .pfb2-slot:not(.active){--glass-top:58%;--glass-bottom:69%;background:linear-gradient(90deg,#ffffff37,transparent 12%,transparent 78%,#04122132),linear-gradient(170deg,#ffffff20,transparent 23%,#02091514),linear-gradient(150deg,color-mix(in srgb,var(--blade-color) var(--glass-top),transparent),color-mix(in srgb,var(--blade-dark) var(--glass-bottom),transparent));box-shadow:inset 1px 1px 2px #fff9,inset -3px -2px 6px #0004,0 3px 9px #0005,0 0 10px color-mix(in srgb,var(--blade-light) 48%,transparent);opacity:1}
+body.pfb2 .pfb2-slot:not(.active):has(+.active),body.pfb2 .pfb2-slot.active+.pfb2-slot:not(.active){--glass-top:68%;--glass-bottom:76%}
+body.pfb2 .pfb2-slot:not(.active)::before{opacity:.55}
+body.pfb2 .pfb2-slot:not(.active)>.pfb2-tab{opacity:1;color:#fff;text-shadow:0 1px 2px #05101e,0 2px 5px #000b;background:linear-gradient(170deg,#fff0,transparent 35%)}
+body.pfb2 .pfb2-slot:not(.active)>.pfb2-tab svg{filter:drop-shadow(0 1px 2px #03101b) drop-shadow(0 0 1px #03101b)}
+body.pfb2 .pfb2-slot:not(.active):hover{filter:none;box-shadow:inset 2px 2px 2px #fffa,0 0 14px var(--blade-light),0 5px 12px #0007}
+body.pfb2 .pfb2-slot:not(.active):hover>.pfb2-tab{background:linear-gradient(165deg,#ffffff20,transparent 40%)}
+@media(min-width:1201px){body.pfb2 .pfb2-slot:not(.active){flex-basis:clamp(35px,4.25vw,72px)}body.pfb2 .pfb2-shell{gap:5px}}
+@media(max-width:850px){body.pfb2 .top{min-height:0}body.pfb2 .pfb2-slot:not(.active)>.pfb2-tab{background:linear-gradient(145deg,color-mix(in srgb,var(--blade-color) 65%,transparent),color-mix(in srgb,var(--blade-dark) 79%,transparent));box-shadow:inset 1px 1px 2px #fff6,0 2px 5px #0004}body.pfb2 .pfb2-slot:not(.active):hover>.pfb2-tab{background:linear-gradient(145deg,color-mix(in srgb,var(--blade-color) 73%,transparent),color-mix(in srgb,var(--blade-dark) 83%,transparent))}}
+/* No backdrop-filter on the nine animated blades: preserve Chromebook performance. */
+@media(forced-colors:active){body.pfb2 .pfb2-slot:not(.active),body.pfb2 .pfb2-slot:not(.active)>.pfb2-tab{background:Canvas;color:CanvasText;border-color:CanvasText;text-shadow:none;box-shadow:none}}

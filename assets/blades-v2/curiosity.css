@@ -1,0 +1,33 @@
+/* Curiosity blade: scoped, additive, preserves Glass Polish. */
+body.pfb2 .pfcur-root[hidden],body.pfb2 .pfcur-home[hidden]{display:none!important}
+body.pfb2 .pfcur-active>#activities{display:none!important}
+body.pfb2 .pfcur-root{color:#ecfffa;display:grid;gap:14px;min-width:0}
+body.pfb2 .pfcur-top,body.pfb2 .pfcur-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+body.pfb2 .pfcur-count{font-size:.78rem;color:#d4fff0}
+body.pfb2 .pfcur-feature{position:relative;isolation:isolate;min-height:235px;display:flex;align-items:end;overflow:hidden;border-radius:15px;border:1px solid #99ffe789;background:#092631}
+body.pfb2 .pfcur-feature>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+body.pfb2 .pfcur-feature:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#04191cf5, #06252c99 40%,transparent 100%);z-index:-1}
+body.pfb2 .pfcur-feature-copy{padding:18px;max-width:100%;text-shadow:0 2px 3px #000}
+body.pfb2 .pfcur-feature-copy h2{font-size:clamp(1.2rem,2.1vw,2rem);line-height:1.15;margin:7px 0;color:#fff}
+body.pfb2 .pfcur-feature-copy p{font-size:.9rem;line-height:1.4;margin:0 0 13px;color:#eefdfb}
+body.pfb2 .pfcur-feature-copy small{color:#a1ffda;font-weight:850;letter-spacing:.08em}
+body.pfb2 .pfcur-primary,body.pfb2 .pfcur-secondary{display:inline-flex;align-items:center;text-decoration:none;border-radius:9px;border:1px solid #a4f8df8a;cursor:pointer;padding:9px 12px;min-height:38px;font-size:.85rem;font-weight:800;line-height:1.2}
+body.pfb2 .pfcur-primary{background:#a3f6d7;color:#082c2b;text-shadow:none}body.pfb2 .pfcur-secondary{background:#0a343bd9;color:#eafff6}
+body.pfb2 .pfcur-root h3{margin:0;color:#fff;font-size:1.05rem}
+body.pfb2 .pfcur-shelf{display:flex;gap:9px;overflow-x:auto;min-width:0;padding:1px 0 8px;scroll-snap-type:x proximity}
+body.pfb2 .pfcur-card{flex:0 0 clamp(130px,15vw,220px);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;overflow:hidden;border-radius:10px;background:#092d35;border:1px solid #84f5da66;color:#fff;text-decoration:none;padding-bottom:9px}
+body.pfb2 .pfcur-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}body.pfb2 .pfcur-card small,body.pfb2 .pfcur-card strong{margin:0 9px;overflow-wrap:anywhere}body.pfb2 .pfcur-card small{color:#b1e8da;font-size:.68rem}body.pfb2 .pfcur-card strong{font-size:.88rem;line-height:1.3}
+body.pfb2 .pfcur-note{color:#d0e5e2;font-size:.78rem;line-height:1.45;margin:0}
+body.pfb2 .pfcur-home{margin:0 0 10px}body.pfb2 .pfcur-home-button{display:flex;align-items:center;gap:10px;text-align:left;width:100%;min-height:65px;padding:5px 12px 5px 5px;border:1px solid #b1ffe780;border-radius:12px;background:linear-gradient(105deg,#0c504fe8,#0e2c43e8);color:white;cursor:pointer;overflow:hidden}body.pfb2 .pfcur-home-button img{width:96px;height:54px;object-fit:cover;border-radius:7px}body.pfb2 .pfcur-home-button strong{flex:1;font-size:.9rem}body.pfb2 .pfcur-home-button span{font-size:.75rem;color:#c6ffe8}
+body.pfb2 .pfcur-root :focus-visible,body.pfb2 .pfcur-home :focus-visible{outline:3px solid white;outline-offset:2px}
+@media(min-width:851px){body.pfb2 .pfb2-shell .pfb2-slot:not(.active){flex-basis:clamp(30px,3.85vw,62px)}}
+@media(max-width:850px){body.pfb2 .pfb2-shell{grid-template-columns:repeat(4,minmax(0,1fr))}body.pfb2 .pfb2-shell .pfb2-panel{grid-row:4}.pfcur-feature{min-height:220px!important}.pfcur-home-button span{max-width:105px}.pfcur-card{flex-basis:155px!important}}
+@media(min-width:560px) and (max-width:850px){body.pfb2 .pfb2-shell{grid-template-columns:repeat(6,minmax(0,1fr))}body.pfb2 .pfb2-shell .pfb2-panel{grid-row:3}}
+
+@media(max-width:850px){body.pfb2 .pfb2-shell .pfb2-panel{order:99}}
+
+@media(max-width:850px){body.pfb2 .pfb2-shell{grid-auto-flow:row dense}}
+
+@media(max-width:559px){body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(1)>.pfb2-tab{grid-row:1;grid-column:1}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(2)>.pfb2-tab{grid-row:1;grid-column:2}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(3)>.pfb2-tab{grid-row:1;grid-column:3}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(4)>.pfb2-tab{grid-row:1;grid-column:4}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(5)>.pfb2-tab{grid-row:2;grid-column:1}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(6)>.pfb2-tab{grid-row:2;grid-column:2}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(7)>.pfb2-tab{grid-row:2;grid-column:3}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(8)>.pfb2-tab{grid-row:2;grid-column:4}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(9)>.pfb2-tab{grid-row:3;grid-column:1}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(10)>.pfb2-tab{grid-row:3;grid-column:2}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(11)>.pfb2-tab{grid-row:3;grid-column:3}}
+
+@media(min-width:560px) and (max-width:850px){body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(1)>.pfb2-tab{grid-row:1;grid-column:1}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(2)>.pfb2-tab{grid-row:1;grid-column:2}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(3)>.pfb2-tab{grid-row:1;grid-column:3}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(4)>.pfb2-tab{grid-row:1;grid-column:4}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(5)>.pfb2-tab{grid-row:1;grid-column:5}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(6)>.pfb2-tab{grid-row:1;grid-column:6}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(7)>.pfb2-tab{grid-row:2;grid-column:1}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(8)>.pfb2-tab{grid-row:2;grid-column:2}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(9)>.pfb2-tab{grid-row:2;grid-column:3}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(10)>.pfb2-tab{grid-row:2;grid-column:4}body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(11)>.pfb2-tab{grid-row:2;grid-column:5}}

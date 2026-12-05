@@ -8,6 +8,7 @@ const pfb2 = (() => {
     ['language','ELA','#6834c9','#c9a7ff','#291459','M12 5C8 2 4 3 2 4v15c4-2 7-1 10 1 3-2 6-2 10-1V4c-2-1-6-2-10 1v15'],
     ['science','Science','#237d30','#8dff9a','#103c26','M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3 M7 15h10'],
     ['social','World','#087aa5','#6ee7ff','#073f56','M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M2 12h20M12 2q-9 10 0 20 9-10 0-20'],
+    ['curiosity','Curiosity','#197b76','#83ffe0','#073e45','M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M15 9l-2 4-4 2 2-4z'],
     ['creative','Creative','#b82772','#ff91cf','#501238','M12 3a9 9 0 1 0 0 18h2q2 0 1-3t2-3h2a3 3 0 0 0 2-4c-1-5-5-8-9-8z M6 10h.1M9 6h.1M15 6h.1M18 10h.1'],
     ['arcade','Arcade','#b86108','#ffd278','#582c04','M7 7h10q4 0 5 7l1 3q0 3-3 2l-4-4H8l-4 4q-3 1-3-2l1-3q1-7 5-7z M6 10v5m-2.5-2.5h5M17 10h.1M20 13h.1'],
     ['life','Life Skills','#07836f','#73ffe0','#064639','M15 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4z M5 12l5-3 3 4 5 1m-8-5-2 7-5 4m5-4 6 2 1 4'],
@@ -30,7 +31,7 @@ const pfb2 = (() => {
     activities.before(shell);
     panel=document.createElement('div');panel.id='pfb2-panel';panel.className='pfb2-panel';
     header=document.createElement('div');header.className='pfb2-panel-heading';header.innerHTML='<span class="pfb2-panel-icon"></span><div><strong id="pfb2-title"></strong><small id="pfb2-subtitle"></small></div>';
-    fullButton=document.createElement('button');fullButton.type='button';fullButton.className='pfb2-full-catalog';fullButton.textContent='Full catalog';fullButton.hidden=true;fullButton.onclick=()=>config.fullCatalog();header.append(fullButton);panel.append(header,activities);
+    fullButton=document.createElement('button');fullButton.type='button';fullButton.className='pfb2-full-catalog';fullButton.textContent='Full catalog';fullButton.hidden=true;fullButton.onclick=()=>config.fullCatalog();header.append(fullButton);panel.append(header,activities);if(typeof pfCuriosity!=='undefined')pfCuriosity.init(panel,activities,()=>navigate('curiosity'));
     for(const [id,label,a,b,d,path] of data){
       const slot=document.createElement('div');slot.className='pfb2-slot';slot.dataset.blade=id;
       slot.style.setProperty('--blade-color',a);slot.style.setProperty('--blade-light',b);slot.style.setProperty('--blade-dark',d);
@@ -65,6 +66,8 @@ const pfb2 = (() => {
     const onHome=page==='home'&&!term&&document.body.dataset.pfhome==='true';if(hero)hero.hidden=!onHome;gateways.hidden=!onHome;
     // Keep the original title focusable and visible on filtered results, but don't repeat it on home and landing pages.
     const landing=page.startsWith('dept:')&&!term&&view==='arcade'&&!shelf.hidden; shell.classList.toggle('pfb2-home',onHome);shell.classList.toggle('pfb2-landing',landing);fullButton.hidden=!landing; if(landing&&shelf.nextElementSibling!==deptPanel)shelf.after(deptPanel);else if(!landing&&deptPanel.nextElementSibling!==shelf)shelf.before(deptPanel);
+    const curious=active==='curiosity'&&!term; if(curious){$('pfb2-subtitle').textContent='Discover something remarkable every day.';fullButton.hidden=true;}
+    if(typeof pfCuriosity!=='undefined')pfCuriosity.sync(curious,onHome);
     panel.setAttribute('aria-label',row[1]+' blade');
   }
   function startIntro(replay){

@@ -3478,7 +3478,63 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/crossword-dimensions.webp"
+    },
+    {
+      "id": "chemistry-lab",
+      "title": "Chemistry Lab",
+      "category": "science",
+      "categoryLabel": "Science · Chemistry & Physical Science",
+      "type": "game",
+      "description": "Explore 13 interactive chemistry laboratories with 5,578 practice exercises, 24 science missions and four learning pathways. Balance equations, build atoms and bonds, investigate reactions, and explore pH, gas laws, thermochemistry, equilibrium and electrochemistry. Includes teacher practice settings and local progress reports.",
+      "skills": [
+        "Chemical equations",
+        "Atomic structure",
+        "Chemical reactions",
+        "Quantitative chemistry",
+        "Scientific reasoning"
+      ],
+      "gradeLabel": "Grades 5–12 · Adjustable difficulty",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Solo · Guided, practice, mastery & challenge · Local saves",
+      "icon": "science",
+      "featured": true,
+      "status": "available",
+      "url": "https://jkramer-cloud.github.io/chemistry-lab/",
+      "linkText": "Open Chemistry Lab",
+      "releaseOrder": 66,
+      "audience": "students",
+      "collections": [
+        "physical-science",
+        "investigations"
+      ],
+      "keywords": [
+        "chemistry",
+        "atoms",
+        "elements",
+        "periodic table",
+        "chemical equations",
+        "molecules",
+        "bonding",
+        "stoichiometry",
+        "pH",
+        "gas laws",
+        "thermochemistry",
+        "equilibrium",
+        "electrochemistry",
+        "science",
+        "laboratory"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/chemistry-lab.webp"
     }
   ],
-  "version": "32.4"
+  "version": "32.5"
 }

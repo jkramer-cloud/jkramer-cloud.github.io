@@ -13,6 +13,7 @@ const pfb2 = (() => {
     ['arcade','Arcade','#b86108','#ffd278','#582c04','M7 7h10q4 0 5 7l1 3q0 3-3 2l-4-4H8l-4 4q-3 1-3-2l1-3q1-7 5-7z M6 10v5m-2.5-2.5h5M17 10h.1M20 13h.1'],
     ['life','Life Skills','#07836f','#73ffe0','#064639','M15 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4z M5 12l5-3 3 4 5 1m-8-5-2 7-5 4m5-4 6 2 1 4'],
     ['student','Student','#3f47bf','#a9b1ff','#1b205f','M8 6V4h8v2 M6 6h12q2 0 2 3v12H4V9q0-3 2-3z M4 13h16M8 16h8v3H8z'],
+    ['parent','Parents','#64852d','#c5f39a','#2c4a24','M8 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6z M16 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6z M2 21v-5q0-4 6-4t6 4v5 M14 12q8-1 8 4v5'],
     ['staff','Teacher','#485c79','#c6ddff','#222e46','M3 3h18v13H3z M12 16v5m-5 0h10 M6 12l4-4 3 2 4-4']
   ];
   const icon = path => `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${path}"/></svg>`;
@@ -21,10 +22,62 @@ const pfb2 = (() => {
   const introKey='playforge-blades-intro-v1', motionKey='playforge-blades-motion-v1', soundKey='playforge-blades-sound-v1';
   let active='home', shell, panel, hero, gateways, discovery, header, config, deptPanel, shelf, fullButton, introTimer, introFinishTimer, beforeIntro;
   const slots=new Map(), buttons=new Map();
+  // Parent Blade: static links only. No parent catalog, iframe, or remote requests.
+  const parentBase='https://jkramer-cloud.github.io/playforge-parent-portal/';
+  let parentRoot;
+  const parentSections=[
+    ['game-guide','Educational Games','Find games by grade and subject.','#28566a','M7 8h10q3 0 4 3l2 6q0 3-3 2l-4-4H8l-4 4q-3 1-3-2l2-6q1-3 4-3z M6 10v5m-2.5-2.5h5M17 11h.1M20 14h.1'],
+    ['technology-academy','Technology Academy','School devices, files and apps.','#4e4272','M3 3h18v14H3z M1 20h22M8 20l1-3m7 3-1-3M7 7h10m-10 4h7'],
+    ['homework-help','Homework Help','Coach learning without doing the work.','#75512c','M4 3h12v18H4z M7 7h6M7 11h6M7 15h3M16 16l5-5 2 2-5 5-3 1z'],
+    ['study-skills','Study & Organization','Plan assignments and build habits.','#355a3c','M4 5h16v16H4z M8 2v6m8-6v6M4 10h16M8 15l2 2 5-5'],
+    ['digital-safety','Digital Safety','Privacy, scams and healthy online habits.','#793c45','M12 2l9 4v6q0 6-9 10-9-4-9-10V6z M8 12l3 3 5-6'],
+    ['help-navigator','Help Navigator','Find answers to everyday frustrations.','#2d5c63','M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M15 15l7 7M8 8q0-3 4-2 3 2 0 4l-2 1v1m0 2h.1'],
+    ['family-challenges','Family Challenges','Learn, create and play together.','#365d53','M8 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6z M16 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6z M2 21v-5q0-4 6-4t6 4v5 M14 12q8-1 8 4v5'],
+    ['esports','Understanding Esports','Teams, tournaments and healthy play.','#554777','M7 3h10v8q0 5-5 5t-5-5z M7 5H3v3q0 4 5 4m9-7h4v3q0 4-5 4M12 16v5m-5 0h10']
+  ];
+  function parentStyles(){
+    const style=document.createElement('style');style.id='pfparent-styles';style.textContent=`
+    body.pfb2 .pfparent-active>#activities{display:none!important}
+    #pfparent-root[hidden]{display:none!important}
+    @media(max-width:559px){body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(12)>.pfb2-tab{grid-row:3;grid-column:4}}
+    @media(min-width:560px) and (max-width:850px){body.pfb2 .pfb2-shell>.pfb2-slot:nth-of-type(12)>.pfb2-tab{grid-row:2;grid-column:6}}
+    body.pfb2 .pfparent-root{color:#f3f8f1;min-width:0;display:grid;gap:12px;font-family:inherit}
+    .pfparent-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(14px,2vw,26px);border-radius:16px;border:1px solid #c9e5b86b;background:radial-gradient(ellipse at 100% 0,#73ab6466,transparent 66%),linear-gradient(135deg,#183c32,#12302c);box-shadow:inset 0 1px 0 #ffffff30,0 6px 15px #0004}
+    .pfparent-hero::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(130deg,transparent 0 28px,#b6e5a00a 29px 30px)}
+    .pfparent-kicker{font-size:.66rem;letter-spacing:.17em;text-transform:uppercase;color:#c5f3a2;font-weight:800;margin:0 0 5px}
+    .pfparent-root h2{font-size:clamp(1.45rem,2.8vw,2.4rem);line-height:1.12;margin:0 0 8px;color:#f5fff2;letter-spacing:-.035em}
+    .pfparent-root p{margin:0;color:#e2ede1;font-size:.84rem;line-height:1.5}
+    .pfparent-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+    .pfparent-root a{box-sizing:border-box;text-decoration:none}
+    .pfparent-primary,.pfparent-secondary{display:inline-flex;align-items:center;justify-content:center;border:1px solid #bde4a0;border-radius:8px;padding:10px 13px;min-height:44px;font-size:.8rem;font-weight:800;line-height:1.35}
+    .pfparent-primary{background:#c4eea3;color:#172f20!important}.pfparent-secondary{background:#182e28;color:#edf9e9!important;border-color:#a8d4a06b}
+    .pfparent-heading{margin:1px 0 -3px;font-size:.83rem;letter-spacing:.09em;text-transform:uppercase;color:#e1f4d4;font-weight:800}
+    .pfparent-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:9px}
+    .pfparent-tile{display:grid;grid-template-columns:36px minmax(0,1fr);gap:8px;align-items:start;background:linear-gradient(140deg,var(--pfparent-tint),#11272e 90%);border:1px solid #ffffff45;border-radius:12px;padding:12px;min-height:104px;color:#fff!important;box-shadow:inset 0 1px 0 #fff2,0 3px 7px #0004}
+    .pfparent-tile svg{width:32px;height:32px;fill:none;stroke:#e4f7e8;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}
+    .pfparent-tile strong{display:block;font-size:.88rem;line-height:1.25;margin:0 0 4px;overflow-wrap:anywhere}
+    .pfparent-tile small{display:block;font-size:.73rem;line-height:1.4;color:#ebf1ec}
+    .pfparent-tile span{display:block;margin-top:7px;font-size:.68rem;font-weight:700;color:#c8efac}
+    .pfparent-root a:hover{border-color:#d9ffb8;filter:brightness(1.12)}.pfparent-root a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+    .pfparent-note{font-size:.72rem!important;color:#e3efdf!important;padding:3px 0 8px}
+    @media(forced-colors:active){.pfparent-root a{border:1px solid LinkText!important;color:LinkText!important}.pfparent-root p,.pfparent-root h2,.pfparent-tile small,.pfparent-tile span{color:CanvasText!important}}
+    `;document.head.append(style);
+  }
+  function openParent(show){
+    panel.classList.toggle('pfparent-active',show);
+    if(!show){if(parentRoot)parentRoot.hidden=true;return;}
+    if(!parentRoot){
+      parentRoot=document.createElement('section');parentRoot.id='pfparent-root';parentRoot.className='pfparent-root';parentRoot.setAttribute('aria-label','Parent Resource Center shortcuts');
+      parentRoot.innerHTML=`<div class="pfparent-hero"><div class="pfparent-kicker">PlayForge for families</div><h2>Learning together.</h2><p>Practical help with school technology, homework, digital citizenship and learning at home.</p><div class="pfparent-actions"><a class="pfparent-primary" href="${parentBase}#home">Open Parent Resource Center →</a><a class="pfparent-secondary" href="${parentBase}#help-navigator">Find help by question →</a></div></div><div class="pfparent-heading">Explore parent resources</div><div class="pfparent-grid">${parentSections.map(([id,title,description,tint,path])=>`<a class="pfparent-tile" style="--pfparent-tint:${tint}" href="${parentBase}#${id}">${icon(path)}<div><strong>${title}</strong><small>${description}</small><span>Explore →</span></div></a>`).join('')}</div><div class="pfparent-actions"><a class="pfparent-secondary" lang="es" href="${parentBase}#espanol">Inicio rápido en español →</a></div><p class="pfparent-note">Opens the separate parent resource site. No account required. General educational resources, not an official school records portal.</p>`;
+      panel.insertBefore(parentRoot,$('activities'));
+    }
+    parentRoot.hidden=false;
+  }
   function init(c){
     if(PFB2_LEGACY)return;
     config=c; const activities=$('activities'); if(!activities)throw Error('Missing activities section');
     document.body.classList.add('pfb2');
+    parentStyles();
     document.body.classList.toggle('pfb2-no-motion',read(motionKey,'on')==='off');
     // Move existing DOM nodes, not copies. All IDs, handlers and game data stay intact.
     shell=document.createElement('div');shell.id='pfb2-shell';shell.className='pfb2-shell';shell.setAttribute('aria-label','PlayForge Blades departments');
@@ -44,7 +97,7 @@ const pfb2 = (() => {
     hero=document.querySelector('main > .hero');if(hero)$('pf32-hub').before(hero);
     shelf=$('pf32-shelves');deptPanel=$('pf32-dept-panel'); discovery=$('pf33-discover'); if(discovery)shelf.after(discovery);
     const g=$('pf34-gateways');gateways=document.createElement('details');gateways.className='pfb2-gateways';gateways.innerHTML='<summary>Illustrated department gallery</summary>';discovery.after(gateways);gateways.append(g);
-    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · V32.3</span>';shell.after(footer);
+    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · V32.3 + PARENTS</span>';shell.after(footer);
     // Hidden previous layout selection remains in the original source; URL flag is an explicit recovery mode.
     const options=document.createElement('button');options.type='button';options.className='pfb2-settings-button';options.textContent='⚙ Startup';options.addEventListener('click',()=> $('pfb2-prefs').showModal());document.querySelector('.header-actions').append(options);
     document.body.insertAdjacentHTML('beforeend',`<dialog id="pfb2-prefs" class="pfb2-prefs"><form method="dialog"><header><h2>PlayForge startup</h2><button aria-label="Close startup settings">×</button></header></form><label><input id="pfb2-intro-enabled" type="checkbox"> Play intro when opening PlayForge</label><label><input id="pfb2-motion-enabled" type="checkbox"> Animate blades and intro (if system allows)</label><label><input id="pfb4-sound-enabled" type="checkbox"> Enable startup sound (optional)</label><button type="button" id="pfb2-replay">Replay startup</button><p>Sound is off by default. Browsers may block sound until you interact; use Replay startup to hear it. System reduced-motion settings take priority.</p></dialog><div id="pfb2-intro" class="pfb2-intro" role="dialog" aria-modal="true" aria-label="PlayForge startup" hidden><div class="pfb2-intro-sky"></div><div class="pfb2-ring"></div><div class="pfb2-ring pfb2-ring-gold"></div><div class="pfb2-sweep"></div><div class="pfb4-horizon"></div><div class="pfb4-trail pfb4-trail-blue"></div><div class="pfb4-trail pfb4-trail-gold"></div><div class="pfb4-particles" aria-hidden="true"></div><div class="pfb2-intro-mark"><div class="pfb4-logo"><img id="pfb4-logo-source" src="assets/branding/playforge-logo.webp" alt="PlayForge, with your adventurer and three dogs"><canvas id="pfb4-logo-canvas" width="1000" height="323" aria-hidden="true" hidden></canvas></div><span>LEARN · PLAY · CREATE · EXPLORE</span><small id="pfb4-edition" hidden></small></div><button id="pfb2-skip" type="button">Skip intro ↵</button></div>`);
@@ -68,6 +121,9 @@ const pfb2 = (() => {
     const landing=page.startsWith('dept:')&&!term&&view==='arcade'&&!shelf.hidden; shell.classList.toggle('pfb2-home',onHome);shell.classList.toggle('pfb2-landing',landing);fullButton.hidden=!landing; if(landing&&shelf.nextElementSibling!==deptPanel)shelf.after(deptPanel);else if(!landing&&deptPanel.nextElementSibling!==shelf)shelf.before(deptPanel);
     const curious=active==='curiosity'&&!term; if(curious){$('pfb2-subtitle').textContent='Discover something remarkable every day.';fullButton.hidden=true;}
     if(typeof pfCuriosity!=='undefined')pfCuriosity.sync(curious,onHome);
+    const parent=active==='parent'&&!term;
+    if(parent){$('pfb2-title').textContent='Parent Resource Center';$('pfb2-subtitle').textContent='Support learning at home.';fullButton.hidden=true;}
+    openParent(parent);
     panel.setAttribute('aria-label',row[1]+' blade');
   }
   function startIntro(replay){

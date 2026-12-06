@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-06",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -3420,7 +3420,65 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/solitaire-legends.webp"
+    },
+    {
+      "id": "crossword-dimensions",
+      "title": "Crossword Dimensions",
+      "category": "ela",
+      "categoryLabel": "ELA · Vocabulary & Word Games",
+      "type": "game",
+      "description": "Rotate a 3D crossword cube and solve clues that wrap around corners across six connected faces. Explore grades 3–12, daily puzzles, subject-specific vocabulary, personalized review, achievements and unlockable cube materials. Includes guided learning, a flat crossword view and portable local saves.",
+      "skills": [
+        "Academic vocabulary",
+        "Spelling",
+        "Reading comprehension",
+        "Spatial reasoning"
+      ],
+      "gradeLabel": "Grades 3–12 · Adjustable cube size",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Solo · Daily, practice & review · Local saves",
+      "icon": "wordquest",
+      "featured": true,
+      "status": "available",
+      "url": "https://jkramer-cloud.github.io/crossword-dimensions/",
+      "linkText": "Play Crossword Dimensions",
+      "releaseOrder": 65,
+      "audience": "students",
+      "collections": [
+        "grammar",
+        "reading",
+        "puzzles"
+      ],
+      "keywords": [
+        "crossword",
+        "cube",
+        "3d",
+        "vocabulary",
+        "spelling",
+        "daily",
+        "word puzzle",
+        "science",
+        "math",
+        "chemistry",
+        "biology",
+        "physics",
+        "geometry",
+        "algebra",
+        "computer science",
+        "social studies",
+        "technology"
+      ],
+      "discovery": {
+        "sessionMinutes": 10,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/crossword-dimensions.webp"
     }
   ],
-  "version": "32.2"
+  "version": "32.4"
 }

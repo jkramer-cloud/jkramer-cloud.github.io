@@ -66,18 +66,18 @@
         "arithmetic",
         "boards"
       ],
-      "keywords": [
-        "adding",
-        "subtracting",
-        "arithmetic",
-        "facts"
-      ],
       "discovery": {
         "sessionMinutes": 15,
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/addition-subtraction-battleship.webp"
+      "artwork": "assets/card-art/addition-subtraction-battleship.webp",
+      "keywords": [
+        "adding",
+        "subtracting",
+        "arithmetic",
+        "facts"
+      ]
     },
     {
       "id": "multiplication-battleship",
@@ -107,25 +107,24 @@
         "arithmetic",
         "boards"
       ],
-      "keywords": [
-        "times",
-        "tables",
-        "multiplication",
-        "facts"
-      ],
       "discovery": {
         "sessionMinutes": 15,
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/multiplication-battleship.webp"
+      "artwork": "assets/card-art/multiplication-battleship.webp",
+      "keywords": [
+        "times",
+        "tables",
+        "multiplication",
+        "facts"
+      ]
     },
     {
       "id": "periodic-table-battleship",
       "title": "Periodic Table Battleship",
       "category": "science",
       "categoryLabel": "Science · Chemistry & Periodic Table",
-      "type": "game",
       "description": "Find hidden fleets on a real periodic table. Choose elements, solve chemistry challenges, and identify clues. Explore all 118 elements from elementary through high school.",
       "skills": [
         "Elements",
@@ -140,11 +139,12 @@
         "9-12"
       ],
       "mode": "Solo vs computer · 2 players",
-      "icon": "science",
-      "status": "available",
-      "url": "https://jkramer-cloud.github.io/periodic-table-battleship/",
       "linkText": "Play chemistry battleship",
+      "url": "https://jkramer-cloud.github.io/periodic-table-battleship/",
+      "icon": "science",
       "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 4,
       "collections": [
         "physical-science",
@@ -162,7 +162,6 @@
       "title": "Learning Highway",
       "category": "math",
       "categoryLabel": "Math · Arcade Racing",
-      "type": "game",
       "description": "Drive a retro arcade highway, steer through correct math answers, earn coins, and unlock vehicles and paint colors as your skills grow.",
       "skills": [
         "Multiplication",
@@ -177,11 +176,12 @@
         "9-12"
       ],
       "mode": "Solo · Keyboard or touchscreen",
-      "icon": "multiply",
-      "status": "available",
-      "url": "https://jkramer-cloud.github.io/learning-highway/",
       "linkText": "Start racing",
+      "url": "https://jkramer-cloud.github.io/learning-highway/",
+      "icon": "multiply",
       "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 5,
       "collections": [
         "arithmetic",
@@ -238,7 +238,6 @@
       "title": "MathDrop Four: Connect to Conquer",
       "category": "math",
       "categoryLabel": "Math · Strategy & Fluency",
-      "type": "game",
       "description": "Play a two-player Connect Four challenge where each move must be earned by solving a math problem. Choose grades and math topics individually, customize boards and pieces, and unlock effects as you improve.",
       "skills": [
         "Math fluency",
@@ -254,11 +253,12 @@
         "9-12"
       ],
       "mode": "Two players · Shared Chromebook",
-      "icon": "connect4",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/mathdrop-four/",
       "linkText": "Play MathDrop Four",
+      "url": "https://jkramer-cloud.github.io/mathdrop-four/",
+      "icon": "connect4",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 13,
       "collections": [
         "arithmetic",
@@ -277,7 +277,6 @@
       "title": "Math Maze Adventures",
       "category": "math",
       "categoryLabel": "Math · Puzzles & Problem Solving",
-      "type": "game",
       "description": "Help a bee, rover, or explorer reach the goal by solving each math room and choosing the correctly labeled corridor. Explore or race through dynamically generated mazes.",
       "skills": [
         "Addition",
@@ -299,6 +298,7 @@
       "icon": "maze",
       "featured": true,
       "status": "available",
+      "type": "game",
       "releaseOrder": 16,
       "collections": [
         "arithmetic",
@@ -417,18 +417,18 @@
         "reading",
         "student-tools"
       ],
-      "keywords": [
-        "reading",
-        "text",
-        "accessibility",
-        "study"
-      ],
       "discovery": {
         "sessionMinutes": 15,
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/ascendant-reader.webp"
+      "artwork": "assets/card-art/ascendant-reader.webp",
+      "keywords": [
+        "reading",
+        "text",
+        "accessibility",
+        "study"
+      ]
     },
     {
       "id": "keyquest-typing",
@@ -459,17 +459,17 @@
         "typing",
         "student-tools"
       ],
-      "keywords": [
-        "keyboard",
-        "typing",
-        "keyboarding"
-      ],
       "discovery": {
         "sessionMinutes": 5,
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/keyquest-typing.webp"
+      "artwork": "assets/card-art/keyquest-typing.webp",
+      "keywords": [
+        "keyboard",
+        "typing",
+        "keyboarding"
+      ]
     },
     {
       "id": "grizzly-rapids",
@@ -501,17 +501,17 @@
         "computer",
         "typing"
       ],
-      "keywords": [
-        "typing",
-        "keyboarding",
-        "rafting"
-      ],
       "discovery": {
         "sessionMinutes": 5,
         "repeatVisits": false,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/grizzly-rapids.webp"
+      "artwork": "assets/card-art/grizzly-rapids.webp",
+      "keywords": [
+        "typing",
+        "keyboarding",
+        "rafting"
+      ]
     },
     {
       "id": "space-type-defender",
@@ -543,25 +543,24 @@
         "computer",
         "typing"
       ],
-      "keywords": [
-        "typing",
-        "keyboarding",
-        "space",
-        "arcade"
-      ],
       "discovery": {
         "sessionMinutes": 5,
         "repeatVisits": false,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/space-type-defender.webp"
+      "artwork": "assets/card-art/space-type-defender.webp",
+      "keywords": [
+        "typing",
+        "keyboarding",
+        "space",
+        "arcade"
+      ]
     },
     {
       "id": "valley-star-scout",
       "title": "Valley Star Scout",
       "category": "science",
       "categoryLabel": "Science · Astronomy & Space Weather",
-      "type": "simulation",
       "description": "Explore tonight’s constellations with an offline star atlas, 7-night weather planning, red night vision, science challenges, and an optional phone-only camera sky finder with compass calibration.",
       "skills": [
         "Constellations and sky navigation",
@@ -577,13 +576,13 @@
         "9-12"
       ],
       "mode": "Solo • Sky Explorer, Star Hunter, Science Lab & phone AR Finder",
-      "icon": "science",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/valley-star-scout/",
       "linkText": "Explore the night sky",
+      "url": "https://jkramer-cloud.github.io/valley-star-scout/",
+      "icon": "science",
+      "featured": true,
+      "status": "available",
+      "type": "simulation",
       "releaseOrder": 39,
-      "audience": "students",
       "collections": [
         "space"
       ],
@@ -592,14 +591,14 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/valley-star-scout.webp"
+      "artwork": "assets/card-art/valley-star-scout.webp",
+      "audience": "students"
     },
     {
       "id": "science-investigation-lab",
       "title": "Science Investigation Lab",
       "category": "science",
       "categoryLabel": "Science · Investigations & Virtual Experiments",
-      "type": "game",
       "description": "Explore eight science investigations. Make predictions, run virtual experiments, analyze measurements and graphs, solve calculations, and defend conclusions with evidence.",
       "skills": [
         "Scientific inquiry",
@@ -615,11 +614,12 @@
         "9-12"
       ],
       "mode": "Solo or small group · Eight investigations",
-      "icon": "science",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/science-investigation-lab/",
       "linkText": "Enter the science lab",
+      "url": "https://jkramer-cloud.github.io/science-investigation-lab/",
+      "icon": "science",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 11,
       "collections": [
         "physical-science",
@@ -637,7 +637,6 @@
       "title": "CSI: Naches",
       "category": "science",
       "categoryLabel": "Science · Forensic Investigation & Evidence",
-      "type": "game",
       "description": "Solve five fictional Yakima Valley science mysteries. Inspect evidence, interview witnesses, run forensic simulations, reconstruct timelines, and defend conclusions with scientific reasoning.",
       "skills": [
         "Scientific inquiry",
@@ -653,11 +652,12 @@
         "9-12"
       ],
       "mode": "Solo or small group · Five 20–30-minute cases",
-      "icon": "csi",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/csi-naches/",
       "linkText": "Open CSI: Naches",
+      "url": "https://jkramer-cloud.github.io/csi-naches/",
+      "icon": "csi",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 12,
       "collections": [
         "physical-science",
@@ -675,7 +675,6 @@
       "title": "Ecosystem Explorer",
       "category": "science",
       "categoryLabel": "Science · Ecosystems",
-      "type": "simulation",
       "description": "A planned interactive simulation for food webs, habitats, and environmental changes.",
       "skills": [
         "Ecosystems",
@@ -690,6 +689,7 @@
       "mode": "Concept · Not yet playable",
       "icon": "ecosystem",
       "status": "planned",
+      "type": "simulation",
       "collections": [
         "life-science"
       ]
@@ -699,7 +699,6 @@
       "title": "Photoshop Skills Studio",
       "category": "design",
       "categoryLabel": "Design & Technology · Photoshop",
-      "type": "tutorial",
       "description": "Future step-by-step photo-editing lessons with visual examples and practice checkpoints.",
       "skills": [
         "Selections",
@@ -713,6 +712,7 @@
       "mode": "In development",
       "icon": "photoshop",
       "status": "planned",
+      "type": "tutorial",
       "collections": [
         "creative"
       ]
@@ -722,7 +722,6 @@
       "title": "Illustrator Design Lab",
       "category": "design",
       "categoryLabel": "Design & Technology · Illustrator",
-      "type": "tutorial",
       "description": "Future guided vector-design lessons for shapes, paths, typography, and layout.",
       "skills": [
         "Vector tools",
@@ -737,6 +736,7 @@
       "mode": "In development",
       "icon": "illustrator",
       "status": "planned",
+      "type": "tutorial",
       "collections": [
         "creative"
       ]
@@ -746,7 +746,6 @@
       "title": "Nachesopoly: Valley Ventures",
       "category": "social",
       "categoryLabel": "Life Skills · Economics & Local Community",
-      "type": "game",
       "description": "Play a Naches Valley property-trading board game with local businesses, rent, improvements, auctions, trades, computer opponents, and 48 community and opportunity cards. Learn money management and strategy while exploring the valley.",
       "skills": [
         "Budgeting",
@@ -760,11 +759,12 @@
         "9-12"
       ],
       "mode": "2–4 players · Human and computer opponents",
-      "icon": "town",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/nachesopoly/",
       "linkText": "Play Nachesopoly",
+      "url": "https://jkramer-cloud.github.io/nachesopoly/",
+      "icon": "town",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 17,
       "collections": [
         "geography",
@@ -783,7 +783,6 @@
       "title": "Spelling Sprint",
       "category": "ela",
       "categoryLabel": "ELA · Spelling & Word Patterns",
-      "type": "game",
       "description": "Race through vocabulary checkpoints using spelling patterns, roots, prefixes, suffixes, and grade-adjusted word challenges.",
       "skills": [
         "Spelling",
@@ -797,8 +796,9 @@
       ],
       "mode": "Solo · Arcade challenge",
       "icon": "spelling",
-      "status": "planned",
       "featured": false,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "grammar"
       ]
@@ -808,7 +808,6 @@
       "title": "Science Circuit Raceway",
       "category": "science",
       "categoryLabel": "Science · Applied Concepts & Racing",
-      "type": "game",
       "description": "Power an arcade racer by interpreting forces, circuits, matter, and energy concepts. Change science topics as new tracks unlock.",
       "skills": [
         "Physics",
@@ -823,8 +822,9 @@
       ],
       "mode": "Solo · Science racer",
       "icon": "circuit",
-      "status": "planned",
       "featured": false,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "physical-science"
       ]
@@ -834,7 +834,6 @@
       "title": "Fitness Quest: Move & Learn",
       "category": "pe",
       "categoryLabel": "PE & Wellness · Movement & Fitness",
-      "type": "game",
       "description": "Complete instructor-guided activity challenges, warm-up decisions, recovery checks, and movement-skill quests through an adventure map.",
       "skills": [
         "Movement skills",
@@ -849,8 +848,9 @@
       ],
       "mode": "Solo or class · Teacher guided",
       "icon": "fitness",
-      "status": "planned",
       "featured": false,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "fitness"
       ]
@@ -860,7 +860,6 @@
       "title": "Strength Lab: Technique Academy",
       "category": "pe",
       "categoryLabel": "PE & Wellness · Strength Education",
-      "type": "tool",
       "description": "Learn weight-room vocabulary, equipment identification, movement technique, spotting principles, and training logs in a coach-supervised program.",
       "skills": [
         "Weight-room safety",
@@ -874,8 +873,9 @@
       ],
       "mode": "Training tool · Coach supervised",
       "icon": "strength",
-      "status": "planned",
       "featured": false,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "fitness"
       ]
@@ -885,7 +885,6 @@
       "title": "Playbook Tactics — Basketball",
       "category": "pe",
       "categoryLabel": "PE & Wellness · Basketball Strategy",
-      "type": "simulation",
       "description": "Learn basketball strategy through 12 coaching challenges, then position players and animate custom plays in a five-on-five play designer.",
       "skills": [
         "Court spacing",
@@ -899,13 +898,13 @@
         "9-12"
       ],
       "mode": "Solo or teams · Basketball strategy",
-      "icon": "playbook",
-      "status": "available",
-      "featured": false,
-      "url": "https://jkramer-cloud.github.io/playbook-tactics/",
       "linkText": "Open basketball playbook",
+      "url": "https://jkramer-cloud.github.io/playbook-tactics/",
+      "icon": "playbook",
+      "featured": false,
+      "status": "available",
+      "type": "simulation",
       "releaseOrder": 19,
-      "audience": "students",
       "collections": [
         "fitness"
       ],
@@ -914,14 +913,14 @@
         "repeatVisits": false,
         "playStyle": "collaborative"
       },
-      "artwork": "assets/card-art/playbook-tactics.webp"
+      "artwork": "assets/card-art/playbook-tactics.webp",
+      "audience": "students"
     },
     {
       "id": "yakima-weather-watch",
       "title": "Yakima Weather Watch",
       "category": "science",
       "categoryLabel": "Science · Weather & Climate",
-      "type": "simulation",
       "description": "Investigate local weather patterns, compare forecast models, read station data, and predict how temperature, wind, and precipitation may change.",
       "skills": [
         "Weather data",
@@ -936,8 +935,9 @@
       ],
       "mode": "Solo · Forecast investigation",
       "icon": "weather",
-      "status": "planned",
       "featured": false,
+      "status": "planned",
+      "type": "simulation",
       "collections": [
         "space"
       ]
@@ -947,7 +947,6 @@
       "title": "Bridge Builder Challenge",
       "category": "science",
       "categoryLabel": "Science · Engineering Design",
-      "type": "simulation",
       "description": "Design and test bridges across 48 engineering missions using wood, steel, cable, and concrete. Reinforce upper and lower trusses, predict outcomes, and solve short engineering challenges.",
       "skills": [
         "Engineering design",
@@ -961,13 +960,13 @@
         "9-12"
       ],
       "mode": "Solo · 48 missions · Engineering lab",
-      "icon": "bridge",
-      "status": "available",
-      "featured": false,
-      "url": "https://jkramer-cloud.github.io/bridge-builder-challenge/",
       "linkText": "Build a bridge",
+      "url": "https://jkramer-cloud.github.io/bridge-builder-challenge/",
+      "icon": "bridge",
+      "featured": false,
+      "status": "available",
+      "type": "simulation",
       "releaseOrder": 18,
-      "audience": "students",
       "collections": [
         "geometry",
         "physical-science"
@@ -977,14 +976,14 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/bridge-builder-challenge.webp"
+      "artwork": "assets/card-art/bridge-builder-challenge.webp",
+      "audience": "students"
     },
     {
       "id": "budget-bites",
       "title": "Budget Bites",
       "category": "social",
       "categoryLabel": "Life Skills · Cooking & Nutrition",
-      "type": "simulation",
       "description": "Plan meals, shop on a budget, and explore a new interactive Recipe Box! Practice washing, measuring, chopping, stirring, stove safety and serving through a 12-step kitchen lesson, with reset and nutrition reports.",
       "skills": [
         "Meal planning",
@@ -998,36 +997,36 @@
         "9-12"
       ],
       "mode": "Solo · Plan, shop & cook",
-      "icon": "recipe",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/budget-bites/",
       "linkText": "Play Budget Bites",
+      "url": "https://jkramer-cloud.github.io/budget-bites/",
+      "icon": "recipe",
+      "featured": true,
+      "status": "available",
+      "type": "simulation",
       "releaseOrder": 28,
-      "audience": "students",
       "collections": [
         "economics",
         "practical"
-      ],
-      "keywords": [
-        "food",
-        "cooking",
-        "budget",
-        "money"
       ],
       "discovery": {
         "sessionMinutes": 30,
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/budget-bites.webp"
+      "artwork": "assets/card-art/budget-bites.webp",
+      "keywords": [
+        "food",
+        "cooking",
+        "budget",
+        "money"
+      ],
+      "audience": "students"
     },
     {
       "id": "budget-builder-market",
       "title": "Budget Builder Market",
       "category": "social",
       "categoryLabel": "Life Skills · Personal Finance",
-      "type": "game",
       "description": "Make simulated spending, saving, tax, and opportunity-cost decisions while trying to meet a monthly budget and long-term goals.",
       "skills": [
         "Budgeting",
@@ -1041,8 +1040,9 @@
       ],
       "mode": "Solo · Decision game",
       "icon": "budget",
-      "status": "planned",
       "featured": false,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "economics"
       ]
@@ -1095,22 +1095,21 @@
       "linkText": "Open team scorekeeper",
       "url": "https://jkramer-cloud.github.io/team-scorekeeper/",
       "icon": "scorekeeper",
+      "featured": false,
       "status": "available",
       "type": "tool",
       "releaseOrder": 20,
-      "audience": "staff",
-      "featured": false,
       "collections": [
         "educator-tools"
       ],
-      "artwork": "assets/card-art/team-scorekeeper.webp"
+      "artwork": "assets/card-art/team-scorekeeper.webp",
+      "audience": "staff"
     },
     {
       "id": "valley-life-journey",
       "title": "Valley Life Journey",
       "category": "social",
       "categoryLabel": "Life Skills · Career & Money Choices",
-      "type": "game",
       "description": "Spin along a winding life-path board, choose a career, manage paychecks and surprises, and build a balanced future through saving, learning, wellbeing, and community.",
       "skills": [
         "Life decisions",
@@ -1124,13 +1123,13 @@
         "9-12"
       ],
       "mode": "Solo vs computer · 1–4 local players",
-      "icon": "lifejourney",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/valley-life-journey/",
       "linkText": "Play Valley Life Journey",
+      "url": "https://jkramer-cloud.github.io/valley-life-journey/",
+      "icon": "lifejourney",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 22,
-      "audience": "students",
       "collections": [
         "economics",
         "adventure",
@@ -1141,14 +1140,14 @@
         "repeatVisits": true,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/valley-life-journey.webp"
+      "artwork": "assets/card-art/valley-life-journey.webp",
+      "audience": "students"
     },
     {
       "id": "immortal-snail-chess-3d",
       "title": "Chess Academy",
       "category": "strategy",
       "categoryLabel": "Strategy & Logic · Chess Academy",
-      "type": "game",
       "description": "Start with beginner-friendly chess, then try immortal snails, speed-changing hungry snails, and floating tri-level boards. Optional guided lessons.",
       "skills": [
         "Chess fundamentals",
@@ -1162,34 +1161,34 @@
         "9-12"
       ],
       "mode": "Guided lessons · Solo & local multiplayer",
-      "icon": "snailchess",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/immortal-snail-chess-3d/",
       "linkText": "Enter Chess Academy",
+      "url": "https://jkramer-cloud.github.io/immortal-snail-chess-3d/",
+      "icon": "snailchess",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 23,
-      "audience": "students",
       "collections": [
         "boards"
-      ],
-      "keywords": [
-        "chess",
-        "board",
-        "strategy"
       ],
       "discovery": {
         "sessionMinutes": 15,
         "repeatVisits": true,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/immortal-snail-chess-3d.webp"
+      "artwork": "assets/card-art/immortal-snail-chess-3d.webp",
+      "keywords": [
+        "chess",
+        "board",
+        "strategy"
+      ],
+      "audience": "students"
     },
     {
       "id": "ela-writing-workshop",
       "title": "ELA Writing Workshop",
       "category": "ela",
       "categoryLabel": "ELA · Writing & Text Evidence",
-      "type": "tool",
       "description": "Build stronger reading responses with guided RACES (grades 5–6) or RACECES (grades 7–8). Practice with original genre stories, collect evidence, revise with writing checklists, and export your paragraph.",
       "skills": [
         "RACES & RACECES",
@@ -1205,10 +1204,10 @@
       "linkText": "Open Writing Workshop",
       "url": "https://jkramer-cloud.github.io/ela-writing-workshop/",
       "icon": "writing",
-      "status": "available",
       "featured": true,
+      "status": "available",
+      "type": "tool",
       "releaseOrder": 24,
-      "audience": "students",
       "collections": [
         "grammar",
         "reading",
@@ -1220,14 +1219,14 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/ela-writing-workshop.webp"
+      "artwork": "assets/card-art/ela-writing-workshop.webp",
+      "audience": "students"
     },
     {
       "id": "crossy-words",
       "title": "Crossy Words",
       "category": "ela",
       "categoryLabel": "ELA · Grammar & Language",
-      "type": "game",
       "description": "Hop across lively voxel worlds, avoid traffic and trains, and solve grammar challenges from grades 3–12. Choose your arcade difficulty, unlock 576 character variations, and earn world achievements.",
       "skills": [
         "Grammar",
@@ -1242,13 +1241,13 @@
         "9-12"
       ],
       "mode": "Solo · Arcade & Practice · 16 worlds",
-      "icon": "crossy",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/crossy-words/",
       "linkText": "Play Crossy Words",
+      "url": "https://jkramer-cloud.github.io/crossy-words/",
+      "icon": "crossy",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 25,
-      "audience": "students",
       "collections": [
         "grammar",
         "puzzles"
@@ -1258,7 +1257,8 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/crossy-words.webp"
+      "artwork": "assets/card-art/crossy-words.webp",
+      "audience": "students"
     },
     {
       "id": "stackline-dimensional-tic-tac-toe",
@@ -1280,14 +1280,13 @@
         "9-12"
       ],
       "mode": "Solo vs computer · 2–5 players · Reasoning Lab",
+      "linkText": "Play Stackline",
+      "url": "https://jkramer-cloud.github.io/stackline-dimensional-tic-tac-toe/",
       "icon": "stackline",
+      "featured": true,
       "status": "available",
       "type": "game",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/stackline-dimensional-tic-tac-toe/",
-      "linkText": "Play Stackline",
       "releaseOrder": 26,
-      "audience": "students",
       "collections": [
         "boards"
       ],
@@ -1296,14 +1295,14 @@
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/stackline-dimensional-tic-tac-toe.webp"
+      "artwork": "assets/card-art/stackline-dimensional-tic-tac-toe.webp",
+      "audience": "students"
     },
     {
       "id": "math-rush-endless-run",
       "title": "Math Rush: Endless Run",
       "category": "math",
       "categoryLabel": "Math · Arcade Challenge",
-      "type": "game",
       "description": "Dash through five changing worlds! Collect coins, jump crates, slide under barriers, dodge trains, and choose the correct math-answer lane. Unlock runners, outfits, hats, props, boards, and trails in the Style Studio. How far can you go?",
       "skills": [
         "Math fluency",
@@ -1317,13 +1316,13 @@
         "6-8"
       ],
       "mode": "Solo · Endless runner & Style Studio",
-      "icon": "mathrush",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/math-rush-endless-run/",
       "linkText": "Play Math Rush",
+      "url": "https://jkramer-cloud.github.io/math-rush-endless-run/",
+      "icon": "mathrush",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 29,
-      "audience": "students",
       "collections": [
         "arithmetic",
         "math-adventures"
@@ -1333,14 +1332,14 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/math-rush-endless-run.webp"
+      "artwork": "assets/card-art/math-rush-endless-run.webp",
+      "audience": "students"
     },
     {
       "id": "valley-word-quest",
       "title": "Valley Word Quest: Daily Dash",
       "category": "ela",
       "categoryLabel": "ELA · Vocabulary & Word Games",
-      "type": "game",
       "description": "A new word puzzle every day for each grade, with seasonal themes, timed word challenges, daily calendar, win streaks, achievements, and a celebratory finish. Build vocabulary with gradually longer words from grades 3–12.",
       "skills": [
         "Vocabulary",
@@ -1354,13 +1353,13 @@
         "9-12"
       ],
       "mode": "Solo · One puzzle per grade each day",
-      "icon": "wordquest",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/valley-word-quest/",
       "linkText": "Play today’s word puzzle",
+      "url": "https://jkramer-cloud.github.io/valley-word-quest/",
+      "icon": "wordquest",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 30,
-      "audience": "students",
       "collections": [
         "grammar",
         "reading",
@@ -1371,14 +1370,14 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/valley-word-quest.webp"
+      "artwork": "assets/card-art/valley-word-quest.webp",
+      "audience": "students"
     },
     {
       "id": "worksheet-forge",
       "title": "Worksheet Forge",
       "category": "general",
       "categoryLabel": "Teacher Tools · Printable Practice",
-      "type": "tool",
       "description": "Create differentiated math, vocabulary, grammar, and review worksheets with answer keys and printable layouts.",
       "skills": [
         "Worksheet design",
@@ -1394,20 +1393,20 @@
       ],
       "mode": "Teacher builds · Print or self-check",
       "icon": "writing",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 1
     },
     {
       "id": "classroom-bingo-builder",
       "title": "Classroom Bingo Builder",
       "category": "general",
       "categoryLabel": "Teacher Tools · Bingo & Review",
-      "type": "tool",
       "description": "Turn class vocabulary, math facts, historical events, or science terms into unique bingo boards for print or device play.",
       "skills": [
         "Vocabulary",
@@ -1423,20 +1422,20 @@
       ],
       "mode": "Projector & print · Custom boards",
       "icon": "quiz",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 1
     },
     {
       "id": "exit-ticket-express",
       "title": "Exit Ticket Express",
       "category": "general",
       "categoryLabel": "Teacher Tools · Formative Assessment",
-      "type": "tool",
       "description": "Build a two- to five-question exit ticket with quick self-checking or printable response slips.",
       "skills": [
         "Formative assessment",
@@ -1451,20 +1450,20 @@
       ],
       "mode": "Teacher creates · Device or print",
       "icon": "writing",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 1
     },
     {
       "id": "task-card-scoot",
       "title": "Task Card Scoot",
       "category": "general",
       "categoryLabel": "Teacher Tools · Stations & Practice",
-      "type": "tool",
       "description": "Digitize classroom task-card sets into randomized stations with timers, answer reveals, and optional printable recording sheets.",
       "skills": [
         "Station rotation",
@@ -1480,20 +1479,20 @@
       ],
       "mode": "Stations · Individual or pairs",
       "icon": "quiz",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 1
     },
     {
       "id": "word-puzzle-maker",
       "title": "Word Puzzle Maker",
       "category": "ela",
       "categoryLabel": "ELA · Custom Word Searches & Crosswords",
-      "type": "tool",
       "description": "Paste spelling or vocabulary lists to generate playable or printable word searches and crosswords with teacher answer keys.",
       "skills": [
         "Vocabulary",
@@ -1509,21 +1508,21 @@
       ],
       "mode": "Teacher builds · Digital & print",
       "icon": "spelling",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "grammar",
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 1
     },
     {
       "id": "flashcard-match-studio",
       "title": "Flashcard & Match Studio",
       "category": "general",
       "categoryLabel": "Teacher Tools · Custom Review Cards",
-      "type": "tool",
       "description": "Build picture, definition, formula, and term cards; switch between flashcards, memory match, and sort-and-pair games.",
       "skills": [
         "Recall",
@@ -1539,20 +1538,20 @@
       ],
       "mode": "Solo or shared device · Custom sets",
       "icon": "puzzle",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 1
     },
     {
       "id": "classroom-randomizer",
       "title": "Classroom Randomizer",
       "category": "general",
       "categoryLabel": "Teacher Tools · Routines & Organization",
-      "type": "tool",
       "description": "Combine a classroom spinner, dice, timers, team generator, and random question picker without requiring student accounts.",
       "skills": [
         "Classroom routines",
@@ -1568,20 +1567,20 @@
       ],
       "mode": "Projected classroom utility",
       "icon": "quiz",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 1
     },
     {
       "id": "rubric-reflection-studio",
       "title": "Rubric & Reflection Studio",
       "category": "design",
       "categoryLabel": "Teacher Tools · Feedback & Reflection",
-      "type": "tool",
       "description": "Draft customizable rubrics, student checklists, and reflection prompts; save locally and print classroom-ready copies.",
       "skills": [
         "Rubrics",
@@ -1596,20 +1595,20 @@
       ],
       "mode": "Teacher builder · Printable checklists",
       "icon": "writing",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 1
     },
     {
       "id": "escape-room-builder",
       "title": "Classroom Escape Room Builder",
       "category": "strategy",
       "categoryLabel": "Teacher Tools · Puzzle-Based Review",
-      "type": "tool",
       "description": "Turn teacher-written clues, codes, and subject questions into a multi-lock digital classroom escape room.",
       "skills": [
         "Problem solving",
@@ -1624,20 +1623,20 @@
       ],
       "mode": "Pairs or teams · Custom puzzles",
       "icon": "detective",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 1
     },
     {
       "id": "four-corners-debate",
       "title": "Four Corners Challenge",
       "category": "general",
       "categoryLabel": "Paper-to-Digital · Discussion & Opinion",
-      "type": "game",
       "description": "Digitize the classic Four Corners activity with projected prompts, four choices, reasons, and discussion rounds.",
       "skills": [
         "Discussion",
@@ -1652,20 +1651,20 @@
       ],
       "mode": "Whole class · Projected prompt",
       "icon": "quiz",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "paper",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "paper",
+      "roadmapFresh": 1
     },
     {
       "id": "logic-grid-lab",
       "title": "Logic Grid Lab",
       "category": "strategy",
       "categoryLabel": "Strategy · Paper Logic Puzzles",
-      "type": "game",
       "description": "Solve original deduction grids by crossing out clues, comparing possibilities, and explaining each conclusion.",
       "skills": [
         "Deduction",
@@ -1680,20 +1679,20 @@
       ],
       "mode": "Solo or pairs · Logic-grid puzzles",
       "icon": "puzzle",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "paper",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "puzzles"
-      ]
+      ],
+      "roadmapGroup": "paper",
+      "roadmapFresh": 1
     },
     {
       "id": "roll-and-write-arcade",
       "title": "Roll & Write Arcade",
       "category": "math",
       "categoryLabel": "Math · Dice & Pencil Games",
-      "type": "game",
       "description": "Play digitized dice-and-pencil favorites with number targets, score sheets, probability choices, and turn-based modes.",
       "skills": [
         "Number sense",
@@ -1708,20 +1707,20 @@
       ],
       "mode": "Solo or local players · Dice games",
       "icon": "addsub",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "paper",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "boards"
-      ]
+      ],
+      "roadmapGroup": "paper",
+      "roadmapFresh": 1
     },
     {
       "id": "tangram-table",
       "title": "Tangram Table",
       "category": "math",
       "categoryLabel": "Math · Shapes & Spatial Reasoning",
-      "type": "game",
       "description": "Drag, rotate, and flip tangram pieces to complete silhouettes and learn transformations, symmetry, and geometric reasoning.",
       "skills": [
         "Geometry",
@@ -1736,20 +1735,20 @@
       ],
       "mode": "Solo · Puzzle boards",
       "icon": "puzzle",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "paper",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "geometry"
-      ]
+      ],
+      "roadmapGroup": "paper",
+      "roadmapFresh": 1
     },
     {
       "id": "timeline-shuffle",
       "title": "Timeline Shuffle",
       "category": "socialstudies",
       "categoryLabel": "Social Studies · Timelines & Sequencing",
-      "type": "game",
       "description": "Put events in order, estimate dates, and connect causes with effects across historical periods and teacher-made sets.",
       "skills": [
         "Chronology",
@@ -1764,20 +1763,20 @@
       ],
       "mode": "Solo or teams · Sequence puzzles",
       "icon": "map",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "practice",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "history"
-      ]
+      ],
+      "roadmapGroup": "practice",
+      "roadmapFresh": 1
     },
     {
       "id": "fraction-tiles-lab",
       "title": "Fraction Tiles Lab",
       "category": "math",
       "categoryLabel": "Math · Virtual Manipulatives",
-      "type": "tool",
       "description": "Build with fraction bars, number lines, decimal grids, and equivalent fractions before solving guided practice challenges.",
       "skills": [
         "Fractions",
@@ -1792,20 +1791,20 @@
       ],
       "mode": "Solo · Interactive manipulatives",
       "icon": "mathrush",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "practice",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "fractions"
-      ]
+      ],
+      "roadmapGroup": "practice",
+      "roadmapFresh": 1
     },
     {
       "id": "graph-detective",
       "title": "Graph Detective",
       "category": "math",
       "categoryLabel": "Math · Data & Statistics",
-      "type": "game",
       "description": "Turn classroom data into graphs, spot misleading scales, and practice mean, median, mode, and data interpretation.",
       "skills": [
         "Graphing",
@@ -1820,20 +1819,20 @@
       ],
       "mode": "Solo or pairs · Data puzzles",
       "icon": "budget",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "practice",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "geometry"
-      ]
+      ],
+      "roadmapGroup": "practice",
+      "roadmapFresh": 1
     },
     {
       "id": "coordinate-pixel-art",
       "title": "Coordinate Pixel Quest",
       "category": "math",
       "categoryLabel": "Math · Coordinate Grids & Pixel Art",
-      "type": "game",
       "description": "Explore a fading pixel world, restore eight landmarks by painting ordered-pair coordinates, rebuild the Golden Bridge, uncover hidden stars, and earn XP.",
       "skills": [
         "Ordered pairs",
@@ -1846,11 +1845,12 @@
         "6-8"
       ],
       "mode": "Solo adventure · 8 restoration quests",
-      "icon": "illustrator",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/coordinate-pixel-quest/",
       "linkText": "Explore Pixel Valley",
+      "url": "https://jkramer-cloud.github.io/coordinate-pixel-quest/",
+      "icon": "illustrator",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 41,
       "collections": [
         "geometry",
@@ -1869,7 +1869,6 @@
       "title": "Science CER Notebook",
       "category": "science",
       "categoryLabel": "Science · Claim, Evidence & Reasoning",
-      "type": "tool",
       "description": "Organize predictions, observations, diagrams, and claim-evidence-reasoning responses using reusable lab templates.",
       "skills": [
         "Scientific method",
@@ -1884,20 +1883,20 @@
       ],
       "mode": "Solo or pairs · Export & print",
       "icon": "science",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "practice",
-      "roadmapFresh": 1,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "investigations"
-      ]
+      ],
+      "roadmapGroup": "practice",
+      "roadmapFresh": 1
     },
     {
       "id": "checkers-academy",
       "title": "Checkers Academy Deluxe",
       "category": "strategy",
       "categoryLabel": "Strategy & Logic · Checkers",
-      "type": "game",
       "description": "Play deluxe navy-and-gold checkers with four computer difficulties, two-player matches, 12 tactical puzzles, nine lessons, hints, kings, and unlockable designs.",
       "skills": [
         "Strategy",
@@ -1912,11 +1911,12 @@
         "9-12"
       ],
       "mode": "Solo vs. AI · 2 players · Puzzles",
-      "icon": "checkers",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/checkers-academy/",
       "linkText": "Play deluxe checkers",
+      "url": "https://jkramer-cloud.github.io/checkers-academy/",
+      "icon": "checkers",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 40,
       "collections": [
         "boards"
@@ -1933,7 +1933,6 @@
       "title": "Playbook Tactics: Multi-Sport Expansion",
       "category": "pe",
       "categoryLabel": "PE & Esports · Animated Coaching Playbooks",
-      "type": "tool",
       "description": "Extend Basketball Playbook Tactics into volleyball rotations, baseball defenses, football formations, soccer movement, and wrestling positional sequences with animated diagrams.",
       "skills": [
         "Spatial strategy",
@@ -1948,20 +1947,20 @@
       ],
       "mode": "Coach & student diagram builder",
       "icon": "playbook",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "sports",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "fitness"
-      ]
+      ],
+      "roadmapGroup": "sports",
+      "roadmapFresh": 2
     },
     {
       "id": "team-scorekeeper-multisport",
       "title": "Team Scorekeeper: Multi-Sport Expansion",
       "category": "pe",
       "categoryLabel": "PE & Fitness · Live Game Scorebooks",
-      "type": "tool",
       "description": "Extend Basketball Scorekeeper to volleyball sets and rotations, baseball innings and counts, football drives, soccer events, and wrestling periods and points.",
       "skills": [
         "Statistics",
@@ -1976,20 +1975,20 @@
       ],
       "mode": "Staff-controlled scores · Export/print",
       "icon": "scorekeeper",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "sports",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "sports",
+      "roadmapFresh": 2
     },
     {
       "id": "rhythm-rally",
       "title": "Rhythm Rally",
       "category": "music",
       "categoryLabel": "Music · Rhythm & Beat Game",
-      "type": "game",
       "description": "Tap or press keys to the beat while reading quarter, half, eighth, and sixteenth notes, rests, and changing time signatures.",
       "skills": [
         "Note values",
@@ -2005,20 +2004,20 @@
       ],
       "mode": "Solo · Keyboard and touchscreen",
       "icon": "musicnote",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "note-quest-music-reading",
       "title": "Note Quest: Music Reading Adventure",
       "category": "music",
       "categoryLabel": "Music · Reading Treble & Bass Clefs",
-      "type": "game",
       "description": "Identify notes on a musical staff to guide an explorer through levels. Add treble, bass, accidentals, intervals, and instrument-specific practice.",
       "skills": [
         "Staff reading",
@@ -2033,20 +2032,20 @@
       ],
       "mode": "Solo · Progressive note-reading",
       "icon": "musicstaff",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "virtual-instrument-studio",
       "title": "Virtual Instrument Studio",
       "category": "music",
       "categoryLabel": "Music · Instruments & Sound",
-      "type": "simulation",
       "description": "Play keyboard, xylophone, drum pads, and virtual classroom instruments while exploring pitch, volume, scales, harmony, and timbre.",
       "skills": [
         "Pitch",
@@ -2062,20 +2061,20 @@
       ],
       "mode": "Solo or shared keyboard · Audio on demand",
       "icon": "keyboard",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "simulation",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "beat-lab-composer",
       "title": "Beat Lab: Music Composer",
       "category": "music",
       "categoryLabel": "Music · Digital Composition Studio",
-      "type": "tool",
       "description": "Create original rhythms and melodies with a step sequencer, instrument tracks, tempo controls, musical forms, and project export.",
       "skills": [
         "Composition",
@@ -2090,20 +2089,20 @@
       ],
       "mode": "Compose · Arrange · Save locally",
       "icon": "musicnote",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "ear-training-arcade",
       "title": "Ear Training Arcade",
       "category": "music",
       "categoryLabel": "Music · Listening & Aural Skills",
-      "type": "game",
       "description": "Listen for higher and lower pitches, match intervals, recognize rhythm patterns, and practice melodic memory with guided difficulty.",
       "skills": [
         "Aural discrimination",
@@ -2118,20 +2117,20 @@
       ],
       "mode": "Solo · Listening challenges",
       "icon": "ear",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "music-bingo-builder",
       "title": "Music Bingo Builder",
       "category": "music",
       "categoryLabel": "Music · Teacher Review Game",
-      "type": "tool",
       "description": "Make music vocabulary, instrument, symbol, rhythm, and note-name bingo boards for projector, classroom device, or printable play.",
       "skills": [
         "Music vocabulary",
@@ -2147,21 +2146,21 @@
       ],
       "mode": "Teacher creates · Print or project",
       "icon": "musicstaff",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "music-studio",
         "educator-tools"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "band-practice-companion",
       "title": "Band Practice Companion",
       "category": "music",
       "categoryLabel": "Music · Practice & Tuning Tools",
-      "type": "tool",
       "description": "Combine metronome, reference pitches, practice logs, and an optional microphone tuner with clear consent and no recordings sent to servers.",
       "skills": [
         "Tempo",
@@ -2176,20 +2175,20 @@
       ],
       "mode": "Individual practice · Optional microphone",
       "icon": "musicnote",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "instrument-family-explorer",
       "title": "Instrument Family Explorer",
       "category": "music",
       "categoryLabel": "Music · Orchestra & World Instruments",
-      "type": "simulation",
       "description": "Explore instrument families, listen to original sound samples, compare timbres, and complete listening detective games.",
       "skills": [
         "Instrument families",
@@ -2205,20 +2204,20 @@
       ],
       "mode": "Solo or whole class · Listening lab",
       "icon": "musicnote",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "simulation",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "conductors-challenge",
       "title": "Conductor’s Challenge",
       "category": "music",
       "categoryLabel": "Music · Meter, Tempo & Dynamics",
-      "type": "game",
       "description": "Control a virtual ensemble using tempo, meter, rests, dynamics, and expressive cues. See and hear what changes when the conductor leads.",
       "skills": [
         "Beat patterns",
@@ -2233,20 +2232,20 @@
       ],
       "mode": "Solo · Virtual ensemble",
       "icon": "musicnote",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "sheet-music-studio",
       "title": "Sheet Music Studio",
       "category": "music",
       "categoryLabel": "Music · Notation & Printing",
-      "type": "tool",
       "description": "Build short original melodies on a staff, check note durations by measure, play them back, and export printable sheet music.",
       "skills": [
         "Music notation",
@@ -2261,20 +2260,20 @@
       ],
       "mode": "Compose · Playback · Print",
       "icon": "musicstaff",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "melody-memory-match",
       "title": "Melody Memory Match",
       "category": "music",
       "categoryLabel": "Music · Listening & Memory",
-      "type": "game",
       "description": "Listen to brief original melodies, repeat sequences on a virtual instrument, and recognize matching rhythm or pitch patterns.",
       "skills": [
         "Auditory memory",
@@ -2289,20 +2288,20 @@
       ],
       "mode": "Solo · Listening and repeat",
       "icon": "ear",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "music-history-remix",
       "title": "Music History Remix",
       "category": "music",
       "categoryLabel": "Music · History & Culture",
-      "type": "game",
       "description": "Explore the evolution of musical styles, instruments, and technology using historical timelines, listening comparisons, and creative prompts.",
       "skills": [
         "Music history",
@@ -2317,21 +2316,21 @@
       ],
       "mode": "Explore · Compare · Reflect",
       "icon": "musicstaff",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "music",
-      "roadmapFresh": 2,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "history",
         "music-studio"
-      ]
+      ],
+      "roadmapGroup": "music",
+      "roadmapFresh": 2
     },
     {
       "id": "probability-carnival",
       "title": "Probability Carnival",
       "category": "math",
       "categoryLabel": "Math · Chance & Statistics",
-      "type": "simulation",
       "description": "Run digital carnival games with dice, wheels, and mystery bags. Predict outcomes, collect experimental data, and compare with theoretical probability.",
       "skills": [
         "Probability",
@@ -2346,8 +2345,9 @@
       ],
       "mode": "Solo experiments · Whole-class comparisons",
       "icon": "quiz",
-      "status": "planned",
       "featured": false,
+      "status": "planned",
+      "type": "simulation",
       "roadmapGroup": "practice",
       "roadmapFresh": 3
     },
@@ -2356,7 +2356,6 @@
       "title": "Eco City Architect",
       "category": "science",
       "categoryLabel": "Science · Sustainability & Systems",
-      "type": "simulation",
       "description": "Design a growing town, balance energy, water, green spaces, costs, and residents’ needs, then explore the effects of each planning decision.",
       "skills": [
         "Environmental science",
@@ -2371,21 +2370,21 @@
       ],
       "mode": "Solo builder · Scenario challenges",
       "icon": "science",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "practice",
-      "roadmapFresh": 3,
+      "status": "planned",
+      "type": "simulation",
       "collections": [
         "life-science",
         "physical-science"
-      ]
+      ],
+      "roadmapGroup": "practice",
+      "roadmapFresh": 3
     },
     {
       "id": "cyber-safety-quest",
       "title": "Cyber Safety Quest",
       "category": "design",
       "categoryLabel": "Technology · Digital Citizenship",
-      "type": "game",
       "description": "Solve interactive stories about passwords, privacy, digital footprints, scams, and respectful communication by choosing safe responses.",
       "skills": [
         "Digital citizenship",
@@ -2399,20 +2398,20 @@
       ],
       "mode": "Scenario stories · Practice decisions",
       "icon": "reader",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "practice",
-      "roadmapFresh": 3,
+      "status": "planned",
+      "type": "game",
       "collections": [
         "computer"
-      ]
+      ],
+      "roadmapGroup": "practice",
+      "roadmapFresh": 3
     },
     {
       "id": "storyboard-cinema-studio",
       "title": "Storyboard Cinema Studio",
       "category": "ela",
       "categoryLabel": "ELA & Art · Visual Storytelling",
-      "type": "tool",
       "description": "Build storyboards using comic panels, camera angles, captions, and scene sequencing before writing, filming, or animating a project.",
       "skills": [
         "Story structure",
@@ -2427,20 +2426,20 @@
       ],
       "mode": "Create · Save · Print storyboards",
       "icon": "illustrator",
-      "status": "planned",
       "featured": false,
-      "roadmapGroup": "teacher",
-      "roadmapFresh": 3,
+      "status": "planned",
+      "type": "tool",
       "collections": [
         "creative"
-      ]
+      ],
+      "roadmapGroup": "teacher",
+      "roadmapFresh": 3
     },
     {
       "id": "cipher-quest-codebreakers",
       "title": "Cipher Quest: Codebreakers",
       "category": "strategy",
       "categoryLabel": "Strategy · Cryptography & Logic",
-      "type": "game",
       "description": "Explore three pixel-art mystery regions, crack 30 encrypted transmissions, and uncover the secret of ECHO using Caesar shifts, Pigpen, Morse code, binary, and more.",
       "skills": [
         "Pattern recognition",
@@ -2454,11 +2453,12 @@
         "6-8"
       ],
       "mode": "Solo story adventure · Keyboard or touch · Saved progress",
-      "icon": "puzzle",
-      "status": "available",
-      "featured": true,
-      "url": "https://jkramer-cloud.github.io/cipher-quest-codebreakers/",
       "linkText": "Begin codebreaking",
+      "url": "https://jkramer-cloud.github.io/cipher-quest-codebreakers/",
+      "icon": "puzzle",
+      "featured": true,
+      "status": "available",
+      "type": "game",
       "releaseOrder": 42,
       "collections": [
         "puzzles"
@@ -2475,7 +2475,6 @@
       "title": "Marble Summit",
       "category": "strategy",
       "categoryLabel": "Strategy & Logic · 3D Marble Racing",
-      "type": "game",
       "description": "Race colorful marbles around a six-sided arcade board. Choose human or witty computer rivals, use star shortcuts and the center portal, and switch between 3D and 2D views.",
       "skills": [
         "Strategic planning",
@@ -2490,11 +2489,12 @@
         "9-12"
       ],
       "mode": "2–6 players · Human & AI · 3D / 2D",
+      "linkText": "Race marbles",
+      "url": "https://jkramer-cloud.github.io/marble-summit/",
       "icon": "marble",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/marble-summit/",
-      "linkText": "Race marbles",
+      "type": "game",
       "releaseOrder": 43,
       "collections": [
         "boards"
@@ -2511,7 +2511,6 @@
       "title": "Line Multiplication Lab",
       "category": "math",
       "categoryLabel": "Math · Visual Multiplication & Place Value",
-      "type": "tool",
       "description": "Learn line multiplication with a mini tutorial, 25 practice challenges, a free-work space, and recent history.",
       "skills": [
         "Multiplication",
@@ -2524,36 +2523,36 @@
         "6-8"
       ],
       "mode": "Solo · 5 levels · Saved practice history",
+      "linkText": "Open multiplication lab",
+      "url": "https://jkramer-cloud.github.io/line-multiplication-lab/",
       "icon": "line-math",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/line-multiplication-lab/",
-      "linkText": "Open multiplication lab",
+      "type": "tool",
       "releaseOrder": 44,
       "collections": [
         "arithmetic",
         "student-tools"
-      ],
-      "keywords": [
-        "times",
-        "tables",
-        "multiplication",
-        "visual",
-        "math"
       ],
       "discovery": {
         "sessionMinutes": 5,
         "repeatVisits": false,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/line-multiplication-lab.webp"
+      "artwork": "assets/card-art/line-multiplication-lab.webp",
+      "keywords": [
+        "times",
+        "tables",
+        "multiplication",
+        "visual",
+        "math"
+      ]
     },
     {
       "id": "grammar-kingdom-sentence-siege",
       "title": "Grammar Kingdom: Sentence Siege",
       "category": "ela",
       "categoryLabel": "ELA · Grammar & Sentence Skills",
-      "type": "game",
       "description": "Defend a medieval kingdom in a polished pixel-art tower defense! Place and upgrade defenders, defeat a giant boss, and earn extra Ink by practicing grammar, punctuation, and sentence construction.",
       "skills": [
         "Parts of speech",
@@ -2568,13 +2567,13 @@
         "6-8"
       ],
       "mode": "Solo · 10-level campaign · Student playtest",
+      "linkText": "Defend the kingdom",
+      "url": "https://jkramer-cloud.github.io/grammar-kingdom-sentence-siege/",
       "icon": "castle",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/grammar-kingdom-sentence-siege/",
-      "linkText": "Defend the kingdom",
+      "type": "game",
       "releaseOrder": 45,
-      "audience": "students",
       "collections": [
         "grammar",
         "adventure"
@@ -2584,14 +2583,14 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/grammar-kingdom-sentence-siege.webp"
+      "artwork": "assets/card-art/grammar-kingdom-sentence-siege.webp",
+      "audience": "students"
     },
     {
       "id": "pizza-dough-lab",
       "title": "Pizza Lab: From Dough to Oven",
       "category": "math",
       "categoryLabel": "Math · Cooking & Life Skills",
-      "type": "tool",
       "description": "Design a pizza, calculate dough ingredients, set oven and baking timers, record each bake, and learn what to change next. Includes toppings, recipe history, and pizza-making tutorials.",
       "skills": [
         "Ratios & percentages",
@@ -2606,17 +2605,23 @@
         "9-12"
       ],
       "mode": "Solo · Pizza-making workshop",
+      "linkText": "Open Pizza Lab",
+      "url": "https://jkramer-cloud.github.io/pizza-dough-lab/",
       "icon": "pizza",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/pizza-dough-lab/",
-      "linkText": "Open Pizza Lab",
+      "type": "tool",
       "releaseOrder": 46,
-      "audience": "students",
       "collections": [
         "practical",
         "fractions"
       ],
+      "discovery": {
+        "sessionMinutes": 30,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/pizza-dough-lab.webp",
       "keywords": [
         "cooking",
         "pizza",
@@ -2624,19 +2629,13 @@
         "fractions",
         "measurement"
       ],
-      "discovery": {
-        "sessionMinutes": 30,
-        "repeatVisits": true,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/pizza-dough-lab.webp"
+      "audience": "students"
     },
     {
       "id": "classtempo",
       "title": "ClassTempo: Classroom Timer Studio",
       "category": "general",
       "categoryLabel": "Classroom Tools · Timers & Routines",
-      "type": "tool",
       "description": "Run visual countdowns, saved start-of-class timers, activity routines, and stopwatch sessions. Customize the look, sounds, and fullscreen classroom display.",
       "skills": [
         "Time management",
@@ -2652,16 +2651,17 @@
         "9-12"
       ],
       "mode": "Whole-class display · Saves to this browser",
+      "linkText": "Open ClassTempo",
+      "url": "https://jkramer-cloud.github.io/classtempo/",
       "icon": "timer",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/classtempo/",
-      "linkText": "Open ClassTempo",
+      "type": "tool",
       "releaseOrder": 47,
-      "audience": "students",
       "collections": [
         "educator-tools"
       ],
+      "artwork": "assets/card-art/classtempo.webp",
       "keywords": [
         "timer",
         "countdown",
@@ -2669,14 +2669,13 @@
         "classroom",
         "clock"
       ],
-      "artwork": "assets/card-art/classtempo.webp"
+      "audience": "students"
     },
     {
       "id": "class-compass",
       "title": "Class Compass: Student Planner",
       "category": "general",
       "categoryLabel": "Student Tools · Planner & Organization",
-      "type": "tool",
       "description": "Plan your day and week with seven saved classes, color-coded assignments, long-term project checklists, school calendars, and weekly progress reports. Works without an account.",
       "skills": [
         "Organization",
@@ -2691,16 +2690,22 @@
         "9-12"
       ],
       "mode": "Individual planner · Saves to this browser",
+      "linkText": "Open Class Compass",
+      "url": "https://jkramer-cloud.github.io/class-compass/",
       "icon": "planner",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/class-compass/",
-      "linkText": "Open Class Compass",
+      "type": "tool",
       "releaseOrder": 48,
-      "audience": "students",
       "collections": [
         "student-tools"
       ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/class-compass.webp",
       "keywords": [
         "homework",
         "assignments",
@@ -2708,19 +2713,13 @@
         "planner",
         "checklist"
       ],
-      "discovery": {
-        "sessionMinutes": 5,
-        "repeatVisits": true,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/class-compass.webp"
+      "audience": "students"
     },
     {
       "id": "mathbound-siege-of-the-realms",
       "title": "Mathbound: Siege of the Realms",
       "category": "math",
       "categoryLabel": "Math · Operations & Tower Defense",
-      "type": "game",
       "description": "Defend five fantasy realms in 50 math-powered tower-defense levels! Practice addition, subtraction, multiplication, division, and mixed operations to earn Spark, place heroes, and defeat bosses.",
       "skills": [
         "Addition & subtraction",
@@ -2734,13 +2733,13 @@
         "6-8"
       ],
       "mode": "Solo · 50 levels · Student playtest",
+      "linkText": "Defend the realms",
+      "url": "https://jkramer-cloud.github.io/mathbound-siege-of-the-realms/",
       "icon": "multiply",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/mathbound-siege-of-the-realms/",
-      "linkText": "Defend the realms",
+      "type": "game",
       "releaseOrder": 49,
-      "audience": "students",
       "collections": [
         "arithmetic",
         "adventure",
@@ -2751,14 +2750,14 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/mathbound-siege-of-the-realms.webp?v=31.57"
+      "artwork": "assets/card-art/mathbound-siege-of-the-realms.webp?v=31.57",
+      "audience": "students"
     },
     {
       "id": "color-clash-academy",
       "title": "Color Clash Academy",
       "category": "general",
       "categoryLabel": "Multi-Subject · Strategy & Card Challenges",
-      "type": "game",
       "description": "Match vivid color and action cards, outplay three AI rivals, and power up special moves by answering questions. Play solo, compete in five subject tournaments, or share a device in Pass & Play.",
       "skills": [
         "Math & grammar",
@@ -2772,17 +2771,23 @@
         "6-8"
       ],
       "mode": "Solo · Pass & Play · 5-stage tournament",
+      "linkText": "Play Color Clash",
+      "url": "https://jkramer-cloud.github.io/color-clash-academy/",
       "icon": "cards",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/color-clash-academy/",
-      "linkText": "Play Color Clash",
+      "type": "game",
       "releaseOrder": 50,
-      "audience": "students",
       "collections": [
         "computer",
         "creative"
       ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/color-clash-academy.webp?v=31.59",
       "keywords": [
         "art",
         "graphic",
@@ -2792,19 +2797,13 @@
         "creative",
         "studio"
       ],
-      "discovery": {
-        "sessionMinutes": 15,
-        "repeatVisits": true,
-        "playStyle": "shared-device"
-      },
-      "artwork": "assets/card-art/color-clash-academy.webp?v=31.59"
+      "audience": "students"
     },
     {
       "id": "motion-quest",
       "title": "Motion Quest: Move with the Crew",
       "category": "pe",
       "categoryLabel": "PE & Wellness · Fitness & Mobility",
-      "type": "tool",
       "description": "Move alongside anime-style animal and fantasy coaches! Warm up with stretches, try a guided nine-minute morning flow, and choose beginner-friendly strength variations. Includes timers, voice cues, focus mode, and local progress tracking.",
       "skills": [
         "Mobility & stretching",
@@ -2819,16 +2818,22 @@
         "9-12"
       ],
       "mode": "Solo · Phone or Chromebook · Saves on this device",
+      "linkText": "Start Motion Quest",
+      "url": "https://jkramer-cloud.github.io/motion-quest/",
       "icon": "fitness",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/motion-quest/",
-      "linkText": "Start Motion Quest",
+      "type": "tool",
       "releaseOrder": 51,
-      "audience": "students",
       "collections": [
         "fitness"
       ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/motion-quest.webp?v=31.60",
       "keywords": [
         "exercise",
         "workout",
@@ -2836,19 +2841,13 @@
         "physical",
         "education"
       ],
-      "discovery": {
-        "sessionMinutes": 5,
-        "repeatVisits": true,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/motion-quest.webp?v=31.60"
+      "audience": "students"
     },
     {
       "id": "fieldcraft",
       "title": "Fieldcraft: Survival & Self-Reliance Academy",
       "category": "social",
       "categoryLabel": "Life Skills · Outdoor Education & STEM",
-      "type": "tool",
       "description": "Explore wilderness survival, map and compass skills, Morse code, gardening, food preservation, emergency preparedness and practical STEM. Complete guided learning trails, interactive challenges and achievements in an offline-capable educational field handbook.",
       "skills": [
         "Survival & preparedness",
@@ -2863,16 +2862,22 @@
         "9-12"
       ],
       "mode": "Solo · 80 learning activities · Offline capable",
+      "linkText": "Explore Fieldcraft",
+      "url": "https://jkramer-cloud.github.io/fieldcraft/",
       "icon": "map",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/fieldcraft/",
-      "linkText": "Explore Fieldcraft",
+      "type": "tool",
       "releaseOrder": 52,
-      "audience": "students",
       "collections": [
         "practical"
       ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/fieldcraft.webp?v=31.61",
       "keywords": [
         "survival",
         "wilderness",
@@ -2881,19 +2886,13 @@
         "morse",
         "code"
       ],
-      "discovery": {
-        "sessionMinutes": 15,
-        "repeatVisits": true,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/fieldcraft.webp?v=31.61"
+      "audience": "students"
     },
     {
       "id": "throttle-quest",
       "title": "Throttle Quest",
       "category": "math",
       "categoryLabel": "Math & STEM · Off-Road Hill Climb",
-      "type": "game",
       "description": "Build your motorcycle and conquer 20 off-road courses! Choose tires and upgrades for changing terrain, earn coins, collect bikes, and answer multiplication and ELA questions as you work through your racing career and championships.",
       "skills": [
         "Multiplication & ELA",
@@ -2907,13 +2906,13 @@
         "6-8"
       ],
       "mode": "Solo · 20 courses · Career & garage",
+      "linkText": "Start Throttle Quest",
+      "url": "https://jkramer-cloud.github.io/throttle-quest/",
       "icon": "circuit",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/throttle-quest/",
-      "linkText": "Start Throttle Quest",
+      "type": "game",
       "releaseOrder": 53,
-      "audience": "students",
       "collections": [
         "arithmetic",
         "physical-science",
@@ -2921,6 +2920,12 @@
         "racing",
         "math-adventures"
       ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/throttle-quest.webp?v=31.62",
       "keywords": [
         "motorcycle",
         "dirt",
@@ -2933,19 +2938,13 @@
         "tires",
         "physics"
       ],
-      "discovery": {
-        "sessionMinutes": 15,
-        "repeatVisits": true,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/throttle-quest.webp?v=31.62"
+      "audience": "students"
     },
     {
       "id": "sudoku-quest",
       "title": "Sudoku Quest",
       "category": "strategy",
       "categoryLabel": "Strategy & Logic · Daily Sudoku",
-      "type": "game",
       "description": "Choose a grade 5–12 puzzle and sharpen your reasoning with 4×4, 6×6 or 9×9 Sudoku. Use notes and helpful logic hints, track 25 achievements and daily streaks, and finish one quest each day across all grades.",
       "skills": [
         "Logical reasoning",
@@ -2960,13 +2959,13 @@
         "9-12"
       ],
       "mode": "Solo · One completion per day across all grades",
+      "linkText": "Solve today’s Sudoku",
+      "url": "https://jkramer-cloud.github.io/sudoku-quest/",
       "icon": "puzzle",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/sudoku-quest/",
-      "linkText": "Solve today’s Sudoku",
+      "type": "game",
       "releaseOrder": 54,
-      "audience": "students",
       "collections": [
         "puzzles"
       ],
@@ -2975,14 +2974,14 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/sudoku-quest.webp?v=31.63"
+      "artwork": "assets/card-art/sudoku-quest.webp?v=31.63",
+      "audience": "students"
     },
     {
       "id": "emergency-ready",
       "title": "Emergency Ready",
       "category": "pe",
       "categoryLabel": "Health & Life Skills · First Aid & Preparedness",
-      "type": "tool",
       "description": "Explore first-aid preparedness, guided response design, spoken instructions, training scenarios and kit checklists. Release candidate for adult review only; not medically reviewed. In a real emergency, call 911 and follow the dispatcher.",
       "skills": [
         "First-aid awareness",
@@ -2997,24 +2996,24 @@
         "9-12"
       ],
       "mode": "Review preview · Educational prototype",
+      "linkText": "First aid resources & review",
+      "url": "https://jkramer-cloud.github.io/first-aid.html",
       "icon": "fitness",
       "featured": false,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/first-aid.html",
-      "linkText": "First aid resources & review",
+      "type": "tool",
       "releaseOrder": 55,
-      "audience": "staff",
       "collections": [
         "educator-tools"
       ],
-      "artwork": "assets/card-art/emergency-ready.webp?v=31.64"
+      "artwork": "assets/card-art/emergency-ready.webp?v=31.64",
+      "audience": "staff"
     },
     {
       "id": "techguide",
       "title": "TechGuide: Student Technology Help Desk",
       "category": "general",
       "categoryLabel": "Student Tools · Technology Support",
-      "type": "tool",
       "description": "Troubleshoot Chromebooks, Windows computers, peripherals, Google apps, Photoshop and Illustrator with step-by-step help and interactive visual guides. English and Spanish support; no account or generative AI.",
       "skills": [
         "Troubleshooting",
@@ -3029,18 +3028,24 @@
         "9-12"
       ],
       "mode": "Individual help · Offline-capable · Classroom pilot",
+      "linkText": "Open TechGuide",
+      "url": "https://jkramer-cloud.github.io/techguide/",
       "icon": "techguide",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/techguide/",
-      "linkText": "Open TechGuide",
+      "type": "tool",
       "releaseOrder": 56,
-      "audience": "students",
       "collections": [
         "computer",
         "practical",
         "student-tools"
       ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/techguide.webp?v=31.65",
       "keywords": [
         "computer",
         "help",
@@ -3048,19 +3053,13 @@
         "chromebook",
         "technology"
       ],
-      "discovery": {
-        "sessionMinutes": 5,
-        "repeatVisits": false,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/techguide.webp?v=31.65"
+      "audience": "students"
     },
     {
       "id": "market-masters",
       "title": "Market Masters: Financial Adventure",
       "category": "social",
       "categoryLabel": "Life Skills · Investing & Financial Literacy",
-      "type": "simulation",
       "description": "Start with $10,000 in virtual money. Explore 148 investments, including stocks, ETFs and cryptocurrency, save at the bank, manage debt and retirement, and advance time through a shared simulated economy. Complete financial lessons and school-year challenges, and archive or export your results. All prices are fictional.",
       "skills": [
         "Financial literacy",
@@ -3075,17 +3074,23 @@
         "9-12"
       ],
       "mode": "Solo · Five time modes · Local records & backups",
+      "linkText": "Enter Market Masters",
+      "url": "https://jkramer-cloud.github.io/market-masters/",
       "icon": "budget",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/market-masters/",
-      "linkText": "Enter Market Masters",
+      "type": "simulation",
       "releaseOrder": 57,
-      "audience": "students",
       "collections": [
         "economics",
         "practical"
       ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/market-masters.webp?v=31.66",
       "keywords": [
         "money",
         "stock",
@@ -3094,19 +3099,13 @@
         "financial",
         "literacy"
       ],
-      "discovery": {
-        "sessionMinutes": 15,
-        "repeatVisits": true,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/market-masters.webp?v=31.66"
+      "audience": "students"
     },
     {
       "id": "bracket-forge",
       "title": "Bracket Forge",
       "category": "general",
       "categoryLabel": "Classroom Tools · Tournament Management",
-      "type": "tool",
       "description": "Create tournaments for sports, esports, board games and classroom competitions. Build brackets, organize rosters, track match scores and standings, manage multiple divisions and stations, and project rotating spectator displays. Standalone v1.0 public beta.",
       "skills": [
         "Tournament organization",
@@ -3121,16 +3120,17 @@
         "9-12"
       ],
       "mode": "Tournament director · Local saves & backups",
+      "linkText": "Open Bracket Forge",
+      "url": "https://jkramer-cloud.github.io/bracket-forge/",
       "icon": "scorekeeper",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/bracket-forge/",
-      "linkText": "Open Bracket Forge",
+      "type": "tool",
       "releaseOrder": 58,
-      "audience": "students",
       "collections": [
         "educator-tools"
       ],
+      "artwork": "assets/card-art/bracket-forge.webp?v=31.67",
       "keywords": [
         "tournament",
         "esports",
@@ -3138,14 +3138,13 @@
         "teams",
         "scores"
       ],
-      "artwork": "assets/card-art/bracket-forge.webp?v=31.67"
+      "audience": "students"
     },
     {
       "id": "logic-sweep",
       "title": "Logic Sweep",
       "category": "strategy",
       "categoryLabel": "Strategy & Logic · Minesweeper-Style Deduction",
-      "type": "game",
       "description": "Reveal safe tiles using number clues, flag hidden mines, and practice deduction and risk assessment. Choose four board sizes or make your own; explore four cheerful worlds and get optional reasoning hints from the Deduction Coach.",
       "skills": [
         "Logical deduction",
@@ -3160,34 +3159,34 @@
         "9-12"
       ],
       "mode": "Solo · Classic or Explorer · Offline-capable",
+      "linkText": "Play Logic Sweep",
+      "url": "https://jkramer-cloud.github.io/logic-sweep/",
       "icon": "puzzle",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/logic-sweep/",
-      "linkText": "Play Logic Sweep",
+      "type": "game",
       "releaseOrder": 59,
-      "audience": "students",
       "collections": [
         "puzzles"
-      ],
-      "keywords": [
-        "minesweeper",
-        "logic",
-        "puzzle"
       ],
       "discovery": {
         "sessionMinutes": 5,
         "repeatVisits": false,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/logic-sweep.webp?v=31.68"
+      "artwork": "assets/card-art/logic-sweep.webp?v=31.68",
+      "keywords": [
+        "minesweeper",
+        "logic",
+        "puzzle"
+      ],
+      "audience": "students"
     },
     {
       "id": "beadworks",
       "title": "BeadWorks: Digital Abacus",
       "category": "math",
       "categoryLabel": "Math · Number Sense & Place Value",
-      "type": "tool",
       "description": "Explore four abacus styles with colorful animated beads, customizable learning aids, and interactive math challenges. Practice counting, place value, addition, and subtraction.",
       "skills": [
         "Place value",
@@ -3202,17 +3201,23 @@
         "6-8"
       ],
       "mode": "Solo · Free play & practice · Offline-capable",
+      "linkText": "Open BeadWorks",
+      "url": "https://jkramer-cloud.github.io/beadworks/",
       "icon": "addsub",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/beadworks/",
-      "linkText": "Open BeadWorks",
+      "type": "tool",
       "releaseOrder": 60,
-      "audience": "students",
       "collections": [
         "arithmetic",
         "student-tools"
       ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/beadworks.webp?v=31.69",
       "keywords": [
         "abacus",
         "counting",
@@ -3221,19 +3226,13 @@
         "addition",
         "subtraction"
       ],
-      "discovery": {
-        "sessionMinutes": 5,
-        "repeatVisits": false,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/beadworks.webp?v=31.69"
+      "audience": "students"
     },
     {
       "id": "summit-quest",
       "title": "Summit Quest: The Endless Ascent",
       "category": "general",
       "categoryLabel": "Learning Adventure · Math, ELA & Geography",
-      "type": "game",
       "description": "Climb six worlds, leap across crumbling ledges, master boost pads and momentum portals, and earn energy by answering math, ELA, geography, science and technology questions. Unlock treasure, characters and achievements.",
       "skills": [
         "Math",
@@ -3249,13 +3248,13 @@
         "6-8"
       ],
       "mode": "Solo · Endless platformer · Offline-capable",
+      "linkText": "Play Summit Quest",
+      "url": "https://jkramer-cloud.github.io/summit-quest/",
       "icon": "puzzle",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/summit-quest/",
-      "linkText": "Play Summit Quest",
+      "type": "game",
       "releaseOrder": 61,
-      "audience": "students",
       "collections": [
         "arithmetic",
         "geography",
@@ -3263,6 +3262,12 @@
         "platformers",
         "math-adventures"
       ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/summit-quest.webp?v=31.70",
       "keywords": [
         "jump",
         "platformer",
@@ -3271,19 +3276,13 @@
         "math",
         "grammar"
       ],
-      "discovery": {
-        "sessionMinutes": 5,
-        "repeatVisits": true,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/summit-quest.webp?v=31.70"
+      "audience": "students"
     },
     {
       "id": "peg-quest",
       "title": "Peg Quest",
       "category": "strategy",
       "categoryLabel": "Strategy & Logic · Peg Solitaire",
-      "type": "game",
       "description": "Jump animated marbles across six peg solitaire boards. Choose three difficulty levels and six visual themes, solve verified puzzles, and use optional hints or undo to develop your strategy. Try to finish with just one marble remaining.",
       "skills": [
         "Logical reasoning",
@@ -3298,17 +3297,23 @@
         "9-12"
       ],
       "mode": "Solo · Six boards · Offline-capable",
+      "linkText": "Play Peg Quest",
+      "url": "https://jkramer-cloud.github.io/peg-quest/",
       "icon": "puzzle",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/peg-quest/",
-      "linkText": "Play Peg Quest",
+      "type": "game",
       "releaseOrder": 62,
-      "audience": "students",
       "collections": [
         "boards",
         "puzzles"
       ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": false,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/peg-quest.webp?v=31.71",
       "keywords": [
         "peg",
         "solitaire",
@@ -3316,19 +3321,13 @@
         "jump",
         "puzzle"
       ],
-      "discovery": {
-        "sessionMinutes": 5,
-        "repeatVisits": false,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/peg-quest.webp?v=31.71"
+      "audience": "students"
     },
     {
       "id": "classroom-architect",
       "title": "Classroom Architect",
       "category": "general",
       "categoryLabel": "Classroom Tools · Room Design & Seating",
-      "type": "tool",
       "description": "Design classrooms, computer labs, connected rooms and PE spaces with customizable furniture and editable automatic layouts. Manage shared class rosters, seating rules, attendance, groups and printable charts. Teacher resource; data is stored locally in the browser.",
       "skills": [
         "Classroom design",
@@ -3344,16 +3343,17 @@
         "9-12"
       ],
       "mode": "Teacher tool · Local saves & backups",
+      "linkText": "Open Classroom Architect",
+      "url": "https://jkramer-cloud.github.io/classroom-architect/",
       "icon": "planner",
       "featured": false,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/classroom-architect/",
-      "linkText": "Open Classroom Architect",
+      "type": "tool",
       "releaseOrder": 63,
-      "audience": "staff",
       "collections": [
         "educator-tools"
       ],
+      "artwork": "assets/card-art/classroom-architect.webp?v=31.72",
       "keywords": [
         "seating",
         "chart",
@@ -3367,14 +3367,13 @@
         "teacher",
         "planner"
       ],
-      "artwork": "assets/card-art/classroom-architect.webp?v=31.72"
+      "audience": "staff"
     },
     {
       "id": "solitaire-legends",
       "title": "Solitaire Legends",
       "category": "strategy",
       "categoryLabel": "Strategy & Logic · Classic Card Games",
-      "type": "game",
       "description": "Play seven classic solitaire games: Klondike, Spider, FreeCell, Pyramid, TriPeaks, Golf and Yukon. Explore 17 card collections, 19 playing tables, daily challenges, 51 verified puzzles, personal records and optional large-print Comfort Mode.",
       "skills": [
         "Strategic planning",
@@ -3389,17 +3388,23 @@
         "9-12"
       ],
       "mode": "Solo · Seven games · Offline-capable · Local saves",
+      "linkText": "Play Solitaire Legends",
+      "url": "https://jkramer-cloud.github.io/solitaire-legends/",
       "icon": "puzzle",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/solitaire-legends/",
-      "linkText": "Play Solitaire Legends",
+      "type": "game",
       "releaseOrder": 64,
-      "audience": "students",
       "collections": [
         "boards",
         "puzzles"
       ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/solitaire-legends.webp",
       "keywords": [
         "solitaire",
         "card",
@@ -3414,19 +3419,13 @@
         "patience",
         "logic"
       ],
-      "discovery": {
-        "sessionMinutes": 15,
-        "repeatVisits": true,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/solitaire-legends.webp"
+      "audience": "students"
     },
     {
       "id": "crossword-dimensions",
       "title": "Crossword Dimensions",
       "category": "ela",
       "categoryLabel": "ELA · Vocabulary & Word Games",
-      "type": "game",
       "description": "Rotate a 3D crossword cube and solve clues that wrap around corners across six connected faces. Explore grades 3–12, daily puzzles, subject-specific vocabulary, personalized review, achievements and unlockable cube materials. Includes guided learning, a flat crossword view and portable local saves.",
       "skills": [
         "Academic vocabulary",
@@ -3441,18 +3440,24 @@
         "9-12"
       ],
       "mode": "Solo · Daily, practice & review · Local saves",
+      "linkText": "Play Crossword Dimensions",
+      "url": "https://jkramer-cloud.github.io/crossword-dimensions/",
       "icon": "wordquest",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/crossword-dimensions/",
-      "linkText": "Play Crossword Dimensions",
+      "type": "game",
       "releaseOrder": 65,
-      "audience": "students",
       "collections": [
         "grammar",
         "reading",
         "puzzles"
       ],
+      "discovery": {
+        "sessionMinutes": 10,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/crossword-dimensions.webp",
       "keywords": [
         "crossword",
         "cube",
@@ -3472,19 +3477,13 @@
         "social studies",
         "technology"
       ],
-      "discovery": {
-        "sessionMinutes": 10,
-        "repeatVisits": true,
-        "playStyle": "individual"
-      },
-      "artwork": "assets/card-art/crossword-dimensions.webp"
+      "audience": "students"
     },
     {
       "id": "chemistry-lab",
       "title": "Chemistry Lab",
       "category": "science",
       "categoryLabel": "Science · Chemistry & Physical Science",
-      "type": "game",
       "description": "Explore 13 interactive chemistry laboratories with 5,578 practice exercises, 24 science missions and four learning pathways. Balance equations, build atoms and bonds, investigate reactions, and explore pH, gas laws, thermochemistry, equilibrium and electrochemistry. Includes teacher practice settings and local progress reports.",
       "skills": [
         "Chemical equations",
@@ -3500,17 +3499,23 @@
         "9-12"
       ],
       "mode": "Solo · Guided, practice, mastery & challenge · Local saves",
+      "linkText": "Open Chemistry Lab",
+      "url": "https://jkramer-cloud.github.io/chemistry-lab/",
       "icon": "science",
       "featured": true,
       "status": "available",
-      "url": "https://jkramer-cloud.github.io/chemistry-lab/",
-      "linkText": "Open Chemistry Lab",
+      "type": "game",
       "releaseOrder": 66,
-      "audience": "students",
       "collections": [
         "physical-science",
         "investigations"
       ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/chemistry-lab.webp",
       "keywords": [
         "chemistry",
         "atoms",
@@ -3528,13 +3533,74 @@
         "science",
         "laboratory"
       ],
+      "audience": "students"
+    },
+    {
+      "id": "bubble-blast-academy",
+      "title": "Bubble Blast Academy",
+      "category": "general",
+      "categoryLabel": "Multi-Subject · Arcade Matching & Learning",
+      "description": "Aim, bank shots and pop connected bubbles by matching equivalent math expressions, grammar and vocabulary relationships, or science concepts. Explore 65 modes, six illustrated worlds, eight power-ups, daily challenges, campaigns and classroom practice with local session reports.",
+      "skills": [
+        "Arithmetic & algebra",
+        "Grammar & vocabulary",
+        "Periodic table & chemistry",
+        "Life, Earth & physical science",
+        "Strategy & spatial reasoning"
+      ],
+      "gradeLabel": "Grades 5–12 · Adjustable practice",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Solo · Classic, Math, ELA & Science · Local progress",
+      "linkText": "Play Bubble Blast Academy",
+      "url": "https://jkramer-cloud.github.io/bubble-blast-academy/",
+      "icon": "puzzle",
+      "featured": true,
+      "status": "available",
+      "type": "game",
+      "releaseOrder": 67,
+      "collections": [
+        "arithmetic",
+        "fractions",
+        "math-adventures",
+        "grammar",
+        "physical-science",
+        "life-science",
+        "space",
+        "puzzles"
+      ],
       "discovery": {
-        "sessionMinutes": 15,
+        "sessionMinutes": 10,
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/chemistry-lab.webp"
+      "artwork": "assets/card-art/bubble-blast-academy.webp",
+      "keywords": [
+        "bubble shooter",
+        "bubble",
+        "arcade",
+        "math",
+        "algebra",
+        "fractions",
+        "multiplication",
+        "division",
+        "ELA",
+        "grammar",
+        "vocabulary",
+        "nouns",
+        "science",
+        "periodic table",
+        "chemistry",
+        "biology",
+        "astronomy",
+        "physics",
+        "environmental science"
+      ],
+      "audience": "students"
     }
   ],
-  "version": "32.5"
+  "version": "32.6"
 }

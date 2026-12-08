@@ -1,4 +1,4 @@
-/* PlayForge Living World 0.14 — isolated, opt-in controller. Environment Batch 2. */
+/* PlayForge Living World 0.14 — isolated, opt-in controller. Environment Batch 3. */
 (() => {
   'use strict';
   const script = document.currentScript;
@@ -11,6 +11,18 @@
     const sky = document.createElement('script');
     sky.src = new URL('environment-batch2.js?v=2', base).href;
     sky.async = true;
+    sky.addEventListener('load', () => {
+      const data = document.createElement('script');
+      data.src = new URL('environment-batch3-data.js?v=3', base).href;
+      data.async = true;
+      data.addEventListener('load', () => {
+        const lunar = document.createElement('script');
+        lunar.src = new URL('environment-batch3.js?v=3', base).href;
+        lunar.async = true;
+        document.head.append(lunar);
+      }, {once:true});
+      document.head.append(data);
+    }, {once:true});
     document.head.append(sky);
   }, {once:true});
   document.head.append(repair);

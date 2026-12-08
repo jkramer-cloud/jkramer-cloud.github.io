@@ -3670,7 +3670,58 @@
         "greatest to least"
       ],
       "audience": "students"
+    },
+    {
+      "id": "algebra-siege",
+      "title": "Algebra Siege",
+      "category": "math",
+      "categoryLabel": "Math · Algebra & Strategic Thinking",
+      "description": "Command a fantasy kingdom in a tower defense adventure. Drag towers and coins between territories, open supply chests, divide resources into equal groups and negotiate fair trades to discover unknown values. Explore 16 campaign missions, three battlefields, six tower classes and eight adaptive War Academy skill tracks. Includes hints, undo and local progress reports.",
+      "skills": [
+        "Solving equations",
+        "Variables on both sides",
+        "Inverse operations",
+        "Distributive property",
+        "Strategic planning"
+      ],
+      "gradeLabel": "Grades 6–8 · Algebra practice",
+      "gradeGroups": [
+        "6-8"
+      ],
+      "mode": "Solo · Campaign, tower defense & adaptive practice · Local progress",
+      "linkText": "Play Algebra Siege",
+      "url": "https://jkramer-cloud.github.io/algebra-siege/",
+      "icon": "castle",
+      "featured": true,
+      "status": "available",
+      "type": "game",
+      "releaseOrder": 69,
+      "collections": [
+        "math-adventures",
+        "arithmetic"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/algebra-siege.webp",
+      "keywords": [
+        "algebra",
+        "equations",
+        "balancing equations",
+        "variables",
+        "unknown variable",
+        "inverse operations",
+        "distributive property",
+        "tower defense",
+        "strategy",
+        "orcs",
+        "resource management",
+        "integers"
+      ],
+      "audience": "students"
     }
   ],
-  "version": "32.7"
+  "version": "32.8"
 }

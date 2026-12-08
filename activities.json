@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -3721,7 +3721,61 @@
         "integers"
       ],
       "audience": "students"
+    },
+    {
+      "id": "signature-studio",
+      "title": "Signature Studio",
+      "category": "general",
+      "categoryLabel": "Student Tools · Digital Communication & Design",
+      "description": "Create a readable, professional email signature with 12 layouts, 12 font choices, 22 palettes and 180 customizable footers. Student Edition pre-fills school contact information and offers optional profile photos. Save designs, export a PNG or editable backup, copy formatted content, and follow a six-stage Gmail installation guide. Includes educator and personal editions.",
+      "skills": [
+        "Professional email etiquette",
+        "Typography & layout",
+        "Color contrast",
+        "Digital citizenship",
+        "Digital communication"
+      ],
+      "gradeLabel": "Grades 5–12 · Students, educators & adults",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Individual · Signature design & guided Gmail setup · Local saves",
+      "linkText": "Open Signature Studio",
+      "url": "https://jkramer-cloud.github.io/signature-studio/",
+      "icon": "writing",
+      "featured": true,
+      "status": "available",
+      "type": "tool",
+      "releaseOrder": 70,
+      "collections": [
+        "student-tools",
+        "creative"
+      ],
+      "discovery": {
+        "sessionMinutes": 10,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/signature-studio.webp",
+      "keywords": [
+        "gmail",
+        "email",
+        "signature",
+        "student tools",
+        "digital citizenship",
+        "typography",
+        "design",
+        "communication",
+        "profile picture",
+        "email etiquette",
+        "professional",
+        "school",
+        "footer"
+      ],
+      "audience": "students"
     }
   ],
-  "version": "32.8"
+  "version": "32.9"
 }

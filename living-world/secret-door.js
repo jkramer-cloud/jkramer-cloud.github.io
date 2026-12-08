@@ -1,8 +1,13 @@
-/* PlayForge Living World 0.14 — isolated, opt-in controller. */
+/* PlayForge Living World 0.14 — isolated, opt-in controller. Environment Batch 1. */
 (() => {
   'use strict';
   const script = document.currentScript;
   const base = new URL('./', script.src || document.baseURI || location.href);
+  // Load the rendering repair independently of Living World's opt-in state.
+  const repair = document.createElement('script');
+  repair.src = new URL('environment-batch1.js?v=1', base).href;
+  repair.async = true;
+  document.head.append(repair);
   const prefix = 'playforge.livingWorld.v1.';
   const keys = { daily: prefix+'daily', unlocked: prefix+'unlocked', mode: prefix+'mode' };
   const WINDOW = 15000;

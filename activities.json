@@ -3775,7 +3775,59 @@
         "footer"
       ],
       "audience": "students"
+    },
+    {
+      "id": "conversation-bridge",
+      "title": "Conversation Bridge",
+      "category": "general",
+      "categoryLabel": "Life Skills · Accessibility & Communication",
+      "description": "Find your words and share your thoughts with a visual communication aid. Build messages using picture buttons and guided vocabulary for ten everyday situations, or type with oversized keyboards. Includes customizable names and phrases, text-to-speech, printable communication charts and offline-capable installation. Not a clinically validated AAC device; use alongside appropriate communication support.",
+      "skills": [
+        "Expressive communication",
+        "Self-advocacy",
+        "Accessibility",
+        "Independent living"
+      ],
+      "gradeLabel": "All ages · Students, families & adults",
+      "gradeGroups": [
+        "1-2",
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Individual or supported communication · No account · Optional local personalization",
+      "linkText": "Open Conversation Bridge",
+      "url": "https://jkramer-cloud.github.io/conversation-bridge/",
+      "icon": "writing",
+      "featured": false,
+      "status": "available",
+      "type": "tool",
+      "releaseOrder": 71,
+      "collections": [
+        "practical",
+        "student-tools",
+        "educator-tools",
+        "accessibility"
+      ],
+      "artwork": "assets/card-art/conversation-bridge.webp",
+      "keywords": [
+        "AAC",
+        "assistive communication",
+        "accessibility",
+        "picture board",
+        "speech",
+        "text to speech",
+        "communication aid",
+        "hospital",
+        "classroom",
+        "family",
+        "oversized keyboard",
+        "independent living",
+        "non-speaking",
+        "speech difficulty"
+      ],
+      "audience": "all"
     }
   ],
-  "version": "32.9"
+  "version": "32.10"
 }

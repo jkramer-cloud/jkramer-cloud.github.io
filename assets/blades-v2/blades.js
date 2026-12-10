@@ -197,10 +197,97 @@ const pfb2 = (() => {
       }
     `;document.head.append(style);
   }
+  // Catalog 32.14: full shelf contents, accessible grid expansion and search relevance.
+  // Hooks the existing discovery functions; no changes to the blade layout or world layers.
+  function installLibraryDiscovery(){
+    if(typeof pfShelf!=='function'||typeof pfSearch!=='function'||typeof pfRender!=='function')return;
+    const style=document.createElement('style');style.id='pf-library-3214';style.textContent=`
+      body.pfb2 #pf32-shelves .pf-library-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding:8px 9px;background:#091b2c80;border:1px solid #b4d5ec50;border-radius:12px;min-width:0;color:#f5f8ff}
+      body.pfb2 .pf-library-toolbar strong{font-size:.84rem;margin-right:auto;line-height:1.35}
+      body.pfb2 .pf-library-toolbar button,body.pfb2 #pf32-shelves .pf-library-toggle{min-height:34px;padding:6px 9px;border:1px solid #b9dbf188;border-radius:8px;color:#fff;background:#142d43;font-weight:700;font-size:.75rem;cursor:pointer;white-space:normal}
+      body.pfb2 .pf-library-toolbar button:hover,body.pfb2 #pf32-shelves .pf-library-toggle:hover{background:#254b65}
+      body.pfb2 #pf32-shelves .pf32-shelfhead{flex-wrap:wrap;align-items:flex-start}
+      body.pfb2 #pf32-shelves .pf32-shelfcontrols{flex-wrap:wrap;justify-content:flex-end;max-width:100%;margin-left:auto}
+      body.pfb2 #pf32-shelves .pf-library-count{font-size:.68rem;line-height:1.3;color:#e1edf8;font-weight:700;margin-top:4px;display:block}
+      body.pfb2 #pf32-shelves .pf32-rail.pf-library-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,144px),1fr));gap:8px;overflow:visible;scroll-snap-type:none}
+      body.pfb2 #pf32-shelves .pf-library-grid>.pf32-tile{width:100%;min-width:0;max-width:none}
+      body.pfb2 #pf32-shelves .pf-library-expanded .pf32-arrow{display:none!important}
+      body.pfb2 #pf32-shelves .pf32-arrow:disabled{opacity:.45;cursor:default}
+      body.pfb2 #pf32-shelves .pf-library-toggle[aria-pressed=true]{background:#324d66;border-color:#f3daa4}
+      body.pfb2 #pf32-shelves .pf-library-shelf .pf32-tile-link:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+      @media(max-width:600px),(pointer:coarse){body.pfb2 .pf-library-toolbar button,body.pfb2 #pf32-shelves .pf-library-toggle,body.pfb2 #pf32-shelves .pf-library-shelf .pf32-viewall{min-height:44px}body.pfb2 #pf32-shelves .pf32-rail.pf-library-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}}
+      @media(prefers-reduced-motion:reduce){body.pfb2 #pf32-shelves .pf-library-shelf .pf32-tile{transition:none}}
+    `;document.head.append(style);
+    const gridPrefs=new Map();
+    window.addEventListener('resize',()=>requestAnimationFrame(()=>{for(const rail of document.querySelectorAll('#pf32-shelves .pf32-rail'))rail.dispatchEvent(new Event('scroll'));}),{passive:true});
+    const priority={ 'collection:classic-boards':['immortal-snail-chess-3d','checkers-academy'], 'collection:card-table':['solitaire-legends'] };
+    const oldShelf=pfShelf;
+    pfShelf=function(title,desc,items,page){
+      // Department shelves are complete, not capped at ten. Home previews remain lightweight.
+      const dept=typeof pfPage==='string'&&pfPage.startsWith('dept:');
+      const ids=priority[page]||[];
+      if(dept&&ids.length){const rank=a=>{const i=ids.indexOf(a.id);return i<0?ids.length:i};items=[...items].sort((a,b)=>rank(a)-rank(b));}
+      const unique=[...new Map(items.map(a=>[a.id,a])).values()];
+      const section=oldShelf(title,desc,unique,page);if(!section)return section;
+      const rail=section.querySelector('.pf32-rail'),controls=section.querySelector('.pf32-shelfcontrols');
+      if(!rail||!controls)return section;
+      section.classList.add('pf-library-shelf');
+      const key=rail.dataset.pfrail;const count=el('span','pf-library-count','');section.querySelector('.pf32-shelfhead>div')?.append(count);
+      const all=section.querySelector('.pf32-viewall');if(all){all.textContent='Open collection';all.setAttribute('aria-label','Open '+title+' collection ('+unique.length+' activities)');
+        if(page.startsWith('dept:')){const replacement=all.cloneNode(true);replacement.addEventListener('click',()=>{pfNavigate(page,false);pfDepartmentCatalog();});all.replaceWith(replacement);}
+      }
+      const arrows=[...section.querySelectorAll('.pf32-arrow')];
+      const updateArrows=()=>{if(arrows.length===2){arrows[0].disabled=rail.scrollLeft<2;arrows[1].disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-2;}};
+      const ensureAll=()=>{for(const item of unique.slice(rail.children.length))rail.append(pfTile(item));};
+      const toggle=el('button','pf-library-toggle','');toggle.type='button';controls.prepend(toggle);
+      const applyGrid=on=>{
+        if(on||dept)ensureAll();
+        else while(rail.children.length>10)rail.lastElementChild.remove();
+        rail.classList.toggle('pf-library-grid',on);section.classList.toggle('pf-library-expanded',on);
+        toggle.setAttribute('aria-pressed',String(on));toggle.textContent=on?'Scroll view':'Show all '+unique.length;
+        count.textContent=rail.children.length===unique.length?unique.length+' available'+(on?' · grid view':' · swipe or scroll'):'Previewing '+rail.children.length+' of '+unique.length;
+        rail.setAttribute('aria-label',title+' · '+rail.children.length+' of '+unique.length+' activities');
+        requestAnimationFrame(updateArrows);
+      };
+      toggle.addEventListener('click',()=>{const on=!rail.classList.contains('pf-library-grid');gridPrefs.set(key,on);applyGrid(on);});
+      rail.addEventListener('scroll',updateArrows,{passive:true});
+      // The priority board and card shelves show every title without a horizontal swipe.
+      applyGrid(gridPrefs.has(key)?gridPrefs.get(key):dept&&ids.length>0);
+      return section;
+    };
+    // Use searchable aliases, keep existing filters and suggestions, and rank precise titles first.
+    const fixes={solitare:'solitaire',solitair:'solitaire',chekers:'checkers',chesss:'chess',draught:'draughts',choire:'choir',rythm:'rhythm',rythym:'rhythm',rythms:'rhythm',rhythms:'rhythm',grammer:'grammar',algerba:'algebra',algebraic:'algebra',biolgy:'biology',soduku:'sudoku',suduko:'sudoku',minesweper:'minesweeper',majiang:'mahjong',majjong:'mahjong',keyboarding:'typing',maths:'math',multiplying:'multiplication',workouts:'exercise'};
+    const queryWords=term=>pfNormalize(term).split(' ').filter(Boolean).map(w=>fixes[w]||w);
+    const searchText=g=>pfNormalize([g.id,g.title,g.description,g.category,g.categoryLabel,g.gradeLabel,g.type,...(g.skills||[]),...(g.keywords||[]),...(g.collections||[]).map(pfCollectionName)].join(' '));
+    const oldSearch=pfSearch;
+    pfSearch=function(g,term){if(!term.trim())return true;const words=queryWords(term);if(!words.length)return oldSearch(g,term);const hay=searchText(g);return words.every(w=>hay.includes(w)||hay.includes(pfSynonyms[w]||w));};
+    const oldOrder=orderCards;
+    const searchRank=(a,term)=>{const q=queryWords(term).join(' '),t=pfNormalize(a.title),kw=(a.keywords||[]).map(pfNormalize);if(!q)return 0;const words=q.split(' ');return t===q?1000:t.startsWith(q)?850:t.includes(q)?750:kw.includes(q)?650:words.every(w=>t.includes(w))?550:words.every(w=>kw.some(k=>k.includes(w)))?450:100;};
+    orderCards=function(items){const sorted=oldOrder(items);if(!state.term.trim()||state.sort!=='newest')return sorted;return sorted.sort((a,b)=>searchRank(b,state.term)-searchRank(a,state.term));};
+    if(typeof pf38Candidates==='function'){
+      const oldCandidates=pf38Candidates;
+      pf38Candidates=function(term){const words=queryWords(term),clean=words.join(' ');if(clean.length<2)return oldCandidates(term);return oldCandidates(clean).sort((a,b)=>{const x=state.activities.find(g=>g.title===a.term),y=state.activities.find(g=>g.title===b.term);return (y?searchRank(y,term):0)-(x?searchRank(x,term):0)||b.score-a.score;});};
+    }
+    const oldRender=pfRender;
+    pfRender=function(ready,planned){
+      oldRender(ready,planned);
+      const root=$('pf32-shelves');if(!root||root.hidden||!pfPage.startsWith('dept:')||state.term.trim())return;
+      const toolbar=el('nav','pf-library-toolbar');toolbar.setAttribute('aria-label','Browse full department library');
+      toolbar.append(el('strong','',ready.length+' available'+(planned.length?' · '+planned.length+' planned':'')));
+      const all=el('button','','Browse all '+ready.length);all.type='button';all.onclick=()=>pfDepartmentCatalog();toolbar.append(all);
+      if(pfPage==='dept:arcade'){
+        const games=ready.filter(a=>a.type==='game'&&(a.collections||[]).includes('arcade-games')).length;
+        const gameButton=el('button','','All '+games+' games');gameButton.type='button';gameButton.onclick=()=>{pfNavigate('collection:arcade-games',false);if(panel)panel.scrollTop=0;};toolbar.append(gameButton);
+      }
+      root.prepend(toolbar);
+    };
+  }
+
   function init(c){
     if(PFB2_LEGACY)return;
     installMusicDepartment();
     installCatalogTopics();
+    installLibraryDiscovery();
     config=c; const activities=$('activities'); if(!activities)throw Error('Missing activities section');
     document.body.classList.add('pfb2');
     parentStyles();
@@ -225,7 +312,7 @@ const pfb2 = (() => {
     hero=document.querySelector('main > .hero');if(hero)$('pf32-hub').before(hero);
     shelf=$('pf32-shelves');deptPanel=$('pf32-dept-panel'); discovery=$('pf33-discover'); if(discovery)shelf.after(discovery);
     const g=$('pf34-gateways');gateways=document.createElement('details');gateways.className='pfb2-gateways';gateways.innerHTML='<summary>Illustrated department gallery</summary>';discovery.after(gateways);gateways.append(g);
-    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · CATALOG 32.13</span>';shell.after(footer);
+    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · CATALOG 32.14</span>';shell.after(footer);
     // Hidden previous layout selection remains in the original source; URL flag is an explicit recovery mode.
     const options=document.createElement('button');options.type='button';options.className='pfb2-settings-button';options.textContent='⚙ Startup';options.addEventListener('click',()=> $('pfb2-prefs').showModal());document.querySelector('.header-actions').append(options);
     document.body.insertAdjacentHTML('beforeend',`<dialog id="pfb2-prefs" class="pfb2-prefs"><form method="dialog"><header><h2>PlayForge startup</h2><button aria-label="Close startup settings">×</button></header></form><label><input id="pfb2-intro-enabled" type="checkbox"> Play intro when opening PlayForge</label><label><input id="pfb2-motion-enabled" type="checkbox"> Animate blades and intro (if system allows)</label><label><input id="pfb4-sound-enabled" type="checkbox"> Enable startup sound (optional)</label><button type="button" id="pfb2-replay">Replay startup</button><p>Sound is off by default. Browsers may block sound until you interact; use Replay startup to hear it. System reduced-motion settings take priority.</p></dialog><div id="pfb2-intro" class="pfb2-intro" role="dialog" aria-modal="true" aria-label="PlayForge startup" hidden><div class="pfb2-intro-sky"></div><div class="pfb2-ring"></div><div class="pfb2-ring pfb2-ring-gold"></div><div class="pfb2-sweep"></div><div class="pfb4-horizon"></div><div class="pfb4-trail pfb4-trail-blue"></div><div class="pfb4-trail pfb4-trail-gold"></div><div class="pfb4-particles" aria-hidden="true"></div><div class="pfb2-intro-mark"><div class="pfb4-logo"><img id="pfb4-logo-source" src="assets/branding/playforge-logo.webp" alt="PlayForge, with your adventurer and three dogs"><canvas id="pfb4-logo-canvas" width="1000" height="323" aria-hidden="true" hidden></canvas></div><span>LEARN · PLAY · CREATE · EXPLORE</span><small id="pfb4-edition" hidden></small></div><button id="pfb2-skip" type="button">Skip intro ↵</button></div>`);
@@ -246,7 +333,7 @@ const pfb2 = (() => {
     const row=data.find(d=>d[0]===active);if(header.dataset.icon!==active){header.querySelector('.pfb2-panel-icon').innerHTML=icon(row[5]);header.dataset.icon=active;}$('pfb2-title').textContent=term?'Search PlayForge':active==='home'?'PlayForge Home':departments.find(d=>d.id===active)?.name||row[1];$('pfb2-subtitle').textContent=term?'Search across every department':active==='home'?'Your next adventure awaits.':departments.find(d=>d.id===active)?.desc||'';
     const onHome=page==='home'&&!term&&document.body.dataset.pfhome==='true';if(hero)hero.hidden=!onHome;gateways.hidden=!onHome;
     // Keep the original title focusable and visible on filtered results, but don't repeat it on home and landing pages.
-    const landing=page.startsWith('dept:')&&!term&&view==='arcade'&&!shelf.hidden; shell.classList.toggle('pfb2-home',onHome);shell.classList.toggle('pfb2-landing',landing);fullButton.hidden=!landing; if(landing&&shelf.nextElementSibling!==deptPanel)shelf.after(deptPanel);else if(!landing&&deptPanel.nextElementSibling!==shelf)shelf.before(deptPanel);
+    const landing=page.startsWith('dept:')&&!term&&view==='arcade'&&!shelf.hidden; shell.classList.toggle('pfb2-home',onHome);shell.classList.toggle('pfb2-landing',landing);const canReturn=!term&&!landing&&(page.startsWith('collection:')||page.startsWith('dept:'))&&departments.some(d=>d.id===active);fullButton.hidden=!(landing||canReturn);fullButton.textContent=landing?'Full catalog':'Back to shelves';fullButton.onclick=landing?()=>config.fullCatalog():()=>{config.navigate('dept:'+active);panel.scrollTop=0;}; if(landing&&shelf.nextElementSibling!==deptPanel)shelf.after(deptPanel);else if(!landing&&deptPanel.nextElementSibling!==shelf)shelf.before(deptPanel);
     const curious=active==='curiosity'&&!term; if(curious){$('pfb2-subtitle').textContent='Discover something remarkable every day.';fullButton.hidden=true;}
     if(typeof pfCuriosity!=='undefined')pfCuriosity.sync(curious,onHome);
     const parent=active==='parent'&&!term;

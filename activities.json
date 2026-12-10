@@ -39,7 +39,14 @@
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/mystery-detectives.webp"
+      "artwork": "assets/card-art/mystery-detectives.webp",
+      "keywords": [
+        "detective games",
+        "mysteries",
+        "clues",
+        "witnesses",
+        "reading evidence"
+      ]
     },
     {
       "id": "addition-subtraction-battleship",
@@ -81,7 +88,11 @@
         "adding",
         "subtracting",
         "arithmetic",
-        "facts"
+        "facts",
+        "board games",
+        "number facts",
+        "addition practice",
+        "subtraction practice"
       ]
     },
     {
@@ -124,7 +135,10 @@
         "times",
         "tables",
         "multiplication",
-        "facts"
+        "facts",
+        "board games",
+        "times tables",
+        "multiplication practice"
       ]
     },
     {
@@ -166,7 +180,13 @@
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/periodic-table-battleship.webp"
+      "artwork": "assets/card-art/periodic-table-battleship.webp",
+      "keywords": [
+        "board games",
+        "element symbols",
+        "periodic table",
+        "chemistry games"
+      ]
     },
     {
       "id": "learning-highway",
@@ -206,7 +226,12 @@
         "repeatVisits": false,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/learning-highway.webp"
+      "artwork": "assets/card-art/learning-highway.webp",
+      "keywords": [
+        "driving games",
+        "car racing",
+        "math racing"
+      ]
     },
     {
       "id": "mathjong-tile-quest",
@@ -246,7 +271,13 @@
         "repeatVisits": false,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/mathjong-tile-quest.webp"
+      "artwork": "assets/card-art/mathjong-tile-quest.webp",
+      "keywords": [
+        "mahjong",
+        "mahjong solitaire",
+        "tile matching",
+        "matching pairs"
+      ]
     },
     {
       "id": "mathdrop-four",
@@ -287,7 +318,13 @@
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/mathdrop-four.webp"
+      "artwork": "assets/card-art/mathdrop-four.webp",
+      "keywords": [
+        "connect four",
+        "connect 4",
+        "four in a row",
+        "board games"
+      ]
     },
     {
       "id": "math-maze-adventures",
@@ -330,7 +367,12 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/math-maze-adventures.webp"
+      "artwork": "assets/card-art/math-maze-adventures.webp",
+      "keywords": [
+        "maze games",
+        "labyrinth",
+        "math puzzles"
+      ]
     },
     {
       "id": "naches-knowledge-showdown",
@@ -373,7 +415,13 @@
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/naches-knowledge-showdown.webp"
+      "artwork": "assets/card-art/naches-knowledge-showdown.webp",
+      "keywords": [
+        "trivia",
+        "quiz show",
+        "history quiz",
+        "civics quiz"
+      ]
     },
     {
       "id": "valley-geography-quest",
@@ -413,7 +461,14 @@
         "repeatVisits": false,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/valley-geography-quest.webp"
+      "artwork": "assets/card-art/valley-geography-quest.webp",
+      "keywords": [
+        "us states",
+        "state capitals",
+        "50 states",
+        "map quiz",
+        "pnw"
+      ]
     },
     {
       "id": "ascendant-reader",
@@ -455,7 +510,10 @@
         "reading",
         "text",
         "accessibility",
-        "study"
+        "study",
+        "reading fluency",
+        "reading speed",
+        "study tool"
       ]
     },
     {
@@ -499,7 +557,10 @@
       "keywords": [
         "keyboard",
         "typing",
-        "keyboarding"
+        "keyboarding",
+        "typing test",
+        "keyboard practice",
+        "wpm"
       ]
     },
     {
@@ -546,7 +607,10 @@
       "keywords": [
         "typing",
         "keyboarding",
-        "rafting"
+        "rafting",
+        "typing games",
+        "typing practice",
+        "vocabulary games"
       ]
     },
     {
@@ -595,7 +659,10 @@
         "typing",
         "keyboarding",
         "space",
-        "arcade"
+        "arcade",
+        "typing games",
+        "typing practice",
+        "space shooter"
       ]
     },
     {
@@ -635,7 +702,13 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/valley-star-scout.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "star map",
+        "stargazing",
+        "constellations",
+        "astronomy"
+      ]
     },
     {
       "id": "science-investigation-lab",
@@ -680,7 +753,13 @@
         "repeatVisits": false,
         "playStyle": "collaborative"
       },
-      "artwork": "assets/card-art/science-investigation-lab.webp"
+      "artwork": "assets/card-art/science-investigation-lab.webp",
+      "keywords": [
+        "virtual science lab",
+        "scientific method",
+        "experiments",
+        "data analysis"
+      ]
     },
     {
       "id": "csi-naches",
@@ -721,7 +800,12 @@
         "repeatVisits": false,
         "playStyle": "collaborative"
       },
-      "artwork": "assets/card-art/csi-naches.webp"
+      "artwork": "assets/card-art/csi-naches.webp",
+      "keywords": [
+        "forensics",
+        "crime scene investigation",
+        "science mystery"
+      ]
     },
     {
       "id": "ecosystem-explorer",
@@ -837,7 +921,13 @@
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/nachesopoly.webp"
+      "artwork": "assets/card-art/nachesopoly.webp",
+      "keywords": [
+        "monopoly style",
+        "property trading",
+        "board games",
+        "financial literacy"
+      ]
     },
     {
       "id": "spelling-sprint",
@@ -988,7 +1078,13 @@
         "playStyle": "collaborative"
       },
       "artwork": "assets/card-art/playbook-tactics.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "basketball plays",
+        "play designer",
+        "coaching",
+        "sports strategy"
+      ]
     },
     {
       "id": "yakima-weather-watch",
@@ -1054,7 +1150,13 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/bridge-builder-challenge.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "bridge design",
+        "structural engineering",
+        "trusses",
+        "physics"
+      ]
     },
     {
       "id": "budget-bites",
@@ -1099,7 +1201,11 @@
         "food",
         "cooking",
         "budget",
-        "money"
+        "money",
+        "meal planning",
+        "grocery budget",
+        "recipes",
+        "kitchen skills"
       ],
       "audience": "students"
     },
@@ -1192,7 +1298,13 @@
         "teacher-management"
       ],
       "artwork": "assets/card-art/team-scorekeeper.webp",
-      "audience": "staff"
+      "audience": "staff",
+      "keywords": [
+        "basketball scorekeeper",
+        "coach tools",
+        "roster",
+        "statistics"
+      ]
     },
     {
       "id": "valley-life-journey",
@@ -1236,7 +1348,13 @@
         "playStyle": "shared-device"
       },
       "artwork": "assets/card-art/valley-life-journey.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "life board game",
+        "careers",
+        "paychecks",
+        "budgeting"
+      ]
     },
     {
       "id": "immortal-snail-chess-3d",
@@ -1277,7 +1395,11 @@
       "keywords": [
         "chess",
         "board",
-        "strategy"
+        "strategy",
+        "chess game",
+        "classic board games",
+        "chess lessons",
+        "3d chess"
       ],
       "audience": "students"
     },
@@ -1319,7 +1441,14 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/ela-writing-workshop.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "races",
+        "raceces",
+        "reading response",
+        "writing strategies",
+        "text evidence"
+      ]
     },
     {
       "id": "crossy-words",
@@ -1361,7 +1490,12 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/crossy-words.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "crossy road style",
+        "grammar games",
+        "language arcade"
+      ]
     },
     {
       "id": "stackline-dimensional-tic-tac-toe",
@@ -1402,7 +1536,13 @@
         "playStyle": "shared-device"
       },
       "artwork": "assets/card-art/stackline-dimensional-tic-tac-toe.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "tic tac toe",
+        "noughts and crosses",
+        "three in a row",
+        "board games"
+      ]
     },
     {
       "id": "math-rush-endless-run",
@@ -1442,7 +1582,12 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/math-rush-endless-run.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "endless runner",
+        "running game",
+        "math arcade"
+      ]
     },
     {
       "id": "valley-word-quest",
@@ -1484,7 +1629,12 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/valley-word-quest.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "word puzzles",
+        "daily word challenge",
+        "vocabulary games"
+      ]
     },
     {
       "id": "worksheet-forge",
@@ -2009,7 +2159,13 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/coordinate-pixel-art.webp"
+      "artwork": "assets/card-art/coordinate-pixel-art.webp",
+      "keywords": [
+        "coordinate plane",
+        "ordered pairs",
+        "pixel art",
+        "graphing"
+      ]
     },
     {
       "id": "science-cer-notebook",
@@ -2077,7 +2233,13 @@
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/checkers-academy.webp"
+      "artwork": "assets/card-art/checkers-academy.webp",
+      "keywords": [
+        "checkers game",
+        "draughts",
+        "classic board games",
+        "checkers lessons"
+      ]
     },
     {
       "id": "playbook-tactics-multisport",
@@ -2673,7 +2835,13 @@
         "repeatVisits": true,
         "playStyle": "individual"
       },
-      "artwork": "assets/card-art/cipher-quest-codebreakers.webp"
+      "artwork": "assets/card-art/cipher-quest-codebreakers.webp",
+      "keywords": [
+        "cryptography",
+        "secret codes",
+        "caesar cipher",
+        "code breaking"
+      ]
     },
     {
       "id": "marble-summit",
@@ -2711,7 +2879,12 @@
         "repeatVisits": false,
         "playStyle": "shared-device"
       },
-      "artwork": "assets/card-art/marble-summit.webp"
+      "artwork": "assets/card-art/marble-summit.webp",
+      "keywords": [
+        "marble board game",
+        "race board game",
+        "tabletop games"
+      ]
     },
     {
       "id": "line-multiplication-lab",
@@ -2755,7 +2928,10 @@
         "tables",
         "multiplication",
         "visual",
-        "math"
+        "math",
+        "line method",
+        "visual multiplication",
+        "multiplication practice"
       ]
     },
     {
@@ -2798,7 +2974,12 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/grammar-kingdom-sentence-siege.webp",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "grammar games",
+        "tower defense",
+        "sentence structure"
+      ]
     },
     {
       "id": "pizza-dough-lab",
@@ -2844,7 +3025,10 @@
         "pizza",
         "baking",
         "fractions",
-        "measurement"
+        "measurement",
+        "pizza making",
+        "recipe calculator",
+        "cooking skills"
       ],
       "audience": "students"
     },
@@ -2885,7 +3069,10 @@
         "countdown",
         "stopwatch",
         "classroom",
-        "clock"
+        "clock",
+        "classroom timer",
+        "bell timer",
+        "visual countdown"
       ],
       "audience": "students"
     },
@@ -2931,7 +3118,11 @@
         "assignments",
         "calendar",
         "planner",
-        "checklist"
+        "checklist",
+        "student planner",
+        "school calendar",
+        "project planning",
+        "homework organizer"
       ],
       "audience": "students"
     },
@@ -2974,7 +3165,12 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/mathbound-siege-of-the-realms.webp?v=31.57",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "math tower defense",
+        "arithmetic games",
+        "strategy games"
+      ]
     },
     {
       "id": "color-clash-academy",
@@ -3028,7 +3224,11 @@
         "color",
         "theory",
         "creative",
-        "studio"
+        "studio",
+        "card games",
+        "color matching",
+        "action cards",
+        "tabletop games"
       ],
       "audience": "students"
     },
@@ -3072,7 +3272,11 @@
         "workout",
         "fitness",
         "physical",
-        "education"
+        "education",
+        "physical education",
+        "pe",
+        "guided workout",
+        "movement breaks"
       ],
       "audience": "students"
     },
@@ -3120,7 +3324,11 @@
         "scouting",
         "outdoor",
         "morse",
-        "code"
+        "code",
+        "field guide",
+        "wilderness preparedness",
+        "map and compass",
+        "morse code"
       ],
       "audience": "students"
     },
@@ -3176,7 +3384,11 @@
         "racing",
         "traction",
         "tires",
-        "physics"
+        "physics",
+        "dirt bike game",
+        "motorbike",
+        "off road racing",
+        "hill climbing"
       ],
       "audience": "students"
     },
@@ -3218,7 +3430,12 @@
         "playStyle": "individual"
       },
       "artwork": "assets/card-art/sudoku-quest.webp?v=31.63",
-      "audience": "students"
+      "audience": "students",
+      "keywords": [
+        "sudoku puzzles",
+        "number puzzles",
+        "logic games"
+      ]
     },
     {
       "id": "emergency-ready",
@@ -3251,7 +3468,12 @@
         "teacher-safety"
       ],
       "artwork": "assets/card-art/emergency-ready.webp?v=31.64",
-      "audience": "staff"
+      "audience": "staff",
+      "keywords": [
+        "first aid preparedness",
+        "adult review",
+        "emergency training"
+      ]
     },
     {
       "id": "techguide",
@@ -3298,7 +3520,10 @@
         "help",
         "troubleshooting",
         "chromebook",
-        "technology"
+        "technology",
+        "tech support",
+        "chromebook help",
+        "computer skills"
       ],
       "audience": "students"
     },
@@ -3347,7 +3572,11 @@
         "market",
         "economics",
         "financial",
-        "literacy"
+        "literacy",
+        "stock market simulator",
+        "investing simulation",
+        "personal finance",
+        "budgeting"
       ],
       "audience": "students"
     },
@@ -3389,7 +3618,10 @@
         "esports",
         "brackets",
         "teams",
-        "scores"
+        "scores",
+        "tournament bracket",
+        "esports tournament",
+        "competition organizer"
       ],
       "audience": "students"
     },
@@ -3434,7 +3666,10 @@
       "keywords": [
         "minesweeper",
         "logic",
-        "puzzle"
+        "puzzle",
+        "minesweeper game",
+        "mine puzzle",
+        "logic games"
       ],
       "audience": "students"
     },
@@ -3483,7 +3718,10 @@
         "place",
         "value",
         "addition",
-        "subtraction"
+        "subtraction",
+        "abacus practice",
+        "counting beads",
+        "place value"
       ],
       "audience": "students"
     },
@@ -3541,7 +3779,11 @@
         "climbing",
         "adventure",
         "math",
-        "grammar"
+        "grammar",
+        "platform game",
+        "jumping game",
+        "climbing game",
+        "educational platformer"
       ],
       "audience": "students"
     },
@@ -3590,7 +3832,10 @@
         "solitaire",
         "marble",
         "jump",
-        "puzzle"
+        "puzzle",
+        "peg solitaire",
+        "marble solitaire",
+        "peg board puzzles"
       ],
       "audience": "students"
     },
@@ -3637,7 +3882,10 @@
         "gym",
         "attendance",
         "teacher",
-        "planner"
+        "planner",
+        "seating chart",
+        "classroom layout",
+        "classroom floor plan"
       ],
       "audience": "staff"
     },
@@ -3691,7 +3939,12 @@
         "golf",
         "yukon",
         "patience",
-        "logic"
+        "logic",
+        "solitaire games",
+        "card games",
+        "single player cards",
+        "free cell",
+        "tri peaks"
       ],
       "audience": "students"
     },
@@ -3753,7 +4006,10 @@
         "algebra",
         "computer science",
         "social studies",
-        "technology"
+        "technology",
+        "crossword puzzles",
+        "word games",
+        "3d crossword"
       ],
       "audience": "students"
     },
@@ -3815,7 +4071,10 @@
         "equilibrium",
         "electrochemistry",
         "science",
-        "laboratory"
+        "laboratory",
+        "chemical reactions",
+        "chemistry practice",
+        "virtual chemistry lab"
       ],
       "audience": "students"
     },
@@ -3891,7 +4150,9 @@
         "biology",
         "astronomy",
         "physics",
-        "environmental science"
+        "environmental science",
+        "bubble popping",
+        "learning arcade"
       ],
       "audience": "students"
     },
@@ -3968,7 +4229,9 @@
         "irrational numbers",
         "scientific notation",
         "least to greatest",
-        "greatest to least"
+        "greatest to least",
+        "ordering numbers",
+        "number sorting"
       ],
       "audience": "students"
     },
@@ -4024,7 +4287,9 @@
         "strategy",
         "orcs",
         "resource management",
-        "integers"
+        "integers",
+        "balance equations",
+        "equation practice"
       ],
       "audience": "students"
     },
@@ -4087,7 +4352,10 @@
         "email etiquette",
         "professional",
         "school",
-        "footer"
+        "footer",
+        "email signature generator",
+        "gmail signature",
+        "professional email"
       ],
       "audience": "students"
     },
@@ -4142,7 +4410,11 @@
         "oversized keyboard",
         "independent living",
         "non-speaking",
-        "speech difficulty"
+        "speech difficulty",
+        "communication board",
+        "aac tool",
+        "speech aid",
+        "picture communication"
       ],
       "audience": "all"
     },
@@ -4201,7 +4473,11 @@
         "unit conversions",
         "dimensional analysis",
         "physical science",
-        "teacher assignments"
+        "teacher assignments",
+        "science formulas",
+        "formula triangles",
+        "rearrange equations",
+        "physics calculator"
       ],
       "audience": "students"
     },
@@ -4255,7 +4531,14 @@
         "ledger lines",
         "sight reading",
         "music theory",
-        "worksheet"
+        "worksheet",
+        "music notes",
+        "note identification",
+        "staff notation",
+        "note reading",
+        "ledger line",
+        "band practice",
+        "choir practice"
       ],
       "audience": "students"
     },
@@ -4310,10 +4593,17 @@
         "rests",
         "metronome",
         "rhythm counting",
-        "worksheet"
+        "worksheet",
+        "rhythm diagramming",
+        "counting beats",
+        "music rests",
+        "time signature",
+        "rhythm worksheet",
+        "band practice",
+        "choir practice"
       ],
       "audience": "students"
     }
   ],
-  "version": "32.13"
+  "version": "32.14"
 }

@@ -103,6 +103,53 @@ const pfb2 = (() => {
     try{const saved=JSON.parse(localStorage.getItem('playforge-browse-return-v32')||'null');if(saved?.page==='dept:music'&&typeof pfRestore==='function')pfRestore();}catch{}
     return true;
   }
+  // Catalog organization v32.13: department topics and Arcade genres.
+  // Keep the homepage and existing layout, render, filters and navigation engine.
+  function installCatalogTopics(){
+    if(typeof pfDepartments==='undefined'||typeof pfTopicCopy==='undefined'||typeof pfButton!=='function')return;
+    const topics={"math":[["arithmetic","Arithmetic & number sense"],["algebra","Algebra & equations"],["geometry","Geometry & spatial reasoning"],["fractions","Fractions & measurement"],["data-probability","Data & probability"],["applied-math","Applied mathematics"],["math-logic","Number logic & reasoning"],["math-adventures","Math adventures"]],"language":[["reading","Reading & comprehension"],["writing","Writing & communication"],["grammar","Grammar & words"],["vocabulary","Vocabulary & spelling"],["ela-games","Language learning games"]],"science":[["biology","Biology & ecosystems"],["chemistry","Chemistry"],["physics-engineering","Physics & engineering"],["earth-astronomy","Earth & astronomy"],["physical-science","Physical science & engineering"],["space","Space & weather"],["investigations","Investigations"],["life-science","Life science & ecosystems"],["science-games","Science games"]],"social":[["geography","Geography & maps"],["history","History & timelines"],["economics","Economics & money"],["financial-literacy","Financial literacy"],["civics-culture","Civics, history & culture"]],"creative":[["digital-design","Digital art & design"],["typing","Typing"],["digital-literacy","Digital literacy & technology"],["productivity","Digital productivity"],["computer","Computer skills"],["creative","Creative studio"]],"music":[["music-notation","Note reading & notation"],["music-rhythm","Rhythm & meter"],["music-ear","Ear training"],["music-performance","Band & performance practice"],["music-creation","Composition & music exploration"],["music-studio","Music studio"]],"arcade":[["classic-boards","Classic board games"],["card-table","Card & tabletop games"],["arcade-puzzles","Puzzles & brain games"],["arcade-action","Action & adventure"],["racing","Racing & driving"],["arcade-defense","Strategy & tower defense"],["arcade-investigation","Mystery & investigation"],["arcade-learning","Learning challenges"],["platformers","Platformers"],["adventure","Adventures"],["boards","All board games"],["puzzles","All logic & puzzles"],["quiz","Quiz & review"],["arcade-events","Tournaments & events"],["arcade-games","All arcade games"]],"life":[["fitness","Fitness & movement"],["sports-strategy","Sports strategy"],["cooking","Cooking & nutrition skills"],["outdoor-preparedness","Outdoor skills & preparedness"],["life-finance","Money & everyday decisions"],["communication-access","Communication & accessibility"],["practical","Practical skills"]],"student":[["study-practice","Study & practice tools"],["student-planning","Planning & organization"],["student-access","Accessibility & communication"],["student-tools","Learning & organization"]],"staff":[["teacher-management","Classroom management"],["teacher-assessment","Worksheets & assessment"],["teacher-instruction","Instruction & activities"],["teacher-safety","Safety & review resources"],["educator-tools","All educator tools"]]};
+    Object.assign(pfTopicCopy,{"classic-boards":"Chess, checkers and familiar board-game strategy.","card-table":"Solitaire, matching cards and tabletop favorites.","arcade-puzzles":"Deduction, patterns and challenging puzzles.","arcade-action":"Jump, dodge, explore and play through challenges.","arcade-defense":"Plan defenses and use strategy to win.","arcade-investigation":"Solve mysteries and investigate evidence.","arcade-learning":"Subject-based games and learning challenges.","arcade-events":"Tools for organizing games and competitions.","arcade-games":"Browse every cataloged student game, regardless of subject.","algebra":"Explore expressions, variables and equations.","applied-math":"Use math in science, money and everyday decisions.","data-probability":"Explore data, graphs, chance and probability.","math-logic":"Practice mathematical patterns and spatial reasoning.","writing":"Practice writing, communication and composition.","vocabulary":"Practice word meanings, spelling and language.","ela-games":"Learn language skills while playing.","chemistry":"Explore elements, atoms, bonds and reactions.","physics-engineering":"Investigate forces, design and engineering.","biology":"Explore living systems and the environment.","earth-astronomy":"Explore Earth, weather and the night sky.","science-games":"Practice scientific reasoning through games.","financial-literacy":"Explore budgeting, saving and financial decisions.","civics-culture":"Explore societies, culture and history.","digital-design":"Design visual projects and create digital media.","digital-literacy":"Build practical technology skills.","productivity":"Organize and communicate with digital tools.","music-notation":"Practice musical notes, clefs and staff reading.","music-rhythm":"Explore beats, rests and time signatures.","music-ear":"Practice listening and musical recognition.","music-performance":"Practice band skills, music reading and performance foundations.","music-creation":"Explore instruments and create musical ideas.","sports-strategy":"Plan plays and organize sporting competitions.","cooking":"Explore recipes and practical kitchen skills.","outdoor-preparedness":"Learn outdoor skills and preparedness.","life-finance":"Practice everyday financial decisions.","communication-access":"Explore communication and accessibility tools.","study-practice":"Practice skills independently.","student-planning":"Plan assignments and organize schoolwork.","student-access":"Explore tools for supported communication.","teacher-assessment":"Create or use practice materials and assessment tools.","teacher-management":"Manage classes, events and classroom routines.","teacher-instruction":"Explore instructional and classroom activity tools.","teacher-safety":"Adult-review safety resources; observe listed limitations."});
+    for(const dept of pfDepartments){
+      if(!topics[dept.id])continue;
+      // Preserve any newer topic IDs introduced elsewhere.
+      const next=topics[dept.id].map(x=>x.slice());
+      for(const previous of dept.sub)if(!next.some(x=>x[0]===previous[0]))next.push(previous);
+      dept.sub=next;
+      if(dept.id==='arcade')dept.desc='Classic games, cards, puzzles, adventures, racing and every subject-based game.';
+      const nav=$('pf32-drawer-items');
+      const detail=nav?.querySelector('[data-pfpage="dept:'+dept.id+'"]')?.closest('details');
+      const links=detail?.querySelector('.pf32-dept-links');
+      if(links){
+        links.replaceChildren(pfButton('View all '+dept.name,'dept:'+dept.id));
+        for(const [id,label] of dept.sub)links.append(pfButton(label,'collection:'+id));
+      }
+    }
+    // The original collection matcher admits staff records only in educator-tools.
+    // Allow staff-only records in the new Teacher subsections too, never in student topics.
+    if(typeof pfScope==='function'){
+      const originalScope=pfScope;
+      pfScope=function(item){
+        if(!state.term.trim()&&pfPage.startsWith('collection:teacher-')&&item.audience==='staff'){
+          return (item.collections||[]).includes(pfPage.slice(11));
+        }
+        return originalScope(item);
+      };
+    }
+    // Keep old topic links and the full-game collection, but do not repeat their
+    // broad preview shelves on the Arcade landing page. All still open as full catalogs.
+    if(typeof pfDeptShelves==='function'){
+      const originalShelves=pfDeptShelves;
+      const featuredGenres=new Set(['classic-boards','card-table','arcade-puzzles','arcade-action','racing','arcade-defense','arcade-investigation','arcade-learning','arcade-events']);
+      pfDeptShelves=function(ready,planned,shelves){
+        const arcade=pfDepartments.find(d=>d.id==='arcade');
+        if(pfPage!=='dept:arcade'||!arcade)return originalShelves(ready,planned,shelves);
+        const all=arcade.sub;
+        try{arcade.sub=all.filter(t=>featuredGenres.has(t[0]));return originalShelves(ready,planned,shelves);}
+        finally{arcade.sub=all;}
+      };
+    }
+    if(typeof pfRestore==='function')pfRestore();
+  }
   // Balanced mobile rows; calculate from the actual blade count, not fixed rows.
   function balancedBladeRows(count, capacity){
     if(!count)return [];
@@ -153,6 +200,7 @@ const pfb2 = (() => {
   function init(c){
     if(PFB2_LEGACY)return;
     installMusicDepartment();
+    installCatalogTopics();
     config=c; const activities=$('activities'); if(!activities)throw Error('Missing activities section');
     document.body.classList.add('pfb2');
     parentStyles();
@@ -177,7 +225,7 @@ const pfb2 = (() => {
     hero=document.querySelector('main > .hero');if(hero)$('pf32-hub').before(hero);
     shelf=$('pf32-shelves');deptPanel=$('pf32-dept-panel'); discovery=$('pf33-discover'); if(discovery)shelf.after(discovery);
     const g=$('pf34-gateways');gateways=document.createElement('details');gateways.className='pfb2-gateways';gateways.innerHTML='<summary>Illustrated department gallery</summary>';discovery.after(gateways);gateways.append(g);
-    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · MUSIC & PERFORMING ARTS</span>';shell.after(footer);
+    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · CATALOG 32.13</span>';shell.after(footer);
     // Hidden previous layout selection remains in the original source; URL flag is an explicit recovery mode.
     const options=document.createElement('button');options.type='button';options.className='pfb2-settings-button';options.textContent='⚙ Startup';options.addEventListener('click',()=> $('pfb2-prefs').showModal());document.querySelector('.header-actions').append(options);
     document.body.insertAdjacentHTML('beforeend',`<dialog id="pfb2-prefs" class="pfb2-prefs"><form method="dialog"><header><h2>PlayForge startup</h2><button aria-label="Close startup settings">×</button></header></form><label><input id="pfb2-intro-enabled" type="checkbox"> Play intro when opening PlayForge</label><label><input id="pfb2-motion-enabled" type="checkbox"> Animate blades and intro (if system allows)</label><label><input id="pfb4-sound-enabled" type="checkbox"> Enable startup sound (optional)</label><button type="button" id="pfb2-replay">Replay startup</button><p>Sound is off by default. Browsers may block sound until you interact; use Replay startup to hear it. System reduced-motion settings take priority.</p></dialog><div id="pfb2-intro" class="pfb2-intro" role="dialog" aria-modal="true" aria-label="PlayForge startup" hidden><div class="pfb2-intro-sky"></div><div class="pfb2-ring"></div><div class="pfb2-ring pfb2-ring-gold"></div><div class="pfb2-sweep"></div><div class="pfb4-horizon"></div><div class="pfb4-trail pfb4-trail-blue"></div><div class="pfb4-trail pfb4-trail-gold"></div><div class="pfb4-particles" aria-hidden="true"></div><div class="pfb2-intro-mark"><div class="pfb4-logo"><img id="pfb4-logo-source" src="assets/branding/playforge-logo.webp" alt="PlayForge, with your adventurer and three dogs"><canvas id="pfb4-logo-canvas" width="1000" height="323" aria-hidden="true" hidden></canvas></div><span>LEARN · PLAY · CREATE · EXPLORE</span><small id="pfb4-edition" hidden></small></div><button id="pfb2-skip" type="button">Skip intro ↵</button></div>`);
@@ -213,6 +261,6 @@ const pfb2 = (() => {
   }
   function finishIntro(){const intro=$('pfb2-intro');if(!intro||intro.hidden||intro.classList.contains('exit'))return;clearTimeout(introTimer);pfb4.stop();intro.classList.add('exit');pfb4.arrival();introFinishTimer=setTimeout(()=>{intro.hidden=true;intro.classList.remove('exit');document.body.classList.remove('pfb2-intro-open');document.querySelector('.wrap').inert=false;if(beforeIntro?.isConnected&&beforeIntro!==document.body)beforeIntro.focus({preventScroll:true});else document.querySelector('.brand')?.focus({preventScroll:true});},220);}
   // Recovery mode retains the same music department in the classic catalog.
-  if(PFB2_LEGACY)document.addEventListener('DOMContentLoaded',()=>{if(installMusicDepartment()&&typeof render==='function')render();},{once:true});
+  if(PFB2_LEGACY)document.addEventListener('DOMContentLoaded',()=>{installMusicDepartment();installCatalogTopics();if(typeof render==='function')render();},{once:true});
   return {init,sync,scroll:()=>panel?.scrollTop||0,restoreScroll:y=>{if(panel)panel.scrollTop=Math.max(0,Number(y)||0);}};
 })();

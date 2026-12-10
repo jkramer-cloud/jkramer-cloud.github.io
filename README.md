@@ -1,16 +1,15 @@
-# PlayForge v32.10 — Conversation Bridge
+# PlayForge — Balanced mobile blades
 
 ## Install
-First publish the separate Conversation Bridge app at https://jkramer-cloud.github.io/conversation-bridge/ and test the link. Then upload the following to the existing PlayForge homepage repository (`jkramer-cloud/jkramer-cloud.github.io`):
+Replace `assets/blades-v2/blades.js` in the main PlayForge repository with the file in this ZIP. Leave all other website and application files unchanged. After GitHub Pages finishes deploying, reload the site; use Ctrl+Shift+R on desktop or a private tab on mobile if the old layout remains cached. The existing HTML script URL remains unchanged.
 
-- Replace root `activities.json`.
-- Replace `assets/blades-v2/blades.js`.
-- Add `assets/card-art/conversation-bridge.webp`.
+## Changes
+- 13 blades: portrait 4/5/4, landscape 7/6, centered rows with equal-width buttons.
+- Layout calculated from the blade count; narrow mobile screens use five columns maximum, landscape uses seven maximum. Touch tablets can use the mobile layout as well.
+- Portrait controls at least 48 CSS pixels high and landscape controls at least 44 CSS pixels high.
+- Desktop flex layout and sizing rule unchanged; no new blades or activity changes.
+- If an older optional wildlife strip exists, position it after the complete blade grid, not over any button.
 
-Do not replace index.html, living-world assets, or other files. This README is for instructions only; do not replace your main repository README.
-
-## Placement
-One catalog entry, included in the existing Life Skills (Practical skills), Student (Learning & organization), and Teacher (Classroom management) collections. Parents has a direct illustrated link under Accessibility & family support because its blade uses a static resource panel rather than the activity catalog. All four link to the same app. No new blade or collection filter is necessary.
-
-## Baseline and verification
-Catalog v32.9 (105 entries) and Parents blade source were byte-for-byte matched to the current repository Git blob IDs. All 105 entries preserved; one new entry. JS syntax and catalog JSON checked locally. No repository writes. Live rendering and device tests remain to be done. Conversation Bridge is a communication aid, not a clinically validated AAC device. Personal data should never be committed to a public repository.
+## Verification
+Input controller Git blob: `8608c97681e5ef1fef13e7d445c6dc350e082e26` (matches the installed controller as checked in this conversation).
+Node syntax check; 200 balanced-row configurations; Chromium tests using an earlier homepage snapshot with the updated controller and prior test catalog. Tested 320x700, 390x844, 430x932, 667x375, 844x390, 932x430, 800x1000, 1024x1366 touch, 1024x768 and 1366x768 desktop. Checked row balance, centering, non-overlapping blade rectangles, minimum touch dimensions, optional wildlife strip placement, panel positioning, rotation, Music/Arcade/Parents/Home navigation, and both music applications in the catalog. Mobile document overflow measured zero at these test sizes. No page errors observed on the tested mobile pages. Actual iOS Safari/Android browser and latest deployed Living World not tested. No changes were pushed to GitHub.

@@ -10,6 +10,7 @@ const pfb2 = (() => {
     ['social','World','#087aa5','#6ee7ff','#073f56','M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M2 12h20M12 2q-9 10 0 20 9-10 0-20'],
     ['curiosity','Curiosity','#197b76','#83ffe0','#073e45','M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M15 9l-2 4-4 2 2-4z'],
     ['creative','Creative','#b82772','#ff91cf','#501238','M12 3a9 9 0 1 0 0 18h2q2 0 1-3t2-3h2a3 3 0 0 0 2-4c-1-5-5-8-9-8z M6 10h.1M9 6h.1M15 6h.1M18 10h.1'],
+    ['music','Music','#7042a0','#f8da91','#321b50','M9 18V5l12-3v13M9 9l12-3 M9 18a3 2 0 1 1-6 0 3 2 0 1 1 6 0 M21 15a3 2 0 1 1-6 0 3 2 0 1 1 6 0'],
     ['arcade','Arcade','#b86108','#ffd278','#582c04','M7 7h10q4 0 5 7l1 3q0 3-3 2l-4-4H8l-4 4q-3 1-3-2l1-3q1-7 5-7z M6 10v5m-2.5-2.5h5M17 10h.1M20 13h.1'],
     ['life','Life Skills','#07836f','#73ffe0','#064639','M15 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4z M5 12l5-3 3 4 5 1m-8-5-2 7-5 4m5-4 6 2 1 4'],
     ['student','Student','#3f47bf','#a9b1ff','#1b205f','M8 6V4h8v2 M6 6h12q2 0 2 3v12H4V9q0-3 2-3z M4 13h16M8 16h8v3H8z'],
@@ -74,14 +75,59 @@ const pfb2 = (() => {
     }
     parentRoot.hidden=false;
   }
+  // Music & Performing Arts: extend the existing discovery controller in place.
+  // The homepage, catalog, existing navigation and Living World files are not replaced.
+  function installMusicDepartment(){
+    if(typeof pfDepartments==='undefined'||typeof pfDeptThemes==='undefined'||typeof pfButton!=='function')return false;
+    if(pfDepartments.some(d=>d.id==='music'))return false;
+    const creative=pfDepartments.find(d=>d.id==='creative');if(!creative)return false;
+    creative.desc='Digital art, keyboard skills and computers.';
+    creative.cats=creative.cats.filter(x=>x!=='music');
+    creative.sub=creative.sub.filter(x=>x[0]!=='music-studio');
+    const music={id:'music',name:'Music & Performing Arts',icon:'♫',desc:'Practice note reading, rhythm, music theory and performance skills.',cats:['music'],sub:[['music-studio','Music studio']]};
+    pfDepartments.splice(pfDepartments.indexOf(creative)+1,0,music);
+    pfDeptThemes.music={title:'Music & Performing Arts',label:'READ / COUNT / LISTEN / PERFORM',colors:['#35234f','#64418a','#f8da91'],symbol:'♫',intro:'Build confidence in band and choir with note recognition, rhythm diagramming and music practice. Explore new music tools as they become available.'};
+    // pfInit builds the original quick links and drawer before pfb2.init runs.
+    const quick=$('pf32-quick');const creativeQuick=quick?.querySelector('[data-pfpage="dept:creative"]');
+    if(creativeQuick&&!quick.querySelector('[data-pfpage="dept:music"]'))creativeQuick.after(pfButton('Music & Performing Arts','dept:music'));
+    const drawer=$('pf32-drawer-items');const creativeLink=drawer?.querySelector('[data-pfpage="dept:creative"]');const old=creativeLink?.closest('details');
+    if(old&&!drawer.querySelector('[data-pfpage="dept:music"]')){
+      const details=document.createElement('details');details.className='pf32-department';
+      const summary=document.createElement('summary');summary.textContent='♫  Music & Performing Arts';
+      const links=document.createElement('div');links.className='pf32-dept-links';
+      links.append(pfButton('View all Music & Performing Arts','dept:music'));
+      const studio=old.querySelector('[data-pfpage="collection:music-studio"]');links.append(studio||pfButton('Music studio','collection:music-studio'));
+      details.append(summary,links);old.after(details);
+    }
+    // An existing return bookmark to the new blade can now resolve normally.
+    try{const saved=JSON.parse(localStorage.getItem('playforge-browse-return-v32')||'null');if(saved?.page==='dept:music'&&typeof pfRestore==='function')pfRestore();}catch{}
+    return true;
+  }
+  function musicBladeLayout(){
+    const style=document.createElement('style');style.id='pfmusic-layout';style.textContent=`
+      @media(min-width:851px){body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot:not(.active){flex-basis:clamp(27px,3.65vw,64px)}}
+      @media(max-width:850px){
+        body.pfb2 #pfb2-shell.pfb2-music-layout{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;grid-auto-rows:auto;align-items:stretch}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab{grid-row:var(--music-row6)!important;grid-column:var(--music-col6)!important;min-width:0;align-self:stretch}
+        body.pfb2 #pfb2-shell.pfb2-music-layout .pfb2-panel{grid-row:4!important;grid-column:1/-1!important;min-width:0}
+      }
+      @media(max-width:559px){
+        body.pfb2 #pfb2-shell.pfb2-music-layout{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab{grid-row:var(--music-row4)!important;grid-column:var(--music-col4)!important}
+        body.pfb2 #pfb2-shell.pfb2-music-layout .pfb2-panel{grid-row:5!important}
+      }
+    `;document.head.append(style);
+  }
   function init(c){
     if(PFB2_LEGACY)return;
+    installMusicDepartment();
     config=c; const activities=$('activities'); if(!activities)throw Error('Missing activities section');
     document.body.classList.add('pfb2');
     parentStyles();
+    musicBladeLayout();
     document.body.classList.toggle('pfb2-no-motion',read(motionKey,'on')==='off');
     // Move existing DOM nodes, not copies. All IDs, handlers and game data stay intact.
-    shell=document.createElement('div');shell.id='pfb2-shell';shell.className='pfb2-shell';shell.setAttribute('aria-label','PlayForge Blades departments');
+    shell=document.createElement('div');shell.id='pfb2-shell';shell.className='pfb2-shell pfb2-music-layout';shell.setAttribute('aria-label','PlayForge Blades departments');
     activities.before(shell);
     panel=document.createElement('div');panel.id='pfb2-panel';panel.className='pfb2-panel';
     header=document.createElement('div');header.className='pfb2-panel-heading';header.innerHTML='<span class="pfb2-panel-icon"></span><div><strong id="pfb2-title"></strong><small id="pfb2-subtitle"></small></div>';
@@ -91,6 +137,7 @@ const pfb2 = (() => {
       slot.style.setProperty('--blade-color',a);slot.style.setProperty('--blade-light',b);slot.style.setProperty('--blade-dark',d);
       const btn=document.createElement('button');btn.type='button';btn.className='pfb2-tab';btn.setAttribute('aria-controls','pfb2-panel');btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label',label+' department');btn.innerHTML=icon(path)+'<span>'+label+'</span>';
       btn.addEventListener('click',()=>navigate(id));btn.addEventListener('keydown',e=>{const i=data.findIndex(x=>x[0]===id);const next=e.key==='ArrowRight'?(i+1)%data.length:e.key==='ArrowLeft'?(i+data.length-1)%data.length:e.key==='Home'?0:e.key==='End'?data.length-1:-1;if(next>=0){e.preventDefault();const target=data[next][0];navigate(target);buttons.get(target).focus({preventScroll:true});}});
+      const n=slots.size;for(const cols of [4,6]){slot.style.setProperty('--music-row'+cols,String(Math.floor(n/cols)+1));slot.style.setProperty('--music-col'+cols,String(n%cols+1));}
       slot.append(btn);shell.append(slot);slots.set(id,slot);buttons.set(id,btn);
     }
     slots.get(active).append(panel);slots.get(active).classList.add('active');buttons.get(active).setAttribute('aria-pressed','true');
@@ -98,7 +145,7 @@ const pfb2 = (() => {
     hero=document.querySelector('main > .hero');if(hero)$('pf32-hub').before(hero);
     shelf=$('pf32-shelves');deptPanel=$('pf32-dept-panel'); discovery=$('pf33-discover'); if(discovery)shelf.after(discovery);
     const g=$('pf34-gateways');gateways=document.createElement('details');gateways.className='pfb2-gateways';gateways.innerHTML='<summary>Illustrated department gallery</summary>';discovery.after(gateways);gateways.append(g);
-    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · V32.3 + PARENTS</span>';shell.after(footer);
+    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · MUSIC & PERFORMING ARTS</span>';shell.after(footer);
     // Hidden previous layout selection remains in the original source; URL flag is an explicit recovery mode.
     const options=document.createElement('button');options.type='button';options.className='pfb2-settings-button';options.textContent='⚙ Startup';options.addEventListener('click',()=> $('pfb2-prefs').showModal());document.querySelector('.header-actions').append(options);
     document.body.insertAdjacentHTML('beforeend',`<dialog id="pfb2-prefs" class="pfb2-prefs"><form method="dialog"><header><h2>PlayForge startup</h2><button aria-label="Close startup settings">×</button></header></form><label><input id="pfb2-intro-enabled" type="checkbox"> Play intro when opening PlayForge</label><label><input id="pfb2-motion-enabled" type="checkbox"> Animate blades and intro (if system allows)</label><label><input id="pfb4-sound-enabled" type="checkbox"> Enable startup sound (optional)</label><button type="button" id="pfb2-replay">Replay startup</button><p>Sound is off by default. Browsers may block sound until you interact; use Replay startup to hear it. System reduced-motion settings take priority.</p></dialog><div id="pfb2-intro" class="pfb2-intro" role="dialog" aria-modal="true" aria-label="PlayForge startup" hidden><div class="pfb2-intro-sky"></div><div class="pfb2-ring"></div><div class="pfb2-ring pfb2-ring-gold"></div><div class="pfb2-sweep"></div><div class="pfb4-horizon"></div><div class="pfb4-trail pfb4-trail-blue"></div><div class="pfb4-trail pfb4-trail-gold"></div><div class="pfb4-particles" aria-hidden="true"></div><div class="pfb2-intro-mark"><div class="pfb4-logo"><img id="pfb4-logo-source" src="assets/branding/playforge-logo.webp" alt="PlayForge, with your adventurer and three dogs"><canvas id="pfb4-logo-canvas" width="1000" height="323" aria-hidden="true" hidden></canvas></div><span>LEARN · PLAY · CREATE · EXPLORE</span><small id="pfb4-edition" hidden></small></div><button id="pfb2-skip" type="button">Skip intro ↵</button></div>`);
@@ -133,5 +180,7 @@ const pfb2 = (() => {
     clearTimeout(introFinishTimer);beforeIntro=document.activeElement;intro.classList.remove('exit');intro.hidden=false;document.body.classList.add('pfb2-intro-open');document.querySelector('.wrap').inert=true;$('pfb2-skip').focus({preventScroll:true});pfb4.start({reduced,sound:read(soundKey,'off')==='on'&&!reduced});introTimer=setTimeout(finishIntro,reduced?900:3200);
   }
   function finishIntro(){const intro=$('pfb2-intro');if(!intro||intro.hidden||intro.classList.contains('exit'))return;clearTimeout(introTimer);pfb4.stop();intro.classList.add('exit');pfb4.arrival();introFinishTimer=setTimeout(()=>{intro.hidden=true;intro.classList.remove('exit');document.body.classList.remove('pfb2-intro-open');document.querySelector('.wrap').inert=false;if(beforeIntro?.isConnected&&beforeIntro!==document.body)beforeIntro.focus({preventScroll:true});else document.querySelector('.brand')?.focus({preventScroll:true});},220);}
+  // Recovery mode retains the same music department in the classic catalog.
+  if(PFB2_LEGACY)document.addEventListener('DOMContentLoaded',()=>{if(installMusicDepartment()&&typeof render==='function')render();},{once:true});
   return {init,sync,scroll:()=>panel?.scrollTop||0,restoreScroll:y=>{if(panel)panel.scrollTop=Math.max(0,Number(y)||0);}};
 })();

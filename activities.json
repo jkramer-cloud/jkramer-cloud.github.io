@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -3827,7 +3827,61 @@
         "speech difficulty"
       ],
       "audience": "all"
+    },
+    {
+      "id": "formula-forge",
+      "title": "Formula Forge: Science Equation Lab",
+      "category": "science",
+      "categoryLabel": "Science · Physical Science & Scientific Calculations",
+      "description": "Explore 148 science and applied mathematics formulas with interactive triangles, pyramids and equation rearrangements. Practice 465 variable relationships, solve contextual problems, use a scientific scratchpad and calculator, and complete teacher-created assignments. Includes printable worksheets, answer keys and local progress.",
+      "skills": [
+        "Scientific equations",
+        "Formula rearrangement",
+        "Dimensional analysis",
+        "Scientific problem solving",
+        "Applied mathematics"
+      ],
+      "gradeLabel": "Grades 5–12+ · Adjustable difficulty",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Individual · Guided practice & scientific workspace · Local saves",
+      "linkText": "Open Formula Forge",
+      "url": "https://jkramer-cloud.github.io/formula-forge/",
+      "icon": "science",
+      "featured": true,
+      "status": "available",
+      "type": "tool",
+      "releaseOrder": 72,
+      "collections": [
+        "physical-science",
+        "student-tools",
+        "educator-tools"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/formula-forge.webp",
+      "keywords": [
+        "formula triangle",
+        "equation pyramid",
+        "physics",
+        "chemistry",
+        "science",
+        "equations",
+        "calculator",
+        "scratchpad",
+        "unit conversions",
+        "dimensional analysis",
+        "physical science",
+        "teacher assignments"
+      ],
+      "audience": "students"
     }
   ],
-  "version": "32.10"
+  "version": "32.11"
 }

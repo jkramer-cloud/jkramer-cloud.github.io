@@ -10,7 +10,23 @@ const style=`
 body[data-pf-env-b1] .valley-backdrop::before{content:none!important}
 body[data-pf-env-b1] :is(.valley-backdrop,.hero-landscape) > .astronomy-svg{visibility:hidden!important}
 body[data-pf-env-b1] .pf-wildlife-window{display:none!important}
-@media(max-width:850px){body[data-pf-env-b1].pfb2[data-pf-wildlife-window="on"] .pfb2-panel{grid-row:3}}
+/* Mobile hotfix: the hidden wildlife strip must not collapse the third row of blades. */
+@media(max-width:559px){
+  body[data-pf-env-b1].pfb2 .pfb2-shell .pfb2-panel{grid-row:4}
+  body[data-pf-env-b1].pfb2 .pfb2-shell .pfb2-tab{align-self:start;box-sizing:border-box;min-width:0}
+  body[data-pf-env-b1].pfb2 #activities .controls.compact-controls{flex-wrap:wrap}
+  body[data-pf-env-b1].pfb2 #activities .controls .pf38-searchwrap{order:-1;flex:0 0 100%;width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+  body[data-pf-env-b1].pfb2 #activities .controls .search{width:100%;max-width:100%;min-width:0;height:auto;box-sizing:border-box}
+  body[data-pf-env-b1].pfb2 #activities .controls .search input{flex:1 1 0;min-width:0;width:0}
+  body[data-pf-env-b1].pfb2 #activities .controls #favorites-only,
+  body[data-pf-env-b1].pfb2 #activities .controls #more-filters{flex:1 1 0;min-width:0;box-sizing:border-box}
+  body[data-pf-env-b1].pfb2 #activities .controls #more-filters{position:static}
+  body[data-pf-env-b1].pfb2 #activities .controls #more-filters>summary{width:100%;box-sizing:border-box}
+  body[data-pf-env-b1].pfb2 #activities .controls #more-filters .advanced-controls{left:0;right:0;min-width:0;max-width:100%;box-sizing:border-box}
+}
+@media(min-width:560px) and (max-width:850px){
+  body[data-pf-env-b1].pfb2 .pfb2-shell .pfb2-panel{grid-row:3}
+}
 body[data-pf-env-b1] .valley-backdrop .wildlife{filter:none!important}
 body[data-pf-env-b1] :is(.valley-backdrop,.hero-landscape) > .valley-svg > .pf-env-celestial{pointer-events:none}
 body[data-pf-env-b1] .pf-env-stars{display:none;opacity:var(--pf-env-star-opacity,.68)}

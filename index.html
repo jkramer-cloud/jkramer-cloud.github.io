@@ -3675,12 +3675,47 @@ body.pfb2[data-pf-wildlife-window="on"] .valley-backdrop .wildlife{display:none!
   if(santaEvent){
    const period=39,part=t%period;
    if(part<19||staticMode){
-    const u=staticMode?.48:part/19,x=W+170-u*(W+350),y=H*.13+Math.sin(u*Math.PI*2)*H*.022;
-    ctx.save();ctx.translate(x,y);ctx.scale(.95,.95);
-    line([[5,4],[88,5]],'#f1d2a0',1.8);
-    for(let i=0;i<5;i++){const dx=83+i*32,dy=(i%2)*-9;ctx.save();ctx.translate(dx,dy);ctx.fillStyle='#a2714d';ctx.beginPath();ctx.ellipse(0,0,12,8,0,0,2*Math.PI);ctx.fill();line([[8,0],[18,-9]],'#b08162',4);line([[-5,6],[-7,15]],'#e8cb9c',2);line([[5,6],[7,15]],'#e8cb9c',2);line([[17,-9],[20,-20]],'#c99d72',2);ctx.restore()}
-    ctx.fillStyle='#b62e3b';ctx.beginPath();ctx.moveTo(-59,-13);ctx.lineTo(10,-13);ctx.lineTo(-2,16);ctx.lineTo(-50,16);ctx.closePath();ctx.fill();
-    line([[-54,19],[10,18]],'#ecbd6a',5);circ(-16,-24,13,'#d83b48');circ(-19,-27,8,'#f4d9c3');ctx.fillStyle='#f4eadb';ctx.fillRect(-32,-38,29,6);circ(-4,-38,5,'#f4eadb');ctx.restore();
+    const u=staticMode?.48:part/19;
+    // The artwork faces right: move the entire team left to right, fully offscreen at both ends.
+    const sc=Math.max(.66,Math.min(.95,W/700)),x=-285*sc+u*(W+365*sc),y=H*.13+Math.sin(u*Math.PI*2)*H*.022;
+    ctx.save();ctx.translate(x,y);ctx.scale(sc,sc);
+    const deerY=i=>-3+Math.sin(i*.8+(staticMode?0:t*3.3))*3;
+    const harness=[[5,4]];
+    for(let i=0;i<5;i++)harness.push([83+i*32,deerY(i)+3]);
+    line(harness,'#f1d2a0',1.5);
+    for(let i=0;i<5;i++){
+     const dx=83+i*32,dy=deerY(i),stride=staticMode?0:Math.sin(t*5.6-i*.7)*3;
+     ctx.save();ctx.translate(dx,dy);
+     line([[-11,-2],[-15,-8]],'#a2714d',3);
+     ctx.fillStyle='#a97850';ctx.beginPath();ctx.ellipse(0,0,12,8,0,0,2*Math.PI);ctx.fill();
+     line([[7,0],[12,-9]],'#ac7c55',6);
+     ctx.fillStyle='#b7845b';ctx.beginPath();ctx.ellipse(15,-10,6.7,5,0,0,2*Math.PI);ctx.fill();
+     circ(19,-8.5,3.2,'#bd8b65');
+     circ(16,-11.7,1,'#231c19');
+     line([[-5,5],[-7+stride,12],[-11+stride,15]],'#dcb88a',2.3);
+     line([[5,5],[7-stride,12],[10-stride,15]],'#dcb88a',2.3);
+     line([[12,-14],[9,-20],[5,-22]],'#d8b185',1.7);
+     line([[9,-20],[10,-25]],'#d8b185',1.5);
+     line([[16,-14],[17,-20],[21,-23]],'#d8b185',1.7);
+     line([[17,-20],[15,-25]],'#d8b185',1.5);
+     if(i===4){
+      // Rudolph: gentle pulse (one cycle per 1.6 seconds), not a strobe.
+      const glow=staticMode?1:.5+.5*Math.cos(t*Math.PI*2/1.6);
+      ctx.save();ctx.shadowColor='#ff3535';ctx.shadowBlur=4+glow*11;
+      circ(22,-8.5,2.7+glow*.65,glow>.35?'#ff5053':'#b42b38');ctx.restore();
+      if(glow>.7)circ(21.3,-9.2,.8,'#ffe1ce');
+     }else circ(22,-8.5,1.7,'#53382c');
+     ctx.restore();
+    }
+    // Santa faces the same way as his team. Keep the familiar red-and-gold sleigh.
+    circ(-32,-23,14,'#d83b48');circ(-24,-29,9,'#f4d9c3');
+    circ(-19,-25,7,'#fff0df');circ(-20,-30,1.1,'#382522');
+    ctx.fillStyle='#d83b48';ctx.beginPath();ctx.moveTo(-41,-36);ctx.quadraticCurveTo(-40,-54,-19,-38);ctx.lineTo(-16,-36);ctx.closePath();ctx.fill();
+    line([[-41,-36],[-17,-36]],'#f4eadb',5);circ(-41,-42,4.5,'#f4eadb');
+    line([[-21,-17],[-8,-23]],'#d83b48',7);circ(-7,-24,4,'#e8d9c7');
+    ctx.fillStyle='#b62e3b';ctx.beginPath();ctx.moveTo(-59,-13);ctx.lineTo(10,-13);ctx.quadraticCurveTo(12,3,-2,16);ctx.lineTo(-50,16);ctx.closePath();ctx.fill();
+    line([[-59,-13],[10,-13]],'#ed5961',3);
+    line([[-54,19],[8,19],[13,15]],'#ecbd6a',4.5);ctx.restore();
    }
   }
  }
@@ -3779,5 +3814,68 @@ display();
 </script>
 <a class="tech-support-shortcut" href="https://jkramer-cloud.github.io/techguide/" aria-label="Tech support and troubleshooting"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="26" height="18" rx="3"/><path d="M10 28h12m-6-5v5m-5-14 3 3 7-7"/></svg><span>Tech support</span></a>
 <a class="first-aid-shortcut" href="./first-aid.html" aria-label="First aid resources and emergency help"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 28S3 20 3 11.8A7.2 7.2 0 0 1 16 7.3a7.2 7.2 0 0 1 13 4.5C29 20 16 28 16 28Z"/><path d="M6 16h5l3-5 4 10 3-5h5"/></svg><span>First aid</span></a>
+<style id="pf-midnight-bigfoot-style">
+/* One quiet foreground visitor; never receives clicks or obscures utility controls. */
+#pf-midnight-bigfoot{position:fixed;left:0;bottom:0;width:clamp(56px,6.5vw,88px);height:auto;z-index:3;pointer-events:none;user-select:none;animation:pf-bigfoot-cross 24s linear both;filter:drop-shadow(0 0 1px #92a4b34d)}
+#pf-midnight-bigfoot .pf-bf-near-arm,#pf-midnight-bigfoot .pf-bf-far-arm,#pf-midnight-bigfoot .pf-bf-near-leg,#pf-midnight-bigfoot .pf-bf-far-leg{transform-box:view-box;animation:pf-bigfoot-stride .92s ease-in-out infinite alternate}
+#pf-midnight-bigfoot .pf-bf-near-arm,#pf-midnight-bigfoot .pf-bf-far-arm{transform-origin:47px 32px}
+#pf-midnight-bigfoot .pf-bf-near-leg,#pf-midnight-bigfoot .pf-bf-far-leg{transform-origin:45px 57px}
+#pf-midnight-bigfoot .pf-bf-far-arm,#pf-midnight-bigfoot .pf-bf-near-leg{animation-delay:-.92s}
+#pf-midnight-bigfoot .pf-bf-body{animation:pf-bigfoot-bob .92s ease-in-out infinite alternate}
+@keyframes pf-bigfoot-cross{from{transform:translateX(-115%)}to{transform:translateX(calc(100vw + 10px))}}
+@keyframes pf-bigfoot-stride{from{transform:rotate(-19deg)}to{transform:rotate(19deg)}}
+@keyframes pf-bigfoot-bob{from{transform:translateY(0)}to{transform:translateY(-2px)}}
+body[data-motion="off"] #pf-midnight-bigfoot,body[data-pf-lw-cave="full"] #pf-midnight-bigfoot{display:none}
+@media(prefers-reduced-motion:reduce){#pf-midnight-bigfoot{display:none!important;animation:none!important}}
+</style>
+<script>
+(()=>{
+'use strict';
+// A real Pacific-time event, independent of scene previews and seasonal themes.
+const KEY='playforge-midnight-bigfoot-v1';
+const clock=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+let seen='',timer=0,pending=false;
+function pacific(now=new Date()){
+ const p=Object.fromEntries(clock.formatToParts(now).map(x=>[x.type,x.value]));
+ return {day:p.year+'-'+p.month+'-'+p.day,hour:Number(p.hour),minute:Number(p.minute),second:Number(p.second)};
+}
+function midnight(p){return p.hour===0&&p.minute===0}
+function alreadySeen(day){try{return seen===day||localStorage.getItem(KEY)===day}catch{return seen===day}}
+function remember(day){seen=day;try{localStorage.setItem(KEY,day)}catch{}}
+function allowed(){return !document.hidden&&!reduced.matches&&document.body.dataset.motion!=='off'&&document.body.dataset.pfLwCave!=='full'}
+function spawn(){
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ svg.id='pf-midnight-bigfoot';svg.setAttribute('viewBox','0 0 88 96');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');
+ svg.innerHTML='<g fill="#111a23"><path class="pf-bf-far-arm" fill="#18242e" d="M47 29Q36 28 31 39L19 54l-5 12 4 3 5-4 3-8 16-11z"/><path class="pf-bf-far-leg" fill="#18242e" d="M41 52l13 5 2 19 13 12 4 1v4H60l-5-5-14-15-5-11z"/><g class="pf-bf-body"><path d="M36 58l-5-5 2-7-4-3 5-12-1-4 6-6 2-7 5-5 3 1 5-3 6 3 4 6-1 5 5 3-4 4-8 1-1 6 6 8-2 6 3 8-6 5 1 4-11 1-8-3z"/><path fill="#202e39" d="M37 33q5-8 14-7l-6 5-5 11-3 10-3-5z"/><path fill="#263541" d="M47 13q7-5 13 3l-4-1-6 1z"/></g><path class="pf-bf-near-leg" d="M36 54l14 5-3 13-6 8-4 10 4 1 1 3H24l-1-3 5-5 3-16z"/><path class="pf-bf-near-arm" d="M44 29q8-2 12 6l5 14 7 8 1 8-4 5-4-3 1-6-10-7-9-13-4-7z"/><path class="pf-bf-body" fill="#263541" d="M48 30q5 0 8 7l5 12-4-3-6-11z"/></g>';
+ document.body.appendChild(svg);
+ const remove=()=>svg.remove();
+ svg.addEventListener('animationend',e=>{if(e.target===svg&&e.animationName==='pf-bigfoot-cross')remove()});
+ setTimeout(remove,25000);
+}
+function trySpawn(){
+ const p=pacific();
+ if(!midnight(p)||!allowed()||alreadySeen(p.day))return;
+ remember(p.day);spawn();
+}
+function check(){
+ clearTimeout(timer);
+ const p=pacific();
+ if(midnight(p)&&allowed()&&!alreadySeen(p.day)&&!pending){
+  if(navigator.locks&&typeof navigator.locks.request==='function'){
+   pending=true;
+   navigator.locks.request(KEY,()=>trySpawn()).catch(()=>trySpawn()).finally(()=>{pending=false});
+  }else trySpawn();
+ }
+ // Low-cost daytime polling; exact midnight boundary checked within about one second.
+ const near=(p.hour===23&&p.minute===59)||p.hour===0&&p.minute===0;
+ timer=setTimeout(check,near?500:Math.min(15000,Math.max(500,(60-p.second)*1000)));
+}
+document.addEventListener('visibilitychange',check);
+window.addEventListener('focus',check);
+reduced.addEventListener?.('change',check);
+check();
+})();
+</script>
 </body>
 </html>

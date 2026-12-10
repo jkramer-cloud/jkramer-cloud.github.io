@@ -103,18 +103,50 @@ const pfb2 = (() => {
     try{const saved=JSON.parse(localStorage.getItem('playforge-browse-return-v32')||'null');if(saved?.page==='dept:music'&&typeof pfRestore==='function')pfRestore();}catch{}
     return true;
   }
+  // Balanced mobile rows; calculate from the actual blade count, not fixed rows.
+  function balancedBladeRows(count, capacity){
+    if(!count)return [];
+    const rows=Math.ceil(count/capacity), size=Math.floor(count/rows), extra=count%rows;
+    const sizes=Array(rows).fill(size);
+    if(extra===1)sizes[Math.floor((rows-1)/2)]++;
+    else for(let i=0;i<extra;i++)sizes[Math.round(i*(rows-1)/(extra-1))]++;
+    return sizes;
+  }
+  function positionBalancedBlades(){
+    const all=[...slots.values()];
+    for(const [key,capacity] of [['portrait',5],['landscape',7]]){
+      const sizes=balancedBladeRows(all.length,capacity), max=Math.max(1,...sizes);
+      shell.style.setProperty('--balanced-'+key+'-tracks',String(max*2));
+      shell.style.setProperty('--balanced-'+key+'-panel',String(sizes.length+1));
+      let n=0;
+      sizes.forEach((size,row)=>{for(let col=0;col<size;col++){
+        const slot=all[n++];
+        slot.style.setProperty('--balanced-'+key+'-row',String(row+1));
+        slot.style.setProperty('--balanced-'+key+'-col',String(max-size+1+col*2));
+      }});
+    }
+  }
   function musicBladeLayout(){
     const style=document.createElement('style');style.id='pfmusic-layout';style.textContent=`
       @media(min-width:851px){body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot:not(.active){flex-basis:clamp(27px,3.65vw,64px)}}
-      @media(max-width:850px){
-        body.pfb2 #pfb2-shell.pfb2-music-layout{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;grid-auto-rows:auto;align-items:stretch}
-        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab{grid-row:var(--music-row6)!important;grid-column:var(--music-col6)!important;min-width:0;align-self:stretch}
-        body.pfb2 #pfb2-shell.pfb2-music-layout .pfb2-panel{grid-row:4!important;grid-column:1/-1!important;min-width:0}
+      @media (max-width:850px), (pointer:coarse) and (max-width:1100px) and (orientation:portrait), (pointer:coarse) and (max-width:1100px) and (max-height:600px) and (orientation:landscape){
+        body.pfb2 #pfb2-shell.pfb2-music-layout{--balanced-tracks:var(--balanced-portrait-tracks);--balanced-panel:var(--balanced-portrait-panel);display:grid!important;grid-template-columns:repeat(var(--balanced-tracks),minmax(0,1fr))!important;grid-auto-rows:auto;align-items:stretch;height:auto;min-height:0;gap:4px}
+        body.pfb2 #pfb2-shell.pfb2-music-layout::before,body.pfb2 #pfb2-shell.pfb2-music-layout::after,body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot::before,body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot::after{display:none}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot,body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot.active{display:contents}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab{--balanced-row:var(--balanced-portrait-row);--balanced-col:var(--balanced-portrait-col);grid-row:var(--balanced-row)!important;grid-column:var(--balanced-col) / span 2!important;min-width:0;align-self:stretch;position:relative;inset:auto;width:100%;height:auto;clip-path:none;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:5px 1px;box-sizing:border-box;border:1px solid var(--blade-light);border-radius:9px;background:linear-gradient(150deg,#ffffff28,transparent 65%),linear-gradient(155deg,var(--blade-color),var(--blade-dark));box-shadow:inset 1px 1px 1px #fff7;overflow:visible}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab svg{width:clamp(18px,4.8vw,22px);height:auto;flex:none}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab span{writing-mode:horizontal-tb;white-space:normal;text-align:center;font-size:clamp(9px,2.55vw,11px);line-height:1.1;letter-spacing:0;overflow-wrap:normal;max-width:100%}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot.active>.pfb2-tab{outline:2px solid var(--blade-light);outline-offset:0;box-shadow:0 0 11px var(--blade-light)}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab:focus-visible{outline:3px solid #fff;outline-offset:-3px;z-index:4}
+        body.pfb2 #pfb2-shell.pfb2-music-layout .pfb2-panel{grid-row:var(--balanced-panel)!important;grid-column:1/-1!important;min-width:0;width:100%;box-sizing:border-box;min-height:460px;background:linear-gradient(140deg,var(--blade-color),var(--blade-dark));border:2px solid var(--blade-light);border-radius:15px;box-shadow:0 0 12px color-mix(in srgb,var(--blade-light) 55%,transparent);overflow:visible;padding:10px;scrollbar-gutter:auto}
+        /* Older optional wildlife strip must never occupy a blade row. Current homepage removes it. */
+        body.pfb2[data-pf-wildlife-window="on"] #pfb2-shell.pfb2-music-layout>.pf-wildlife-window{grid-row:var(--balanced-panel)!important;grid-column:1/-1!important}
+        body.pfb2[data-pf-wildlife-window="on"] #pfb2-shell.pfb2-music-layout:has(>.pf-wildlife-window) .pfb2-panel{grid-row:calc(var(--balanced-panel) + 1)!important}
       }
-      @media(max-width:559px){
-        body.pfb2 #pfb2-shell.pfb2-music-layout{grid-template-columns:repeat(4,minmax(0,1fr))!important}
-        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab{grid-row:var(--music-row4)!important;grid-column:var(--music-col4)!important}
-        body.pfb2 #pfb2-shell.pfb2-music-layout .pfb2-panel{grid-row:5!important}
+      @media (min-width:560px) and (max-width:850px) and (orientation:landscape), (pointer:coarse) and (min-width:560px) and (max-width:1100px) and (max-height:600px) and (orientation:landscape){
+        body.pfb2 #pfb2-shell.pfb2-music-layout{--balanced-tracks:var(--balanced-landscape-tracks);--balanced-panel:var(--balanced-landscape-panel)}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab{--balanced-row:var(--balanced-landscape-row);--balanced-col:var(--balanced-landscape-col);min-height:44px;padding:3px 1px;gap:2px}
+        body.pfb2 #pfb2-shell.pfb2-music-layout>.pfb2-slot>.pfb2-tab svg{width:20px}
       }
     `;document.head.append(style);
   }
@@ -137,9 +169,9 @@ const pfb2 = (() => {
       slot.style.setProperty('--blade-color',a);slot.style.setProperty('--blade-light',b);slot.style.setProperty('--blade-dark',d);
       const btn=document.createElement('button');btn.type='button';btn.className='pfb2-tab';btn.setAttribute('aria-controls','pfb2-panel');btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label',label+' department');btn.innerHTML=icon(path)+'<span>'+label+'</span>';
       btn.addEventListener('click',()=>navigate(id));btn.addEventListener('keydown',e=>{const i=data.findIndex(x=>x[0]===id);const next=e.key==='ArrowRight'?(i+1)%data.length:e.key==='ArrowLeft'?(i+data.length-1)%data.length:e.key==='Home'?0:e.key==='End'?data.length-1:-1;if(next>=0){e.preventDefault();const target=data[next][0];navigate(target);buttons.get(target).focus({preventScroll:true});}});
-      const n=slots.size;for(const cols of [4,6]){slot.style.setProperty('--music-row'+cols,String(Math.floor(n/cols)+1));slot.style.setProperty('--music-col'+cols,String(n%cols+1));}
       slot.append(btn);shell.append(slot);slots.set(id,slot);buttons.set(id,btn);
     }
+    positionBalancedBlades();
     slots.get(active).append(panel);slots.get(active).classList.add('active');buttons.get(active).setAttribute('aria-pressed','true');
     // Existing search stays in the active panel. Discovery and illustrated gateways remain accessible but below primary shelves.
     hero=document.querySelector('main > .hero');if(hero)$('pf32-hub').before(hero);

@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -3881,7 +3881,107 @@
         "teacher assignments"
       ],
       "audience": "students"
+    },
+    {
+      "id": "noteforge",
+      "title": "NoteForge",
+      "category": "music",
+      "categoryLabel": "Music · Treble & Bass Clef Reading",
+      "description": "Identify notes on and beyond the staff in treble, bass or mixed clefs. Practice ledger lines, reverse note placement, targeted challenges and daily exercises. Includes local progress and printable teacher worksheets with answer keys.",
+      "skills": [
+        "Staff reading",
+        "Note identification",
+        "Treble and bass clefs",
+        "Ledger lines"
+      ],
+      "gradeLabel": "Grades 5–12 · Adjustable difficulty",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Individual · Interactive practice · Local progress",
+      "linkText": "Open NoteForge",
+      "url": "https://jkramer-cloud.github.io/noteforge/",
+      "icon": "musicstaff",
+      "featured": false,
+      "status": "available",
+      "type": "tool",
+      "releaseOrder": 73,
+      "collections": [
+        "music-studio",
+        "student-tools",
+        "educator-tools"
+      ],
+      "discovery": {
+        "sessionMinutes": 10,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/noteforge.webp",
+      "keywords": [
+        "band",
+        "choir",
+        "note names",
+        "treble clef",
+        "bass clef",
+        "ledger lines",
+        "sight reading",
+        "music theory",
+        "worksheet"
+      ],
+      "audience": "students"
+    },
+    {
+      "id": "rhythmforge",
+      "title": "RhythmForge",
+      "category": "music",
+      "categoryLabel": "Music · Rhythm Diagramming & Counting",
+      "description": "Diagram notes and rests in 2/4, 4/4 and changing meters using counts, plus signs, parentheses and dashes. Type or drag answers, hear the rhythm, and follow the metronome. Includes targeted practice, local progress and printable worksheets with answer keys.",
+      "skills": [
+        "Rhythm diagramming",
+        "Note and rest values",
+        "Beat counting",
+        "Time signatures"
+      ],
+      "gradeLabel": "Grades 5–12 · Adjustable difficulty",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Individual · Interactive practice · Local progress",
+      "linkText": "Open RhythmForge",
+      "url": "https://jkramer-cloud.github.io/rhythmforge/",
+      "icon": "musicnote",
+      "featured": false,
+      "status": "available",
+      "type": "tool",
+      "releaseOrder": 74,
+      "collections": [
+        "music-studio",
+        "student-tools",
+        "educator-tools"
+      ],
+      "discovery": {
+        "sessionMinutes": 10,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/rhythmforge.webp",
+      "keywords": [
+        "band",
+        "choir",
+        "rhythm",
+        "eighth notes",
+        "quarter notes",
+        "rests",
+        "metronome",
+        "rhythm counting",
+        "worksheet"
+      ],
+      "audience": "students"
     }
   ],
-  "version": "32.11"
+  "version": "32.12"
 }

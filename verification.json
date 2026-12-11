@@ -1,0 +1,12 @@
+{
+  "previous_records_preserved": 109,
+  "new_records": 1,
+  "total_records": 110,
+  "live_catalog_sha": "8c37dd32cd73b332803701e7ec276a52c9e9c512",
+  "live_controller_sha": "5224a88a99747d02fb40ce3206a3b3bad25e1706",
+  "previous_32_15_controller_only_build_label_changed": true,
+  "collection_names_valid": true,
+  "artwork_exists": true,
+  "live_deployment": false,
+  "new_date_provisional": true
+}

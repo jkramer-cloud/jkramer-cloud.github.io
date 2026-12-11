@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -46,7 +46,9 @@
         "clues",
         "witnesses",
         "reading evidence"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "addition-subtraction-battleship",
@@ -93,7 +95,9 @@
         "number facts",
         "addition practice",
         "subtraction practice"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "multiplication-battleship",
@@ -139,7 +143,9 @@
         "board games",
         "times tables",
         "multiplication practice"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "periodic-table-battleship",
@@ -186,7 +192,9 @@
         "element symbols",
         "periodic table",
         "chemistry games"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "learning-highway",
@@ -231,7 +239,9 @@
         "driving games",
         "car racing",
         "math racing"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "mathjong-tile-quest",
@@ -277,7 +287,9 @@
         "mahjong solitaire",
         "tile matching",
         "matching pairs"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "mathdrop-four",
@@ -324,7 +336,9 @@
         "connect 4",
         "four in a row",
         "board games"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "math-maze-adventures",
@@ -372,7 +386,9 @@
         "maze games",
         "labyrinth",
         "math puzzles"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "naches-knowledge-showdown",
@@ -421,7 +437,9 @@
         "quiz show",
         "history quiz",
         "civics quiz"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "valley-geography-quest",
@@ -468,7 +486,9 @@
         "50 states",
         "map quiz",
         "pnw"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "ascendant-reader",
@@ -514,7 +534,9 @@
         "reading fluency",
         "reading speed",
         "study tool"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "keyquest-typing",
@@ -561,7 +583,9 @@
         "typing test",
         "keyboard practice",
         "wpm"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "grizzly-rapids",
@@ -611,7 +635,9 @@
         "typing games",
         "typing practice",
         "vocabulary games"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "space-type-defender",
@@ -663,7 +689,9 @@
         "typing games",
         "typing practice",
         "space shooter"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "valley-star-scout",
@@ -708,7 +736,9 @@
         "stargazing",
         "constellations",
         "astronomy"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "science-investigation-lab",
@@ -759,7 +789,9 @@
         "scientific method",
         "experiments",
         "data analysis"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "csi-naches",
@@ -805,7 +837,9 @@
         "forensics",
         "crime scene investigation",
         "science mystery"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "ecosystem-explorer",
@@ -927,7 +961,9 @@
         "property trading",
         "board games",
         "financial literacy"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "spelling-sprint",
@@ -1084,7 +1120,9 @@
         "play designer",
         "coaching",
         "sports strategy"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "yakima-weather-watch",
@@ -1156,7 +1194,9 @@
         "structural engineering",
         "trusses",
         "physics"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "budget-bites",
@@ -1207,7 +1247,9 @@
         "recipes",
         "kitchen skills"
       ],
-      "audience": "students"
+      "audience": "students",
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "budget-builder-market",
@@ -1304,7 +1346,9 @@
         "coach tools",
         "roster",
         "statistics"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "valley-life-journey",
@@ -1354,7 +1398,9 @@
         "careers",
         "paychecks",
         "budgeting"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "immortal-snail-chess-3d",
@@ -1401,7 +1447,9 @@
         "chess lessons",
         "3d chess"
       ],
-      "audience": "students"
+      "audience": "students",
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "ela-writing-workshop",
@@ -1448,7 +1496,9 @@
         "reading response",
         "writing strategies",
         "text evidence"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "crossy-words",
@@ -1495,7 +1545,9 @@
         "crossy road style",
         "grammar games",
         "language arcade"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "stackline-dimensional-tic-tac-toe",
@@ -1542,7 +1594,9 @@
         "noughts and crosses",
         "three in a row",
         "board games"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "math-rush-endless-run",
@@ -1587,7 +1641,9 @@
         "endless runner",
         "running game",
         "math arcade"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "valley-word-quest",
@@ -1634,7 +1690,9 @@
         "word puzzles",
         "daily word challenge",
         "vocabulary games"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "worksheet-forge",
@@ -2165,7 +2223,9 @@
         "ordered pairs",
         "pixel art",
         "graphing"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "science-cer-notebook",
@@ -2239,7 +2299,9 @@
         "draughts",
         "classic board games",
         "checkers lessons"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "playbook-tactics-multisport",
@@ -2841,7 +2903,9 @@
         "secret codes",
         "caesar cipher",
         "code breaking"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "marble-summit",
@@ -2884,7 +2948,9 @@
         "marble board game",
         "race board game",
         "tabletop games"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "line-multiplication-lab",
@@ -2932,7 +2998,9 @@
         "line method",
         "visual multiplication",
         "multiplication practice"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "grammar-kingdom-sentence-siege",
@@ -2979,7 +3047,9 @@
         "grammar games",
         "tower defense",
         "sentence structure"
-      ]
+      ],
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "pizza-dough-lab",
@@ -3030,7 +3100,9 @@
         "recipe calculator",
         "cooking skills"
       ],
-      "audience": "students"
+      "audience": "students",
+      "availableBy": "2026-11-09",
+      "lastSignificantUpdate": null
     },
     {
       "id": "classtempo",
@@ -3074,7 +3146,10 @@
         "bell timer",
         "visual countdown"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-10",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "class-compass",
@@ -3124,7 +3199,10 @@
         "project planning",
         "homework organizer"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-14",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "mathbound-siege-of-the-realms",
@@ -3170,7 +3248,10 @@
         "math tower defense",
         "arithmetic games",
         "strategy games"
-      ]
+      ],
+      "releaseDate": "2026-11-16",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "color-clash-academy",
@@ -3230,7 +3311,10 @@
         "action cards",
         "tabletop games"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-16",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "motion-quest",
@@ -3278,7 +3362,10 @@
         "guided workout",
         "movement breaks"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-16",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "fieldcraft",
@@ -3330,7 +3417,10 @@
         "map and compass",
         "morse code"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-18",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "throttle-quest",
@@ -3390,7 +3480,10 @@
         "off road racing",
         "hill climbing"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-18",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "sudoku-quest",
@@ -3435,7 +3528,10 @@
         "sudoku puzzles",
         "number puzzles",
         "logic games"
-      ]
+      ],
+      "releaseDate": "2026-11-18",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "emergency-ready",
@@ -3473,7 +3569,10 @@
         "first aid preparedness",
         "adult review",
         "emergency training"
-      ]
+      ],
+      "releaseDate": "2026-11-18",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "techguide",
@@ -3525,7 +3624,10 @@
         "chromebook help",
         "computer skills"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-19",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "market-masters",
@@ -3578,7 +3680,10 @@
         "personal finance",
         "budgeting"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-19",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "bracket-forge",
@@ -3623,7 +3728,10 @@
         "esports tournament",
         "competition organizer"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-20",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "logic-sweep",
@@ -3671,7 +3779,10 @@
         "mine puzzle",
         "logic games"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-23",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "beadworks",
@@ -3723,7 +3834,10 @@
         "counting beads",
         "place value"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-24",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "summit-quest",
@@ -3785,7 +3899,10 @@
         "climbing game",
         "educational platformer"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-25",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "peg-quest",
@@ -3837,7 +3954,10 @@
         "marble solitaire",
         "peg board puzzles"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-11-30",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "classroom-architect",
@@ -3887,7 +4007,10 @@
         "classroom layout",
         "classroom floor plan"
       ],
-      "audience": "staff"
+      "audience": "staff",
+      "releaseDate": "2026-12-03",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "solitaire-legends",
@@ -3946,7 +4069,10 @@
         "free cell",
         "tri peaks"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-03",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "crossword-dimensions",
@@ -4011,7 +4137,10 @@
         "word games",
         "3d crossword"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-06",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "chemistry-lab",
@@ -4076,7 +4205,10 @@
         "chemistry practice",
         "virtual chemistry lab"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-06",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "bubble-blast-academy",
@@ -4154,7 +4286,10 @@
         "bubble popping",
         "learning arcade"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-07",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "number-matrix",
@@ -4233,7 +4368,10 @@
         "ordering numbers",
         "number sorting"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-08",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "algebra-siege",
@@ -4291,7 +4429,10 @@
         "balance equations",
         "equation practice"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-08",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "signature-studio",
@@ -4357,7 +4498,10 @@
         "gmail signature",
         "professional email"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-08",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "conversation-bridge",
@@ -4416,7 +4560,10 @@
         "speech aid",
         "picture communication"
       ],
-      "audience": "all"
+      "audience": "all",
+      "releaseDate": "2026-12-09",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "formula-forge",
@@ -4479,7 +4626,10 @@
         "rearrange equations",
         "physics calculator"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-10",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "noteforge",
@@ -4540,7 +4690,10 @@
         "band practice",
         "choir practice"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-10",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
     },
     {
       "id": "rhythmforge",
@@ -4602,8 +4755,103 @@
         "band practice",
         "choir practice"
       ],
-      "audience": "students"
+      "audience": "students",
+      "releaseDate": "2026-12-10",
+      "releaseDateSource": "first-available-playforge-catalog",
+      "lastSignificantUpdate": null
+    },
+    {
+      "id": "daily-spark",
+      "title": "Daily Spark",
+      "category": "general",
+      "categoryLabel": "Cross-curricular · Daily Bell Ringers",
+      "description": "Start class with short, interactive challenges across nine subject areas. Choose from 24 activities and 7,524 practice rounds, or build mixed classroom assignments with teacher-selected topics, grade bands, timers and reusable links.",
+      "skills": [
+        "Daily practice",
+        "Critical thinking",
+        "Subject knowledge",
+        "Self-correction"
+      ],
+      "gradeLabel": "Grades 5–12 · Adjustable",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Individual or projected · Daily challenges · Teacher presets",
+      "linkText": "Open Daily Spark",
+      "url": "https://jkramer-cloud.github.io/daily-spark/",
+      "icon": "quiz",
+      "featured": false,
+      "status": "available",
+      "type": "tool",
+      "releaseOrder": 75,
+      "collections": [
+        "student-tools",
+        "educator-tools",
+        "study-practice",
+        "teacher-assessment",
+        "teacher-instruction",
+        "grammar",
+        "vocabulary",
+        "writing",
+        "reading",
+        "history",
+        "geography",
+        "life-science",
+        "physical-science",
+        "biology",
+        "digital-literacy",
+        "computer",
+        "creative",
+        "digital-design",
+        "music-studio",
+        "music-notation",
+        "music-rhythm",
+        "practical",
+        "data-probability",
+        "applied-math",
+        "fractions",
+        "financial-literacy",
+        "life-finance",
+        "music-performance"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/daily-spark.webp",
+      "keywords": [
+        "bell ringer",
+        "bell ringers",
+        "warm up",
+        "daily challenge",
+        "classroom practice",
+        "exit ticket",
+        "grammar",
+        "timeline",
+        "science sequence",
+        "graphs",
+        "geography",
+        "Spanish",
+        "music theory",
+        "rhythm",
+        "color theory",
+        "typography",
+        "anatomy",
+        "nutrition",
+        "careers",
+        "budget",
+        "measurement",
+        "teacher setup",
+        "formative practice"
+      ],
+      "audience": "students",
+      "releaseDate": "2026-12-11",
+      "releaseDateSource": "planned-first-listing-utc-confirm-on-install",
+      "lastSignificantUpdate": null
     }
   ],
-  "version": "32.14"
+  "version": "32.16"
 }

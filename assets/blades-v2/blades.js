@@ -283,11 +283,62 @@ const pfb2 = (() => {
     };
   }
 
+  // Catalog 32.15: release windows are based on explicit UTC calendar dates, not uploads or rank.
+  function installReleaseWindows(){
+    const DAY=86400000;
+    const dayStamp=s=>{if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s))return NaN;const t=Date.parse(s+'T00:00:00Z');return Number.isFinite(t)&&new Date(t).toISOString().slice(0,10)===s?t:NaN;};
+    const age=s=>Math.floor(Date.now()/DAY)-dayStamp(s)/DAY;
+    const inWindow=(s,n)=>{const d=age(s);return Number.isFinite(d)&&d>=0&&d<n;};
+    const student=a=>isAvailableActivity(a)&&a.audience!=='staff';
+    const isNew=a=>student(a)&&inWindow(a.releaseDate,30);
+    const isUpdated=a=>student(a)&&inWindow(a.lastSignificantUpdate,14)&&dayStamp(a.lastSignificantUpdate)>dayStamp(a.releaseDate||a.availableBy);
+    const sortDate=(key)=>(a,b)=>dayStamp(b[key])-dayStamp(a[key])||newest(a,b);
+    const newPool=items=>items.filter(isNew).sort(sortDate('releaseDate'));
+    const updatedPool=items=>items.filter(isUpdated).sort(sortDate('lastSignificantUpdate'));
+    pf33Pages.new=['New releases','All student-facing activities first listed in the last 30 calendar days.','No new releases in the last 30 days. Browse all activities.'];
+    pf33Pages.updated=['Recently updated','Student-facing activities with a verified significant update in the last 14 calendar days.','No verified significant updates in the last 14 days. Browse all activities.'];
+    const oldScope=pfScope;
+    pfScope=function(a){if(!state.term.trim()){if(pfPage==='new')return isNew(a);if(pfPage==='updated')return isUpdated(a);}return oldScope(a);};
+    const oldPool=pf33Pool;
+    pf33Pool=function(page){if(page==='new')return newPool(state.activities);if(page==='updated')return updatedPool(state.activities);return oldPool(page);};
+    const oldOrder=orderCards;
+    orderCards=function(items){const sorted=oldOrder(items);if(state.sort==='newest'&&!state.term.trim()){if(pfPage==='new')return sorted.sort(sortDate('releaseDate'));if(pfPage==='updated')return sorted.sort(sortDate('lastSignificantUpdate'));}return sorted;};
+    const oldShelf=pfShelf;
+    pfShelf=function(title,desc,items,page){if(page==='new'){items=newPool(items);desc='First listed in the past 30 days.';}if(page==='updated'){items=updatedPool(items);desc='Significant feature updates in the past 14 days.';}return oldShelf(title,desc,items,page);};
+    const style=document.createElement('style');style.id='pf-release-3215';style.textContent=`
+      .pf-release-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 9px;border:1px solid #c4d9ef55;border-radius:10px;background:#11263caa;color:#f1f6fc;font-size:.78rem;min-width:0}
+      .pf-release-toolbar button{min-height:44px;white-space:normal}
+      .pf-release-tag{display:inline-block;max-width:100%;padding:2px 6px;border-radius:5px;border:1px solid #cad9ea66;background:#213b53;color:#f5f6fa;font-weight:700;font-size:.65rem;line-height:1.4;white-space:normal}
+      .pf-release-tag.just{background:#184d38;color:#effff3}.pf-release-tag.updated{background:#4b3821;color:#fff2d6}
+      .pf-release-tags{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-top:4px;min-width:0}
+    `;document.head.append(style);
+    function tags(node,a){if(!student(a))return;const list=el('div','pf-release-tags');if(isNew(a)){const first=inWindow(a.releaseDate,7);const tag=el('span','pf-release-tag'+(first?' just':''),first?'Just released':'New');tag.title='First listed '+a.releaseDate+' (UTC)';list.append(tag);}if(isUpdated(a)){const tag=el('span','pf-release-tag updated','Recently updated');tag.title='Significant update '+a.lastSignificantUpdate+' (UTC)';list.append(tag);}if(list.childElementCount)node.append(list);}
+    const oldTile=pfTile;pfTile=function(a){const t=oldTile(a);const info=t.querySelector('.pf32-tile-info');if(info)tags(info,a);return t;};
+    const oldCard=createCard;createCard=function(a,index){const t=oldCard(a,index);const body=t.querySelector('.card-body');if(body)tags(body,a);return t;};
+    // Old classic display is still accessible from the normal controller. Keep that rail consistent too.
+    const oldUpdateShelves=updateShelves;
+    updateShelves=function(ready){oldUpdateShelves(ready);const items=newPool(ready);byId('newShelf').hidden=!items.length;byId('newRail').replaceChildren(...items.map(a=>shelfCard(a,inWindow(a.releaseDate,7)?'Just released':'New')));};
+    function releaseNav(){const bar=el('nav','pf-release-toolbar');bar.setAttribute('aria-label','Release history');bar.append(pfButton('New releases ('+newPool(state.activities).length+')','new'),pfButton('Recently updated ('+updatedPool(state.activities).length+')','updated'));if(pfPage==='new'||pfPage==='updated')bar.append(pfButton('Back to home','home'));return bar;}
+    const oldRender=pfRender;
+    pfRender=function(ready,planned){oldRender(ready,planned);if(pfIsHome()){
+      const root=byId('pf32-shelves');const bar=releaseNav();root.prepend(bar);
+      const updates=updatedPool(state.activities);if(updates.length){const section=pfShelf('Recently updated','Significant feature updates in the past 14 days.',updates,'updated');if(section){const fresh=[...root.querySelectorAll('.pf32-shelf')].find(s=>s.querySelector('[data-pfpage="new"]'));if(fresh)fresh.after(section);else bar.after(section);}}
+    }else if(!state.term.trim()&&(pfPage==='new'||pfPage==='updated')){
+      const root=byId('pf33-discover');if(root)root.prepend(releaseNav());
+      const note=byId('pf32-results-copy');if(note)note.textContent=pf33Pages[pfPage][1];
+    }};
+    for(const id of ['pf321-shortcuts','pf32-drawer-items']){const root=$(id);const prior=root?.querySelector('[data-pfpage="new"]');if(prior&&!root.querySelector('[data-pfpage="updated"]'))prior.after(pfButton('Recently updated','updated'));}
+    if(typeof pfRestore==='function')pfRestore();
+    let lastDay=Math.floor(Date.now()/DAY);const refreshDates=()=>{const today=Math.floor(Date.now()/DAY);if(today!==lastDay){lastDay=today;render();}};
+    setInterval(refreshDates,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshDates();});
+  }
+
   function init(c){
     if(PFB2_LEGACY)return;
     installMusicDepartment();
     installCatalogTopics();
     installLibraryDiscovery();
+    installReleaseWindows();
     config=c; const activities=$('activities'); if(!activities)throw Error('Missing activities section');
     document.body.classList.add('pfb2');
     parentStyles();
@@ -312,7 +363,7 @@ const pfb2 = (() => {
     hero=document.querySelector('main > .hero');if(hero)$('pf32-hub').before(hero);
     shelf=$('pf32-shelves');deptPanel=$('pf32-dept-panel'); discovery=$('pf33-discover'); if(discovery)shelf.after(discovery);
     const g=$('pf34-gateways');gateways=document.createElement('details');gateways.className='pfb2-gateways';gateways.innerHTML='<summary>Illustrated department gallery</summary>';discovery.after(gateways);gateways.append(g);
-    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · CATALOG 32.14</span>';shell.after(footer);
+    const footer=document.createElement('div');footer.className='pfb2-footer';footer.innerHTML='<span><kbd>↵</kbd> Select</span><span><kbd>← →</kbd> Navigate blades</span><span>★ Save favorites</span><span class="pfb2-build">BLADES · CATALOG 32.16</span>';shell.after(footer);
     // Hidden previous layout selection remains in the original source; URL flag is an explicit recovery mode.
     const options=document.createElement('button');options.type='button';options.className='pfb2-settings-button';options.textContent='⚙ Startup';options.addEventListener('click',()=> $('pfb2-prefs').showModal());document.querySelector('.header-actions').append(options);
     document.body.insertAdjacentHTML('beforeend',`<dialog id="pfb2-prefs" class="pfb2-prefs"><form method="dialog"><header><h2>PlayForge startup</h2><button aria-label="Close startup settings">×</button></header></form><label><input id="pfb2-intro-enabled" type="checkbox"> Play intro when opening PlayForge</label><label><input id="pfb2-motion-enabled" type="checkbox"> Animate blades and intro (if system allows)</label><label><input id="pfb4-sound-enabled" type="checkbox"> Enable startup sound (optional)</label><button type="button" id="pfb2-replay">Replay startup</button><p>Sound is off by default. Browsers may block sound until you interact; use Replay startup to hear it. System reduced-motion settings take priority.</p></dialog><div id="pfb2-intro" class="pfb2-intro" role="dialog" aria-modal="true" aria-label="PlayForge startup" hidden><div class="pfb2-intro-sky"></div><div class="pfb2-ring"></div><div class="pfb2-ring pfb2-ring-gold"></div><div class="pfb2-sweep"></div><div class="pfb4-horizon"></div><div class="pfb4-trail pfb4-trail-blue"></div><div class="pfb4-trail pfb4-trail-gold"></div><div class="pfb4-particles" aria-hidden="true"></div><div class="pfb2-intro-mark"><div class="pfb4-logo"><img id="pfb4-logo-source" src="assets/branding/playforge-logo.webp" alt="PlayForge, with your adventurer and three dogs"><canvas id="pfb4-logo-canvas" width="1000" height="323" aria-hidden="true" hidden></canvas></div><span>LEARN · PLAY · CREATE · EXPLORE</span><small id="pfb4-edition" hidden></small></div><button id="pfb2-skip" type="button">Skip intro ↵</button></div>`);
@@ -334,6 +385,7 @@ const pfb2 = (() => {
     const onHome=page==='home'&&!term&&document.body.dataset.pfhome==='true';if(hero)hero.hidden=!onHome;gateways.hidden=!onHome;
     // Keep the original title focusable and visible on filtered results, but don't repeat it on home and landing pages.
     const landing=page.startsWith('dept:')&&!term&&view==='arcade'&&!shelf.hidden; shell.classList.toggle('pfb2-home',onHome);shell.classList.toggle('pfb2-landing',landing);const canReturn=!term&&!landing&&(page.startsWith('collection:')||page.startsWith('dept:'))&&departments.some(d=>d.id===active);fullButton.hidden=!(landing||canReturn);fullButton.textContent=landing?'Full catalog':'Back to shelves';fullButton.onclick=landing?()=>config.fullCatalog():()=>{config.navigate('dept:'+active);panel.scrollTop=0;}; if(landing&&shelf.nextElementSibling!==deptPanel)shelf.after(deptPanel);else if(!landing&&deptPanel.nextElementSibling!==shelf)shelf.before(deptPanel);
+    if(!term&&(page==='new'||page==='updated')){fullButton.hidden=false;fullButton.textContent='Back to home';fullButton.onclick=()=>{config.navigate('home');panel.scrollTop=0;};}
     const curious=active==='curiosity'&&!term; if(curious){$('pfb2-subtitle').textContent='Discover something remarkable every day.';fullButton.hidden=true;}
     if(typeof pfCuriosity!=='undefined')pfCuriosity.sync(curious,onHome);
     const parent=active==='parent'&&!term;

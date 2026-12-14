@@ -1,6 +1,6 @@
 {
   "siteTitle": "PlayForge",
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-14",
   "activities": [
     {
       "id": "mystery-detectives",
@@ -4851,7 +4851,63 @@
       "releaseDate": "2026-12-11",
       "releaseDateSource": "planned-first-listing-utc-confirm-on-install",
       "lastSignificantUpdate": null
+    },
+    {
+      "id": "pin-spin",
+      "title": "Pin Spin: Color Rush",
+      "category": "strategy",
+      "categoryLabel": "Arcade · Timing & Precision",
+      "description": "Launch colored pins into matching sections of spinning wheels without hitting other pins or moving gates. Play five modes, including shifting sectors, daily puzzles and endless survival; earn precision bonuses and unlock cosmetic themes.",
+      "skills": [
+        "Reaction timing",
+        "Visual tracking",
+        "Spatial reasoning",
+        "Precision"
+      ],
+      "gradeLabel": "Grades 3–12 · Arcade",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Single-player · Daily challenge · Endless survival",
+      "linkText": "Play Pin Spin",
+      "url": "https://jkramer-cloud.github.io/pin-spin/",
+      "icon": "puzzle",
+      "featured": false,
+      "status": "available",
+      "type": "game",
+      "releaseOrder": 77,
+      "collections": [
+        "puzzles",
+        "arcade-puzzles",
+        "arcade-action",
+        "arcade-games"
+      ],
+      "discovery": {
+        "sessionMinutes": 5,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/pin-spin.webp",
+      "keywords": [
+        "pin spin",
+        "color rush",
+        "color matching",
+        "spinning wheel",
+        "timing",
+        "reaction",
+        "precision",
+        "arcade",
+        "daily challenge",
+        "endless survival",
+        "puzzle"
+      ],
+      "audience": "students",
+      "releaseDate": "2026-12-14",
+      "releaseDateSource": "planned-first-listing-utc-confirm-on-install",
+      "lastSignificantUpdate": null
     }
   ],
-  "version": "32.16"
+  "version": "32.18"
 }

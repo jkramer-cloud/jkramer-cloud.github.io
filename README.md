@@ -1,21 +1,14 @@
-# PlayForge — Daily Spark catalog integration v32.16
+# PlayForge — Pin Spin: Color Rush v1.0 / Catalog 32.18
 
-**Install the separate Daily Spark app repository first.** The proposed URL is https://jkramer-cloud.github.io/daily-spark/ . Verify that it loads before listing it.
+Upload these four files to the existing `jkramer-cloud/jkramer-cloud.github.io` repository, preserving paths. No separate game repository is required.
 
-In the existing `jkramer-cloud/jkramer-cloud.github.io` repository upload/replace exactly these three files at their indicated paths:
+- `activities.json` — complete root catalog, 111 entries (all 110 currently live entries plus Pin Spin).
+- `assets/blades-v2/blades.js` — existing controller; only displayed build label changed from 32.16 to 32.18.
+- `assets/card-art/pin-spin.webp` — new 900 × 600 illustrated card.
+- `pin-spin/index.html` — complete standalone game, new folder.
 
-- `activities.json` — root (complete replacement, 110 records).
-- `assets/blades-v2/blades.js` — existing folder (cumulative v32.15 release-date controller with only its displayed build label advanced to 32.16).
-- `assets/card-art/daily-spark.webp` — new illustrated 900×600 WebP.
+Extract the ZIP; upload the four files, not the ZIP or this README. GitHub's browser uploader preserves directory structure when dragging extracted folders. Upload game and artwork first if working in separate commits, then catalog and controller. No homepage, Living World, other game, or blade-layout changes. After Pages deploys, open https://jkramer-cloud.github.io/pin-spin/ and check Back to PlayForge, Arcade / Puzzles & brain games, Arcade / Action & adventure, All arcade games, and search for Pin Spin. Check that the footer displays CATALOG 32.18. New Releases should include it during the configured release window. Planned first listing UTC December 14, 2026; if deploying on another UTC date, update the new entry's releaseDate to the actual first listing date.
 
-Do not upload the ZIP, README, or verification JSON to the website. No homepage, Living World, blade layout, settings, game, or other artwork changes. No new blade. After Pages deploys, hard refresh and check footer CATALOG 32.16. Search for Daily Spark and check Student, Teacher, Math, ELA, Science, World, Creative, Music and Life Skills shelves where applicable. Verify the card artwork and launch target. It is listed as a learning tool, not an arcade game.
+## Baseline safety
 
-## Baseline and release metadata
-
-The live catalog retrieved at preparation time was 32.14, 109 records; its exact blob matched the recovered local 32.14 archive (`8c37dd32cd73b332803701e7ec276a52c9e9c512`). The live blade controller also matched (`5224a88a99747d02fb40ce3206a3b3bad25e1706`). This update is cumulative with the previously delivered 32.15 release-date update, retaining every record and all release-date metadata plus controller behavior. If you already uploaded 32.15, this remains cumulative. If you have changed your catalog/controller after these baselines, do not overwrite those newer changes: merge them first. No live repository changes were made.
-
-The new record's planned first listing is December 11, 2026 UTC (December 10 evening Pacific), assuming you deploy now. If publishing on a later UTC date, set its releaseDate to the actual first listing date before upload, and retain that date in future releases. It is not a verified deployment date yet. Other release dates remain unchanged. Release dates use the previous 32.15 rule (30 UTC calendar dates).
-
-## Verification
-
-All 109 v32.15 records are unchanged, and all original v32.14 fields are preserved. There is exactly one new ID, unique release order 75, valid existing collection names, a correctly named WebP, and the new URL matches the app's proposed repo name. Controller syntax checked. Main-site department rendering and actual hosted navigation remain to be verified; no current homepage was replaced. Artwork is an AI-generated illustration, converted to optimized WebP and visually inspected. See verification.json.
+Live GitHub catalog 32.16 and blade controller were read and matched byte-for-byte with the recovered 32.16 archive using Git blob hashes: catalog b402255d2108308d7dc20cfe0e1846d573ad895e; controller c714c4aa2da4d057aaaa9812db61bf979e61cfa6. A separately prepared Collection Vault 32.17 package was not installed in the verified live catalog. This update deliberately leaves that pending app out and uses version 32.18 to avoid reusing its version. If you installed 32.17 or made other changes after this baseline, do not replace the catalog/controller with this ZIP without merging first. Nothing has been published. All 110 existing live catalog records are exactly retained. Browser-based game checks passed; real deployed card, storage persistence and physical device testing are still needed.

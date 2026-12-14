@@ -4907,7 +4907,68 @@
       "releaseDate": "2026-12-14",
       "releaseDateSource": "planned-first-listing-utc-confirm-on-install",
       "lastSignificantUpdate": null
+    },
+    {
+      "id": "putt-quest",
+      "title": "Putt Quest: Mini Golf Adventures",
+      "category": "strategy",
+      "categoryLabel": "Arcade · Mini Golf & Physics",
+      "description": "Putt your way through 100 unique holes across 10 themed worlds. Master bank shots, hills, ice, moving obstacles, tunnels and ramps with precision putting. Play solo or take turns with up to eight players, customize your ball and putter, and challenge yourself with daily rounds.",
+      "skills": [
+        "Spatial reasoning",
+        "Angles & rebounds",
+        "Force & friction",
+        "Strategic planning"
+      ],
+      "gradeLabel": "Grades 3–12 · Arcade",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "1–8 players · Shared device · Daily challenge",
+      "linkText": "Play Putt Quest",
+      "url": "https://jkramer-cloud.github.io/putt-quest/",
+      "icon": "marble",
+      "featured": false,
+      "status": "available",
+      "type": "game",
+      "releaseOrder": 78,
+      "collections": [
+        "arcade-games",
+        "arcade-action",
+        "arcade-puzzles",
+        "geometry",
+        "physical-science",
+        "physics-engineering"
+      ],
+      "discovery": {
+        "sessionMinutes": 15,
+        "repeatVisits": true,
+        "playStyle": "shared-device"
+      },
+      "artwork": "assets/card-art/putt-quest.webp",
+      "keywords": [
+        "mini golf",
+        "miniature golf",
+        "putt putt",
+        "putting",
+        "golf",
+        "bank shots",
+        "physics",
+        "angles",
+        "friction",
+        "momentum",
+        "local multiplayer",
+        "daily challenge",
+        "arcade",
+        "precision putting"
+      ],
+      "audience": "students",
+      "releaseDate": "2026-12-14",
+      "releaseDateSource": "planned-first-listing-utc-confirm-on-install",
+      "lastSignificantUpdate": null
     }
   ],
-  "version": "32.18"
+  "version": "32.19"
 }

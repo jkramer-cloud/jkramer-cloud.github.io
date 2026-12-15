@@ -4968,7 +4968,71 @@
       "releaseDate": "2026-12-14",
       "releaseDateSource": "planned-first-listing-utc-confirm-on-install",
       "lastSignificantUpdate": null
+    },
+    {
+      "id": "pitch-quest",
+      "title": "Pitch Quest",
+      "category": "music",
+      "categoryLabel": "Music · Vocal Pitch & Ear Training",
+      "description": "Sing or hum into your microphone to identify notes, match pitch and learn to correct sharp or flat singing. Explore comfortable vocal ranges, warm-ups, intervals, pitch memory, melody matching, teacher-created exercises and optional personal progress. Student pilot; listening activities work without a microphone.",
+      "skills": [
+        "Pitch recognition",
+        "Vocal pitch matching",
+        "Ear training",
+        "Solfège & melody"
+      ],
+      "gradeLabel": "Grades 5–12 · Adjustable difficulty",
+      "gradeGroups": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "mode": "Individual · Optional microphone · Student pilot",
+      "linkText": "Open Pitch Quest",
+      "url": "https://jkramer-cloud.github.io/pitch-quest/",
+      "icon": "musicnote",
+      "featured": false,
+      "status": "available",
+      "type": "tool",
+      "releaseOrder": 79,
+      "collections": [
+        "music-studio",
+        "music-ear",
+        "music-performance",
+        "music-notation",
+        "student-tools",
+        "educator-tools",
+        "study-practice",
+        "teacher-assessment"
+      ],
+      "discovery": {
+        "sessionMinutes": 10,
+        "repeatVisits": true,
+        "playStyle": "individual"
+      },
+      "artwork": "assets/card-art/pitch-quest.webp",
+      "keywords": [
+        "choir",
+        "singing",
+        "vocal",
+        "pitch",
+        "pitch recognition",
+        "pitch matching",
+        "microphone",
+        "ear training",
+        "intervals",
+        "solfege",
+        "solfège",
+        "melody",
+        "vocal warm ups",
+        "intonation",
+        "music practice"
+      ],
+      "audience": "students",
+      "releaseDate": "2026-12-14",
+      "releaseDateSource": "planned-first-listing-utc-confirm-on-install",
+      "lastSignificantUpdate": null
     }
   ],
-  "version": "32.19"
+  "version": "32.20"
 }
